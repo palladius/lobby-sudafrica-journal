@@ -1,0 +1,361 @@
+{% assign raw_lines = include.items | strip | newline_to_br | split: "<br />" %}
+{% assign valid_count = 0 %}
+{% for line in raw_lines %}
+  {% assign trimmed = line | strip %}
+  {% if trimmed != "" %}
+    {% assign valid_count = valid_count | plus: 1 %}
+  {% endif %}
+{% endfor %}
+{% assign mosaic_id = include.id | default: "mosaic" | append: "-" | append: valid_count | append: "-" | append: raw_lines.first.size %}
+
+<style>
+  .captionizer-mosaic-wrap {
+    margin: 1.5rem 0 2.2rem 0;
+  }
+  .captionizer-mosaic {
+    display: grid;
+    gap: 6px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    background: #111;
+  }
+  /* Dynamic layouts by photo count */
+  .captionizer-mosaic[data-count="2"] {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .captionizer-mosaic[data-count="3"] {
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 190px 190px;
+  }
+  .captionizer-mosaic[data-count="3"] .mosaic-tile:first-child {
+    grid-row: span 2;
+  }
+  .captionizer-mosaic[data-count="4"] {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .captionizer-mosaic[data-count="4"] .mosaic-tile:first-child {
+    grid-column: span 3;
+    aspect-ratio: 16 / 9;
+    max-height: 380px;
+  }
+  .captionizer-mosaic[data-count="5"] {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .captionizer-mosaic[data-count="5"] .mosaic-tile:first-child {
+    grid-column: span 4;
+    aspect-ratio: 16 / 9;
+    max-height: 400px;
+  }
+  .captionizer-mosaic[data-count="6"] {
+    grid-template-columns: repeat(6, 1fr);
+  }
+  .captionizer-mosaic[data-count="6"] .mosaic-tile:nth-child(1),
+  .captionizer-mosaic[data-count="6"] .mosaic-tile:nth-child(2) {
+    grid-column: span 3;
+    aspect-ratio: 4 / 3;
+  }
+  .captionizer-mosaic[data-count="6"] .mosaic-tile:nth-child(n+3) {
+    grid-column: span 2;
+    aspect-ratio: 4 / 3;
+  }
+  /* Fallback for 7+ photos */
+  .captionizer-mosaic:not([data-count="2"]):not([data-count="3"]):not([data-count="4"]):not([data-count="5"]):not([data-count="6"]) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .mosaic-tile {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    background: #1a1a1a;
+    aspect-ratio: 4 / 3;
+  }
+  .captionizer-mosaic[data-count="3"] .mosaic-tile {
+    aspect-ratio: auto;
+  }
+  .mosaic-tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+  }
+  .mosaic-tile:hover img {
+    transform: scale(1.05);
+  }
+  .mosaic-tile .mosaic-img-orig {
+    display: none;
+  }
+  body.magic-split-enabled .mosaic-tile .mosaic-img-pixar {
+    display: block !important;
+    clip-path: inset(0 50% 0 0);
+  }
+  body.magic-split-enabled .mosaic-tile .mosaic-img-orig {
+    display: block !important;
+    position: absolute;
+    inset: 0;
+    clip-path: inset(0 0 0 50%);
+  }
+  .mosaic-tile-overlay {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 24px 10px 8px 10px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.78));
+    color: #fff;
+    font-size: 0.78rem;
+    line-height: 1.25;
+    opacity: 0;
+    transition: opacity 0.22s ease;
+    pointer-events: none;
+    text-align: left;
+  }
+  .mosaic-tile:hover .mosaic-tile-overlay {
+    opacity: 1;
+  }
+  .mosaic-tile-badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    font-size: 0.72rem;
+    padding: 3px 7px;
+    border-radius: 999px;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    pointer-events: none;
+  }
+  .mosaic-tile:hover .mosaic-tile-badge {
+    opacity: 1;
+  }
+  .mosaic-caption {
+    text-align: center;
+    font-size: 0.9em;
+    color: #555;
+    font-style: italic;
+    margin-top: 0.75rem;
+  }
+
+  /* Lightbox modal */
+  .mosaic-lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(10, 12, 16, 0.92);
+    backdrop-filter: blur(6px);
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 20px;
+  }
+  .mosaic-lightbox.open {
+    display: flex;
+  }
+  .mosaic-lb-stage {
+    position: relative;
+    max-width: 92vw;
+    max-height: 76vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    user-select: none;
+  }
+  .mosaic-lb-stage img {
+    max-width: 90vw;
+    max-height: 75vh;
+    border-radius: 10px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+    object-fit: contain;
+  }
+  .mosaic-lb-close {
+    position: fixed;
+    top: 16px;
+    right: 22px;
+    background: rgba(255, 255, 255, 0.14);
+    border: none;
+    color: #fff;
+    font-size: 1.6rem;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 10001;
+  }
+  .mosaic-lb-close:hover { background: rgba(255, 255, 255, 0.28); }
+  .mosaic-lb-nav {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.14);
+    border: none;
+    color: #fff;
+    font-size: 1.8rem;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 10001;
+  }
+  .mosaic-lb-nav:hover { background: rgba(255, 255, 255, 0.28); }
+  .mosaic-lb-prev { left: 16px; }
+  .mosaic-lb-next { right: 16px; }
+  .mosaic-lb-bar {
+    margin-top: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: #eee;
+    max-width: 820px;
+    text-align: center;
+  }
+  .mosaic-lb-toggle {
+    background: #2f855a;
+    color: #fff;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    cursor: pointer;
+  }
+  .mosaic-lb-toggle:hover { background: #276749; }
+  .mosaic-lb-counter {
+    font-size: 0.85rem;
+    opacity: 0.8;
+  }
+  .mosaic-lb-caption {
+    width: 100%;
+    font-size: 0.95rem;
+    color: #f3f4f6;
+    font-style: italic;
+  }
+  @media (max-width: 640px) {
+    .captionizer-mosaic[data-count="5"] {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .captionizer-mosaic[data-count="5"] .mosaic-tile:first-child {
+      grid-column: span 2;
+    }
+    .captionizer-mosaic[data-count="4"] {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .captionizer-mosaic[data-count="4"] .mosaic-tile:first-child {
+      grid-column: span 2;
+    }
+  }
+</style>
+
+<div class="captionizer-mosaic-wrap">
+  <div class="captionizer-mosaic" id="{{ mosaic_id }}" data-count="{{ valid_count }}">
+    {% assign idx = 0 %}
+    {% for line in raw_lines %}
+      {% assign trimmed = line | strip %}
+      {% if trimmed != "" %}
+        {% assign parts = trimmed | split: "|" %}
+        {% assign orig_url = parts[0] | strip %}
+        {% assign pixar_url = parts[1] | strip %}
+        {% assign item_caption = parts[2] | strip %}
+        <div class="mosaic-tile"
+             data-idx="{{ idx }}"
+             data-orig="{{ orig_url }}"
+             data-pixar="{{ pixar_url }}"
+             data-caption="{{ item_caption | escape }}"
+             onclick="window.openMosaicLightbox('{{ mosaic_id }}', {{ idx }})">
+          <img src="{{ pixar_url }}" alt="{{ item_caption | escape }}" class="mosaic-img-pixar" loading="lazy" />
+          <img src="{{ orig_url }}" alt="{{ item_caption | escape }}" class="mosaic-img-orig" loading="lazy" />
+          <div class="mosaic-tile-badge">🔍 Apri</div>
+          {% if item_caption != "" %}
+            <div class="mosaic-tile-overlay">{{ item_caption }}</div>
+          {% endif %}
+        </div>
+        {% assign idx = idx | plus: 1 %}
+      {% endif %}
+    {% endfor %}
+  </div>
+  {% if include.caption %}
+    <p class="mosaic-caption">📸✨ {{ include.caption }}</p>
+  {% endif %}
+</div>
+
+<script>
+(function() {
+  if (window.__mosaicLightboxInit) return;
+  window.__mosaicLightboxInit = true;
+
+  const lb = document.createElement('div');
+  lb.className = 'mosaic-lightbox';
+  lb.innerHTML = `
+    <button class="mosaic-lb-close" aria-label="Chiudi">&times;</button>
+    <button class="mosaic-lb-nav mosaic-lb-prev" aria-label="Precedente">&#8249;</button>
+    <div class="mosaic-lb-stage" title="Clicca la foto per cambiare tra Pixar e Originale">
+      <img id="mosaic-lb-img" src="" alt="" />
+    </div>
+    <button class="mosaic-lb-nav mosaic-lb-next" aria-label="Successiva">&#8250;</button>
+    <div class="mosaic-lb-bar">
+      <button class="mosaic-lb-toggle" id="mosaic-lb-toggle">🔄 Passa a Originale</button>
+      <span class="mosaic-lb-counter" id="mosaic-lb-counter"></span>
+      <div class="mosaic-lb-caption" id="mosaic-lb-caption"></div>
+    </div>
+  `;
+  document.body.appendChild(lb);
+
+  let currentItems = [];
+  let currentIdx = 0;
+  let showOrig = false;
+
+  const imgEl = lb.querySelector('#mosaic-lb-img');
+  const toggleBtn = lb.querySelector('#mosaic-lb-toggle');
+  const counterEl = lb.querySelector('#mosaic-lb-counter');
+  const captionEl = lb.querySelector('#mosaic-lb-caption');
+
+  function render() {
+    const item = currentItems[currentIdx];
+    if (!item) return;
+    imgEl.src = showOrig ? item.orig : item.pixar;
+    imgEl.alt = item.caption;
+    toggleBtn.textContent = showOrig ? '✨ Passa a Pixar' : '📷 Passa a Originale';
+    counterEl.textContent = (currentIdx + 1) + ' / ' + currentItems.length;
+    captionEl.textContent = item.caption;
+  }
+
+  window.openMosaicLightbox = function(mosaicId, idx) {
+    const container = document.getElementById(mosaicId);
+    if (!container) return;
+    currentItems = Array.from(container.querySelectorAll('.mosaic-tile')).map(t => ({
+      orig: t.dataset.orig,
+      pixar: t.dataset.pixar,
+      caption: t.dataset.caption || ''
+    }));
+    currentIdx = idx;
+    showOrig = false;
+    render();
+    lb.classList.add('open');
+  };
+
+  function closeLb() { lb.classList.remove('open'); }
+  function step(delta) {
+    if (!currentItems.length) return;
+    currentIdx = (currentIdx + delta + currentItems.length) % currentItems.length;
+    render();
+  }
+
+  lb.querySelector('.mosaic-lb-close').addEventListener('click', closeLb);
+  lb.querySelector('.mosaic-lb-prev').addEventListener('click', (e) => { e.stopPropagation(); step(-1); });
+  lb.querySelector('.mosaic-lb-next').addEventListener('click', (e) => { e.stopPropagation(); step(1); });
+  lb.querySelector('.mosaic-lb-stage').addEventListener('click', (e) => { e.stopPropagation(); showOrig = !showOrig; render(); });
+  toggleBtn.addEventListener('click', (e) => { e.stopPropagation(); showOrig = !showOrig; render(); });
+  lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
+
+  document.addEventListener('keydown', (e) => {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLb();
+    if (e.key === 'ArrowLeft') step(-1);
+    if (e.key === 'ArrowRight') step(1);
+    if (e.key === ' ') { e.preventDefault(); showOrig = !showOrig; render(); }
+  });
+})();
+</script>
