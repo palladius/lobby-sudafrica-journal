@@ -51,14 +51,14 @@ Arrivo a destinazione alle **10:13**. La tenuta di Jordan ci accoglie con un'atm
 ### Colazione con vista
 Sono arrivato e mi sono goduto un momento di relax con un cappuccino sulla terrazza. Nonostante la bellezza del lago, ammetto che Jordan non mi ha regalato il \"Wow\" che mi aspettavo dopo 50 minuti di viaggio.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_554.jpg" pixar="/assets/images/pixar/2026/02/24/1013-jordan-vineyards.png" caption="Jordan Vineyards" %}
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_559.jpg" pixar="/assets/images/pixar/2026/02/24/1018-jordan-cappuccino.png" caption="Jordan Cappuccino" %}
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_558.jpg" pixar="/assets/images/pixar/2026/02/24/1014-jordan-terrace-view.png" caption="Jordan Terrace" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1013-jordan-vineyards.jpg" pixar="/assets/images/pixar/2026/02/24/1013-jordan-vineyards.png" caption="Jordan Vineyards" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1018-jordan-cappuccino.jpg" pixar="/assets/images/pixar/2026/02/24/1018-jordan-cappuccino.png" caption="Jordan Cappuccino" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1014-jordan-terrace-view.jpg" pixar="/assets/images/pixar/2026/02/24/1014-jordan-terrace-view.png" caption="Jordan Terrace" %}
 
 ### Natura e dintorni
 Poco più avanti, mi sono fermato ad ammirare come gli olivi e i vigneti si intrecciano armoniosamente.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_564.jpg" pixar="/assets/images/pixar/2026/02/24/1031-jordan-olives-vineyards.png" caption="Jordan Olives and Vineyards" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1031-jordan-olives-vineyards.jpg" pixar="/assets/images/pixar/2026/02/24/1031-jordan-olives-vineyards.png" caption="Jordan Olives and Vineyards" %}
 
 ### Note per la Famiglia 👶🧒
 Nonostante l'effetto \"wow\" architettonico mancato, Jordan è incredibilmente **child-friendly**. Ho visto tantissimi bambini; c'è un'area picnic, giochi per i piccoli e persino degli alloggi dove si potrebbe dormire tutti insieme. Ideale per una giornata con Alessandro e Sebastian.
@@ -66,12 +66,14 @@ Nonostante l'effetto \"wow\" architettonico mancato, Jordan è incredibilmente *
 ### Una \"Funny Story\" Off-Road
 Tentando di raggiungere De Toren, finisco impantanato tra i vigneti. Uno scacco matto del fango che mi costringe a un dietrofront strategico, ma mi regala una foto incredibile.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_571.jpg" pixar="/assets/images/pixar/2026/02/24/1039-detoren-vines-stuck.png" caption="Impantanato tra le vigne" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1039-detoren-vines-stuck.jpg" pixar="/assets/images/pixar/2026/02/24/1039-detoren-vines-stuck.png" caption="Impantanato tra le vigne" %}
 
 ### La perla: DeMorgenzon
 Facendo manovra, scopro DeMorgenzon. Un binomio vigneto+oliveto che è pura magia mediterranea in Sudafrica.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_563.jpg" pixar="/assets/images/pixar/2026/02/24/1032-demorgenzon-sign.png" caption="DeMorgenzon Entrance" %}
+![DeMorgenzon Entrance](/assets/images/pixar/2026/02/24/1032-demorgenzon-sign.png)
+
+{% include captionizer.html original="/assets/images/original/2026/02/24/1033-demorgenzon-ingresso.jpg" pixar="/assets/images/pixar/2026/02/24/1033-demorgenzon-ingresso.png" caption="I pilastri bianchi dell'ingresso di DeMorgenzon, tra cipressi, ulivi e lavanda" %}
 
 ---
 
@@ -82,21 +84,21 @@ Arrivo a **Spier** alle **10:55**. L'impatto è notevole: la tenuta è vastissim
 ### Un Angolo di Paradiso
 Lo stagno ricoperto di ninfee è pura poesia visiva, un quadro naturale che invita alla contemplazione.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_574.jpg" pixar="/assets/images/pixar/2026/02/24/1056-spier-pond-lilies.png" caption="Spier Lily Pond" %}
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_575.jpg" pixar="/assets/images/pixar/2026/02/24/1055-spier-arrival-map.png" caption="Spier Arrival" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1056-spier-pond-lilies.jpg" pixar="/assets/images/pixar/2026/02/24/1056-spier-pond-lilies.png" caption="Spier Lily Pond" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1055-spier-arrival-map.jpg" pixar="/assets/images/pixar/2026/02/24/1055-spier-arrival-map.png" caption="Spier Arrival" %}
 
 ### Arte e Natura
 La passeggiata continua tra la passerella \"Enter at Own Risk\" e alberi secolari maestosi. Il fiume che attraversa la tenuta riflette il cielo e le nuvole in modo meraviglioso.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_577.jpg" pixar="/assets/images/pixar/2026/02/24/1112-spier-risk-bridge.png" caption="Spier Bridge" %}
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_580.jpg" pixar="/assets/images/pixar/2026/02/24/1116-spier-river-view.png" caption="Spier River" %}
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_586.jpg" pixar="/assets/images/pixar/2026/02/24/1125-spier-ancient-tree.png" caption="Spier Ancient Tree" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1112-spier-risk-bridge.jpg" pixar="/assets/images/pixar/2026/02/24/1112-spier-risk-bridge.png" caption="Spier Bridge" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1116-spier-river-view.jpg" pixar="/assets/images/pixar/2026/02/24/1116-spier-river-view.png" caption="Spier River" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1125-spier-ancient-tree.jpg" pixar="/assets/images/pixar/2026/02/24/1125-spier-ancient-tree.png" caption="Spier Ancient Tree" %}
 
 ### La Manor House e la Degustazione
 Gli interni della manor house sono di un'eleganza d'altri tempi, con soffitti a travi e lampadari di cristallo. 
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_586.jpg" pixar="/assets/images/pixar/2026/02/24/1125-spier-manor-interior.png" caption="Spier Manor Interior" %}
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_586.jpg" pixar="/assets/images/pixar/2026/02/24/1146-spier-tasting-setup.png" caption="Spier Tasting Setup" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1125-spier-manor-interior.jpg" pixar="/assets/images/pixar/2026/02/24/1125-spier-manor-interior.png" caption="Spier Manor Interior" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1146-spier-tasting-setup.jpg" pixar="/assets/images/pixar/2026/02/24/1146-spier-tasting-setup.png" caption="Spier Tasting Setup" %}
 
 #### I Bianchi (Gamma 21 Gables & Creative Block)
 
@@ -108,7 +110,7 @@ Gli interni della manor house sono di un'eleganza d'altri tempi, con soffitti a 
  
 La degustazione prosegue con i pesi massimi: i rossi della linea 21 Gables e il Creative Block 5. I calici si riempiono di sfumature rubino intense, mentre il panorama sul lago continua a incantare.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_588.jpg" pixar="/assets/images/pixar/2026/02/24/1202-spier-red-tasting-v2.png" caption="Spier Red Wine Tasting" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1202-spier-red-tasting-v2.jpg" pixar="/assets/images/pixar/2026/02/24/1202-spier-red-tasting-v2.png" caption="Spier Red Wine Tasting" %}
 
 - **Creative Block 3:** Blend in stile Rodano (94% Shiraz, Mourvèdre, Viognier). Note di pepe nero e anice, ma con un'acidità molto marcata. Non il preferito di Riccardo.
 - **Creative Block 5:** Il preferito della sessione. Blend bordolese (Cabernet Sauvignon 46%, Merlot, Cab Franc, Malbec, Petit Verdot). Invecchiato 18 mesi in rovere, risulta morbido con un finale di cioccolato fondente. (Ho comprato una bottiglia da portare a casa per Andrea!)
@@ -127,7 +129,7 @@ Arrivo ad **Asara** poco dopo mezzogiorno. Dopo il piccolo intoppo con le strade
 ### L'Ingresso
 Il benvenuto è dato da un'insegna elegante immersa tra fiori viola e vigneti curatissimi, sotto un cielo terso.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_595.jpg" pixar="/assets/images/pixar/2026/02/24/1238-asara-entrance.png" caption="Asara Entrance" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1238-asara-entrance.jpg" pixar="/assets/images/pixar/2026/02/24/1238-asara-entrance.png" caption="Asara Entrance" %}
 
 ### Il Sansibar e il Deli
 
@@ -136,20 +138,20 @@ Seguendo i consigli del mio fidato assistente (io!), l'idea è di esplorare il f
 ### La Scultura Alata
 La tenuta è disseminata di opere d'arte. La più impressionante finora è una scultura bronzea di una figura alata che domina il lago, con lo sfondo maestoso delle montagne che sembrano quasi incitarla al volo.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_590.jpg" pixar="/assets/images/pixar/2026/02/24/1244-asara-sculpture.png" caption="Asara Winged Sculpture" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1244-asara-sculpture.jpg" pixar="/assets/images/pixar/2026/02/24/1244-asara-sculpture.png" caption="Asara Winged Sculpture" %}
 
 Non solo sculture all'aperto: la galleria d'arte interna di Asara ospita opere affascinanti, dai dipinti vibranti a sculture moderne illuminate, creando un'atmosfera ricca di stimoli culturali.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_605.jpg" pixar="/assets/images/pixar/2026/02/24/1353-asara-gallery.png" caption="Asara Art Gallery" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1353-asara-gallery.jpg" pixar="/assets/images/pixar/2026/02/24/1353-asara-gallery.png" caption="Asara Art Gallery" %}
 
 ### Pranzo Gourmet con Vista (e qualche delusione)
 Seguendo i consigli del mio fidato assistente (io!), mi sono fermato per pranzo. Ho scelto il **\"BO-KAAP\" CEVICHE**: pesce crudo marinato al lime con zenzero e granadilla, accompagnato da un calice di bianco ghiacciato. 
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_590.jpg" pixar="/assets/images/pixar/2026/02/24/1305-asara-lunch.png" caption="Asara Gourmet Lunch" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1305-asara-lunch.jpg" pixar="/assets/images/pixar/2026/02/24/1305-asara-lunch.png" caption="Asara Gourmet Lunch" %}
 
 Un momento di pura gioia a tavola: il sorriso parla da sé. Il connubio tra buon cibo, vino e questo panorama è imbattibile.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_612.jpg" pixar="/assets/images/pixar/2026/02/24/1334-asara-lunch-selfie.png" caption="Pranzo ad Asara con vista" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1334-asara-lunch-selfie.jpg" pixar="/assets/images/pixar/2026/02/24/1334-asara-lunch-selfie.png" caption="Pranzo ad Asara con vista" %}
 
 ### Verdetto Finale su Asara
 Prima di ripartire, il bilancio è agrodolce: la vista è assolutamente \"della Madonna\", mozzafiato da ogni angolo. Purtroppo, il cibo non si è rivelato all'altezza della location, risultando piuttosto deludente. Un vero peccato per un posto così scenografico.
@@ -166,12 +168,12 @@ Prima di arrivare alla meta, un piccolo errore di navigazione ci ha regalato un 
 ### L'altalena panoramica
 In un punto dove non eravamo stati la settimana scorsa, abbiamo trovato un'altalena fatta con uno pneumatico che si affaccia direttamente sulla valle. Un invito irresistibile a dondolarsi sopra i filari infiniti di viti.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_612.jpg" pixar="/assets/images/pixar/2026/02/24/1432-thelema-swing-view.png" caption="Thelema Swing View" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1432-thelema-swing-view.jpg" pixar="/assets/images/pixar/2026/02/24/1432-thelema-swing-view.png" caption="Thelema Swing View" %}
 
 ### La Fontana Bizzarra
 Sempre a Tokara Alto, abbiamo scoperto una scultura decisamente originale: un gallo, un cane e un uomo in un insolito equilibrio sopra una fontana di ninfee. Un tocco di ironia prima del pezzo forte.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_651.jpg" pixar="/assets/images/pixar/2026/02/24/1432-tokara-alto-fountain.png" caption="Tokara Alto Fountain" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1432-tokara-alto-fountain.jpg" pixar="/assets/images/pixar/2026/02/24/1432-tokara-alto-fountain.png" caption="Tokara Alto Fountain" %}
 
 ---
 
@@ -185,7 +187,7 @@ Il verdetto sulla location è onesto: il tragitto in mezzo alle vigne è spettac
 
 È un posto dove mi piacerebbe tornare tra qualche anno con Andrea e mia moglie.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_619.jpg" pixar="/assets/images/pixar/2026/02/24/1450-thelema-landscape.png" caption="Thelema Mountain Landscape" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1450-thelema-landscape.jpg" pixar="/assets/images/pixar/2026/02/24/1450-thelema-landscape.png" caption="Thelema Mountain Landscape" %}
 
 ### La Leggenda di Thelema
 
@@ -206,17 +208,19 @@ Nonostante l'avessimo inizialmente esclusa perché già visitata, il fascino del
 ### Architettura e Design
 L'interno della struttura è un capolavoro di modernità ed eleganza. Il camminamento che costeggia una via d'acqua, con le botti a vista dietro grandi vetrate, crea un'atmosfera di lusso e precisione.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_623.jpg" pixar="/assets/images/pixar/2026/02/24/1511-delaire-water.png" caption="Delaire Graff Water Causeway" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1511-delaire-water.jpg" pixar="/assets/images/pixar/2026/02/24/1511-delaire-water.png" caption="Delaire Graff Water Causeway" %}
 
 ### Il Sentiero dei Vitigni
 Una passeggiata tra le vigne permette di scoprire da vicino le varietà che rendono celebre questa zona. Cartelli eleganti indicano i filari di Shiraz, Cabernet Sauvignon, Sauvignon Blanc, Semillon e Chardonnay.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_624.jpg" pixar="/assets/images/pixar/2026/02/24/1511-delaire-signs.png" caption="Delaire Graff Vineyard Signs" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1511-delaire-signs.jpg" pixar="/assets/images/pixar/2026/02/24/1511-delaire-signs.png" caption="Delaire Graff Vineyard Signs" %}
 
 ### L'Arte che Prende il Volo
 Sulla terrazza, tra divani rossi e una vista imperiale sulle montagne, svetta una scultura bronzea di un ghepardo in pieno balzo. È un'immagine potente, simbolo di grazia e forza, che sembra volersi lanciare verso le vette del Drakenstein.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_625.jpg" pixar="/assets/images/pixar/2026/02/24/1511-delaire-cheetah.png" caption="Delaire Graff Cheetah Sculpture" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1511-delaire-cheetah.jpg" pixar="/assets/images/pixar/2026/02/24/1511-delaire-cheetah.png" caption="Delaire Graff Cheetah Sculpture" %}
+
+{% include captionizer.html original="/assets/images/original/2026/02/24/1512-delaire-selfie-montagna.jpg" pixar="/assets/images/pixar/2026/02/24/1512-delaire-selfie-montagna.png" caption="Selfie tra le vigne di Delaire Graff, con il Botmaskop alle spalle" %}
 
 ---
 
@@ -232,7 +236,7 @@ Julia decide di offrirmi una degustazione d'onore:
 - **Il Sovrano:** Una sorta di \"Super Tuscan\" sudafricano, un blend potente e raffinato di Cabernet Sauvignon, Cabernet Franc e Merlot.
 - **Vermentino:** Un 100% bianco, fresco e tipicamente italiano.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_631.jpg" pixar="/assets/images/pixar/2026/02/24/1558-bacco-bottles.png" caption="I Re di Bacco" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1558-bacco-bottles.jpg" pixar="/assets/images/pixar/2026/02/24/1558-bacco-bottles.png" caption="I Re di Bacco" %}
 
 ### Una Famiglia tra il Sudafrica e il Mondo
 
@@ -249,11 +253,11 @@ Per coronare l'esperienza, Julia mi fa assaggiare il top di gamma della tenuta. 
 ### Architettura tra Passato e Futuro
 L'interno di Bacco è mozzafiato. Un grande atrio con le grandi stampe d'arte moderna che ritraggono il David.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_633.jpg" pixar="/assets/images/pixar/2026/02/24/1558-bacco-interior.png" caption="Bacco Grand Hall" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1558-bacco-interior.jpg" pixar="/assets/images/pixar/2026/02/24/1558-bacco-interior.png" caption="Bacco Grand Hall" %}
 
 Prima di rimettermi in macchina, percorro il lungo viale fiancheggiato dai cipressi. Mi sento un po' a casa, tra queste montagne che per un attimo sembrano colline toscane. Il sorriso dice tutto: è stata una giornata, anzi, un viaggio perfetto.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_642.jpg" pixar="/assets/images/pixar/2026/02/24/1627-bacco-cypress-road-v2.png" caption="Viale dei Cipressi a Bacco" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1627-bacco-cypress-road-v2.jpg" pixar="/assets/images/pixar/2026/02/24/1627-bacco-cypress-road-v2.png" caption="Viale dei Cipressi all'uscita da Bacco: lassù in cima il Taal Monument di Paarl" %}
 
 ---
 **Ore 17:30:** La missione è compiuta. Con il cuore gonfio di orgoglio e una nuova connessione in Sudafrica, mi avvio verso casa. Basta wine tasting per oggi... abbiamo chiuso con il botto!
@@ -270,7 +274,13 @@ Dopo qualche negoziazione, ottengo un volo via Parigi che allunga il viaggio di 
 ### Guardando a Casa
 Mentre fuori cala la sera su Franschhoek, inizio a pianificare il tragitto verso l'aeroporto di Cape Town per domani. Un'ora e dieci di strada tra le montagne che mi hanno ospitato in questi giorni. È tempo di bilanci e di preparare i bagagli, portando con sé il profumo dei vigneti.
 
-{% include captionizer.html original="/assets/images/original/2026/02/24/file_644.jpg" pixar="/assets/images/pixar/2026/02/24/1800-airport-route-map.png" caption="Route to Airport Pixar Style" %}
+{% include captionizer.html original="/assets/images/original/2026/02/24/1800-airport-route-map.jpg" pixar="/assets/images/pixar/2026/02/24/1800-airport-route-map.png" caption="Route to Airport Pixar Style" %}
+
+### L'Ultima Cena
+
+E per chiudere in bellezza, l'ultima cena sudafricana allo **Station Pub & Grill**, nella vecchia stazione in mattoni di Franschhoek: archi illuminati, cactus giganti e l'insegna rossa che brilla nella notte. Addio Sudafrica, è stato un viaggio indimenticabile!
+
+{% include captionizer.html original="/assets/images/original/2026/02/24/2000-station-pub-ultima-cena.jpg" pixar="/assets/images/pixar/2026/02/24/2000-station-pub-ultima-cena.png" caption="L'ultima cena allo Station Pub & Grill di Franschhoek" %}
 
 ---
 *Fine del Day Three - The Grand Finale.*

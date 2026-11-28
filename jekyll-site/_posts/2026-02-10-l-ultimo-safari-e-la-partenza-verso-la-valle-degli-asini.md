@@ -111,5 +111,4 @@ La giornata si conclude in bellezza e in modo molto italiano. Dopo tanti giorni 
 
 La serata si conclude con una passeggiata digestiva, durante la quale i bambini fanno amicizia con un simpatico asinello, chiudendo in dolcezza una giornata piena di emozioni e avventure.
 
-![Ale, Sebi e l'Asinello](/assets/images/original/20260210/2026-02-25-18-36-57-kids-and-donkey.jpg)
-![Amici Animali - Versione Pixar](/assets/images/pixar/20260210/2026-02-25-18-37-08-kids-and-donkey-pixar.png)
+{% include captionizer.html original="/assets/images/original/20260210/2026-02-25-18-36-57-kids-and-donkey.jpg" pixar="/assets/images/pixar/20260210/2026-02-25-18-37-08-kids-and-donkey-pixar.png" caption="Ale, Sebi e l'Asinello" %}

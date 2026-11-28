@@ -10,6 +10,16 @@ unless system("ruby", File.join(__dir__, "test_images.rb"))
   exit(1)
 end
 
+puts "🧩 Eseguo Test Immagini Liquid (captionizer/mosaic)..."
+unless system("ruby", File.join(__dir__, "test_liquid_images.rb"))
+  exit(1)
+end
+
+puts "🔀 Eseguo Test Split View (originale+pixar)..."
+unless system("ruby", File.join(__dir__, "test_split_view.rb"))
+  exit(1)
+end
+
 puts "📝 Eseguo Test Front Matter..."
 unless system("ruby", File.join(__dir__, "test_front_matter.rb"))
   exit(1)

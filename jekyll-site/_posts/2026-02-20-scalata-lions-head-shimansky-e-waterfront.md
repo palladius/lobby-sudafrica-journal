@@ -30,6 +30,10 @@ Sveglia prestissimo per un'altra impresa epica: la scalata all'alba di **Lion's 
 
 {% include captionizer.html original="/assets/images/original/2026/02/20/04c-lions-head-ale-sale-roccia.jpg" pixar="/assets/images/pixar/2026/02/20/04c-lions-head-ale-sale-roccia-pixar.png" caption="Ale sale sulle rocce senza la minima paura!" %}
 
+{% include captionizer.html original="/assets/images/original/2026/02/20/04d-lions-head-ale-tra-le-rocce.jpg" pixar="/assets/images/pixar/2026/02/20/04d-lions-head-ale-tra-le-rocce-pixar.png" caption="Ale tra i massi di granito, con la vetta di Lion's Head alle spalle" %}
+
+{% include captionizer.html original="/assets/images/original/2026/02/20/04e-lions-head-ale-vista-citta.jpg" pixar="/assets/images/pixar/2026/02/20/04e-lions-head-ale-vista-citta-pixar.png" caption="Il punto più alto di Ale: fiero sopra Cape Town, con il porto e la Table Bay ai suoi piedi" %}
+
 {% include captionizer.html original="/assets/images/original/2026/02/20/05-lions-head-vetta-riccardo-ale.jpg" pixar="/assets/images/pixar/2026/02/20/05-lions-head-vetta-riccardo-ale-pixar.png" caption="Quasi in cima a Lion's Head! Papino e l'impavido Ale a un passo dalla vetta, sopra Camps Bay e i Twelve Apostles" %}
 
 Finita la Lion's Head, siamo saliti in cima a **Signal Hill** per la sosta d'obbligo alla celebre **cornice gialla** e incorniciare la Table Mountain in una cartolina perfetta!
