@@ -42,7 +42,21 @@ module SplitView
 
       pairs << [i + 1, ma[:src], mb[:src]]
     end
-    pairs
+    pairs + legacy_comparison_blocks(text)
+  end
+
+  # Legacy OpenClaw markup: <div class="image-comparison"> with an original
+  # <img> and a Pixar <img> stacked vertically. Must become a captionizer.
+  def legacy_comparison_blocks(text)
+    out = []
+    text.scan(%r{<div class="image-comparison">(.*?)</div>}m) do |(inner)|
+      line = text[0...Regexp.last_match.begin(0)].count("\n") + 1
+      srcs = inner.scan(/<img[^>]+src="([^"]+)"/).flatten
+      next unless srcs.size >= 2
+
+      out << [line, srcs[0], srcs[1]]
+    end
+    out
   end
 end
 
@@ -50,6 +64,11 @@ class TestSplitView < Minitest::Test
   def test_detector_flags_stacked_original_and_pixar
     text = "![Foto](/a/x.jpg)\n![Foto - Versione Pixar](/a/x-moro.png)\n"
     assert_equal [[1, '/a/x.jpg', '/a/x-moro.png']], SplitView.unsplit_pairs(text)
+  end
+
+  def test_detector_flags_legacy_image_comparison_div
+    text = "<div class=\"image-comparison\">\n  <img src=\"/a/x.jpg\" width=\"400\">\n  <p>cap</p>\n  <img src=\"/a/x-pixar.png\" width=\"400\">\n</div>\n"
+    assert_equal [[1, '/a/x.jpg', '/a/x-pixar.png']], SplitView.unsplit_pairs(text)
   end
 
   def test_detector_ignores_captionizer_and_lone_images

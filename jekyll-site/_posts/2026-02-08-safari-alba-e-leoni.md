@@ -10,7 +10,6 @@ page-status: PENDING
 ---
 
 
-**Buona questa con git mv!**
 
 La sveglia suona alle 4:30 del mattino, un orario che sarebbe brutale in qualsiasi altra circostanza, ma non qui. L'aria è fresca e frizzante, e la promessa di vedere la savana risvegliarsi ci dà la carica.
 
@@ -20,165 +19,81 @@ La giornata è iniziata alla grande con una serie di avvistamenti incredibili, u
 
 Abbiamo iniziato con tre **Gnu**.
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/gnu-morning.jpg" width="400">
-  <p><em>La versione Pixar:</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-gnu-pixar.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/gnu-morning.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-gnu-pixar.png" caption="Tre gnu all'alba" %}
 
 Subito dopo, un branco di circa 20 **Impala**, tra cui una mamma che allattava il suo piccolo.
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/impala-nursing-real.jpg" width="400">
-  <p><em>La versione Pixar:</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-impala-nursing-pixar.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/impala-nursing-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-impala-nursing-pixar.png" caption="Mamma impala che allatta il suo piccolo" %}
 
 Poi è stata la volta di un **Rinoceronte bianco**, con Ale in primo piano pieno di stupore.
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/ale-and-rhino-real.jpg" width="400">
-  <p><em>La versione Pixar:</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-ale-and-rhino-pixar.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/ale-and-rhino-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-ale-and-rhino-pixar.png" caption="Ale e il rinoceronte bianco" %}
 
 Poco dopo, l'avvistamento clou: un **branco di Leoni!** Due adulti e tre cuccioli che riposavano, con una leonessa in perlustrazione.
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/lion-pride-real.jpg" width="400">
-  <p><em>Il branco di Leoni (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/lion-pride-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.png" caption="Il branco di Leoni" %}
 
 E ancora, un enorme branco di **Gnu**, questa volta con una **Zebra** solitaria in mezzo a loro.
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/zebra-and-gnu-herd-real.jpg" width="400">
-  <p><em>Zebra e Gnu (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-zebra-and-gnu-herd-pixar.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/zebra-and-gnu-herd-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-zebra-and-gnu-herd-pixar.png" caption="Zebra e Gnu" %}
 
 Abbiamo anche visto un **"Grey go-away-bird"**, due **Kori Bustards**, sei **Faraone**, un **Gheppio** e delle **antilopi Tsessebe**.
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/go-away-bird-real.jpg" width="400">
-  <p><em>Grey go-away-bird (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-go-away-bird-pixar.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/go-away-bird-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-go-away-bird-pixar.png" caption="Grey go-away-bird" %}
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/kori-bustards-real.jpg" width="400">
-  <p><em>Kori Bustards (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-kori-birds-pixar-v2.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/kori-bustards-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-kori-birds-pixar-v2.png" caption="Kori Bustards" %}
 
 Infine, un incontro ravvicinato con un enorme branco di **Elefanti**, con tanto di cuccioli, che ha regalato a Riccardo l'occasione per un selfie epico!
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/riccardo-elephant-selfie-real.jpg" width="400">
-  <p><em>Selfie con gli Elefanti (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-riccardo-elephant-selfie.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/riccardo-elephant-selfie-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-riccardo-elephant-selfie.png" caption="Selfie con gli Elefanti" %}
 
 ## Relax Post-Safari
 
 Dopo le emozioni del safari e un'ottima colazione, siamo passati dalla piscina prima di un meritato riposo in camera.
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/kids-by-the-pool-real.jpg" width="400">
-  <p><em>I bambini in piscina (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-kids-by-the-pool.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/kids-by-the-pool-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-kids-by-the-pool.png" caption="I bambini in piscina" %}
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/kids-napping-real.jpg" width="400">
-  <p><em>Riposo in camera (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-kids-napping.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/kids-napping-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-kids-napping.png" caption="Riposo in camera" %}
 
 ## Pomeriggio in Viaggio e Safari (Partenza 15:45)
 
 Dopo il riposo, di nuovo in macchina, pronti per la nostra avventura in solitaria! Kate al volante, io e i bambini "terrorizzati e felicissimi". Prossima fermata: Manyane Gate. Ecco la mappa del parco.
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/pilanesberg-map.jpg" width="400">
-  <p><em>La versione "artistica" di Lobby:</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-pilanesberg-infographic-map.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/pilanesberg-map.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-pilanesberg-infographic-map.png" caption="La mappa del Pilanesberg" %}
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/family-car-selfie-real.jpg" width="400">
-  <p><em>Famiglia in auto (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-family-car-selfie.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/family-car-selfie-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-family-car-selfie.png" caption="Famiglia in auto" %}
 
 Abbiamo visto questo magnifico elefante che si abbeverava.
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/elephant-drinking-real.jpg" width="400">
-  <p><em>Elefante che beve (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-elephant-drinking-v2.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/elephant-drinking-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-elephant-drinking-v2.png" caption="Elefante che beve" %}
 
 Subito dopo, ci siamo fermati in un "hide" (un capanno di avvistamento) da cui abbiamo potuto osservare gli elefanti in lontananza. Seby era entusiasta!
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/seby-in-hide-real.jpg" width="400">
-  <p><em>Seby nell'Hide (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-seby-in-hide.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/seby-in-hide-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-seby-in-hide.png" caption="Seby nell'Hide" %}
 
 Abbiamo anche incontrato questo magnifico esemplare di Impala maschio vicino al lago.
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/male-impala-lake-real.jpg" width="400">
-  <p><em>Impala maschio al lago (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-male-impala-lake.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/male-impala-lake-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-male-impala-lake.png" caption="Impala maschio al lago" %}
 
 La nostra prima "conquista" non si è fatta attendere: una magnifica zebra a bordo strada, che ci ha regalato un selfie memorabile con Sebi.
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/family-sebi-zebra-selfie-real.jpg" width="400">
-  <p><em>Selfie con Sebi e la Zebra (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-family-sebi-zebra-selfie.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/family-sebi-zebra-selfie-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-family-sebi-zebra-selfie.png" caption="Selfie con Sebi e la Zebra" %}
 
 Ed ecco un primo piano della nostra amica a strisce.
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/zebra-closeup-real.jpg" width="400">
-  <p><em>Primo piano della Zebra (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-zebra-closeup-pixar.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/zebra-closeup-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-zebra-closeup-pixar.png" caption="Primo piano della Zebra" %}
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/zebra-profile-real.jpg" width="400">
-  <p><em>Zebra di profilo (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-zebra-profile-pixar.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/zebra-profile-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-zebra-profile-pixar.png" caption="Zebra di profilo" %}
 
 Poco dopo, abbiamo avvistato quattro ippopotami che si godevano il fresco, anche se un po' timidi.
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/peeking-hippos-real.jpg" width="400">
-  <p><em>Ippopotami in acqua (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-peeking-hippos.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/peeking-hippos-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-peeking-hippos.png" caption="Ippopotami in acqua" %}
 
 E proprio al tramonto, l'avvistamento che aspettavamo: una giraffa! Anche Kate è riuscita a farsi un selfie con lei.
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/kate-giraffe-selfie-real.jpg" width="400">
-  <p><em>Kate e la Giraffa (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-kate-giraffe-selfie.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/kate-giraffe-selfie-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-kate-giraffe-selfie.png" caption="Kate e la Giraffa" %}
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/giraffe-sunset-real.jpg" width="400">
-  <p><em>Giraffa al tramonto (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-giraffe-sunset.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/giraffe-sunset-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-giraffe-sunset.png" caption="Giraffa al tramonto" %}
 
 ### Meta: La Nascita della Foto "#genio"
 

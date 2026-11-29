@@ -21,43 +21,23 @@ La mattinata è trascorsa in totale relax esplorando e godendoci il lodge prima 
 - **Dente Africano (11:45):** Alessandro ha perso il suo primo dente "africano"!
 - **Piscina e tuffi:** I bambini si sono divertiti un mondo in piscina, assaporando l'atmosfera del lodge.
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260207/2026-02-07-ale-tooth-real.jpg" width="400">
-  <p><em>Alessandro e il suo dente "africano" (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260207/2026-02-07-ale-tooth-pixar.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260207/2026-02-07-ale-tooth-real.jpg" pixar="/assets/images/pixar/20260207/2026-02-07-ale-tooth-pixar.png" caption="Alessandro e il suo dente &quot;africano&quot;" %}
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260207/pool-real.jpg" width="400">
-  <p><em>Momenti in piscina (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260207/pool-pixar.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260207/pool-real.jpg" pixar="/assets/images/pixar/20260207/pool-pixar.png" caption="Momenti in piscina" %}
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260207/2026-02-07-giant-chess-real.jpg" width="400">
-  <p><em>La versione Pixar:</em></p>
-  <img src="/assets/images/pixar/20260207/2026-02-07-giant-chess-pixar.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260207/2026-02-07-giant-chess-real.jpg" pixar="/assets/images/pixar/20260207/2026-02-07-giant-chess-pixar.png" caption="Scacchi giganti" %}
 
 ### Incontri Ravvicinati al Lodge
 
 Alle 13:25 avevamo appena finito un massaggio rilassante e ci preparavamo al pranzo con Alessandro e Sebi, quando c'è stata una sorpresa fuori dalla camera: un gruppo di babbuini curiosi ci ha fatto visita! Poco dopo, alle 13:28, ci siamo concessi un ulteriore momento relax a bordo piscina, magari in attesa del turno successivo per i massaggi.
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260207/2026-02-07-family-hide-real.jpg" width="400">
-  <p><em>In posa con i babbuini (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260207/2026-02-07-family-hide-pixar.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260207/2026-02-07-family-hide-real.jpg" pixar="/assets/images/pixar/20260207/2026-02-07-family-hide-pixar.png" caption="In posa con i babbuini" %}
 
 ### Safari Pomeridiano (dalle 16:30)
 
 Nel pomeriggio, di nuovo sulla jeep per un'altra avventura. Il safari è stato ricco di sorprese, con Ale in prima linea armato di binocolo, pronto a non perdersi nulla.
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260207/2026-02-07-tunnel-real.jpg" width="400">
-  <p><em>Esplorando il tunnel (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260207/2026-02-07-tunnel-pixar.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260207/2026-02-07-tunnel-real.jpg" pixar="/assets/images/pixar/20260207/2026-02-07-tunnel-pixar.png" caption="Esplorando il tunnel" %}
 
 La lista degli avvistamenti è stata impressionante:
 
@@ -74,19 +54,11 @@ La lista degli avvistamenti è stata impressionante:
 
 Il momento che ha elettrizzato tutti è stato l'avvistamento di un **Elefante** davvero vicino. Abbiamo persino fatto un selfie (o quasi)!
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/riccardo-elephant-selfie-real.jpg" width="400">
-  <p><em>Selfie con l'elefante (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260208/2026-02-08-riccardo-elephant-selfie.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/riccardo-elephant-selfie-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-riccardo-elephant-selfie.png" caption="Selfie con l'elefante" %}
 
 E poi, l'incontro ravvicinato tra Ale e il rinoceronte:
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260208/ale-and-rhino-real.jpg" width="400">
-  <p><em>Ale e il rinoceronte (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260207/2026-02-07-sebi-cuddling-rhino-pixar.png" width="100">
-</div>
+{% include captionizer.html original="/assets/images/original/20260208/ale-and-rhino-real.jpg" pixar="/assets/images/pixar/20260207/2026-02-07-sebi-cuddling-rhino-pixar.png" caption="Ale e il rinoceronte" %}
 
 ### Avvistamenti Notturni e Cena BOMA
 
@@ -94,18 +66,9 @@ Al calar della notte, proprio mentre il buio avvolgeva la savana, abbiamo avuto 
 
 Dopo il safari, ci siamo immersi in una tradizione sudafricana: la **Boma dinner**. Una cena fantastica attorno a un grande falò sotto le stelle. L'atmosfera era magica, con musica dal vivo. Alessandro si è persino unito alla band, suonando la marimba con grande entusiasmo!
 
-<div class="image-comparison">
-  <img src="/assets/images/pixar/20260207/2026-02-07-ale-zebra-pixar.png" width="400">
-  <p><em>Ale e le zebre (Pixar)</em></p>
-  <img src="/assets/images/original/20260207/zebras-real.jpg" width="400">
-  <img src="/assets/images/pixar/20260207/zebras-pixar.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/pixar/20260207/2026-02-07-ale-zebra-pixar.png" pixar="/assets/images/original/20260207/zebras-real.jpg" caption="Ale e le zebre" %}
 
-<div class="image-comparison">
-  <img src="/assets/images/original/20260207/savana-landscape-real.jpg" width="400">
-  <p><em>Paesaggio della savana (Pixar):</em></p>
-  <img src="/assets/images/pixar/20260207/savana-landscape-pixar.png" width="400">
-</div>
+{% include captionizer.html original="/assets/images/original/20260207/savana-landscape-real.jpg" pixar="/assets/images/pixar/20260207/savana-landscape-pixar.png" caption="Paesaggio della savana" %}
 
 La serata si è conclusa alla grande e siamo rientrati a tempo di record, tutti a nanna per le 21:00. Domani ci aspetta un'altra levataccia!
 
