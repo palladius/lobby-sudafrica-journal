@@ -1,7 +1,7 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
-# Unit test: every image referenced in a post BODY must exist on disk.
+# Unit test: every image referenced in a post BODY must exist on disk and be non-empty (0-byte stubs count as broken).
 #
 # test_images.rb only checks front matter, <img> tags and ![md](links).
 # It is blind to Liquid includes like:
@@ -41,7 +41,10 @@ module LiquidImages
   end
 
   def missing_images(file)
-    referenced_images(file).reject { |p| File.exist?(File.join(SITE_DIR, p.sub(%r{\A/}, ''))) }
+    referenced_images(file).reject do |p|
+      full = File.join(SITE_DIR, p.sub(%r{\A/}, ''))
+      File.exist?(full) && File.size(full).positive?
+    end
   end
 end
 
