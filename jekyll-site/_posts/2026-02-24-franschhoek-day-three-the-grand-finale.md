@@ -71,7 +71,7 @@ Tentando di raggiungere De Toren, finisco impantanato tra i vigneti. Uno scacco 
 ### La perla: DeMorgenzon
 Facendo manovra, scopro DeMorgenzon. Un binomio vigneto+oliveto che è pura magia mediterranea in Sudafrica.
 
-![DeMorgenzon Entrance](/assets/images/pixar/2026/02/24/1032-demorgenzon-sign.png)
+{% include captionizer.html original="/assets/images/original/2026/02/24/1032-demorgenzon-sign.jpg" pixar="/assets/images/pixar/2026/02/24/1032-demorgenzon-sign.png" caption="DeMorgenzon: Deliveries Only!" %}
 
 {% include captionizer.html original="/assets/images/original/2026/02/24/1033-demorgenzon-ingresso.jpg" pixar="/assets/images/pixar/2026/02/24/1033-demorgenzon-ingresso.png" caption="I pilastri bianchi dell'ingresso di DeMorgenzon, tra cipressi, ulivi e lavanda" %}
 
