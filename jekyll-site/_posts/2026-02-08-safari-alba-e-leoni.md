@@ -6,10 +6,13 @@ date: 2026-02-08 10:30:00 +0200
 categories: diario
 thumbnail-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.png
 cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.png
-page-status: PENDING
+page-status: REVIEWED
+reviewed: true
 ---
 
 
+
+{% include audio_story.html it="/assets/audio/2026/02/08/racconto-it.mp3" en="/assets/audio/2026/02/08/story-en.mp3" %}
 
 La sveglia suona alle 4:30 del mattino, un orario che sarebbe brutale in qualsiasi altra circostanza, ma non qui. L'aria è fresca e frizzante, e la promessa di vedere la savana risvegliarsi ci dà la carica.
 
@@ -134,18 +137,20 @@ Domani ci aspetta il parco acquatico di Sun City! I bambini sono carichissimi.
 
 ---
 
-## Riepilogo Avvistamenti di Oggi
-
-| Animale            | Conteggio         | Thumbnail                                                                                                                                          |
-| :----------------- | :---------------- | :------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Elefante           | 1 (branco)        | [![thumb](/assets/images/original/20260208/riccardo-elephant-selfie-real.jpg)](/assets/images/original/20260208/riccardo-elephant-selfie-real.jpg) |
-| Faraona            | 6                 | _(no photo)_                                                                                                                                       |
-| Gheppio            | 1                 | _(no photo)_                                                                                                                                       |
-| Gnu                | 1 (branco enorme) | [![thumb](/assets/images/original/20260208/gnu-morning.jpg)](/assets/images/original/20260208/gnu-morning.jpg)                                     |
-| Grey go-away-bird  | 1                 | [![thumb](/assets/images/original/20260208/go-away-bird-real.jpg)](/assets/images/original/20260208/go-away-bird-real.jpg)                         |
-| Impala             | 20                | [![thumb](/assets/images/original/20260208/impala-nursing-real.jpg)](/assets/images/original/20260208/impala-nursing-real.jpg)                     |
-| Kori Bustard       | 2                 | [![thumb](/assets/images/pixar/20260208/2026-02-08-kori-birds-pixar-v2.png)](/assets/images/pixar/20260208/2026-02-08-kori-birds-pixar-v2.png)     |
-| Leone              | 1 branco (5)      | [![thumb](/assets/images/original/20260208/lion-pride-real.jpg)](/assets/images/original/20260208/lion-pride-real.jpg)                             |
-| Rinoceronte bianco | 1                 | [![thumb](/assets/images/original/20260208/ale-and-rhino-real.jpg)](/assets/images/original/20260208/ale-and-rhino-real.jpg)                       |
-| Tsessebe           | 1+                | [![thumb](/assets/images/original/20260208/tsessebe-antelopes-real.jpg)](/assets/images/original/20260208/tsessebe-antelopes-real.jpg)             |
-| Zebra              | 1                 | [![thumb](/assets/images/original/20260208/zebra-and-gnu-herd-real.jpg)](/assets/images/original/20260208/zebra-and-gnu-herd-real.jpg)             |
+{% capture sightings %}
+🦁|Leoni|5 (branco)|/assets/images/original/20260208/lion-pride-real.jpg
+🐘|Elefanti|branco + cuccioli|/assets/images/original/20260208/08d-cucciolo-elefante-fiume.jpg
+🦏|Rinoceronte bianco|1|/assets/images/original/20260208/ale-and-rhino-real.jpg
+🦒|Giraffa|1|/assets/images/original/20260208/giraffe-sunset-real.jpg
+🦛|Ippopotami|4|/assets/images/original/20260208/peeking-hippos-real.jpg
+🦓|Zebre|2|/assets/images/original/20260208/zebra-closeup-real.jpg
+🐃|Gnu|branco enorme|/assets/images/original/20260208/gnu-morning.jpg
+🦌|Impala|20+|/assets/images/original/20260208/impala-nursing-real.jpg
+🦌|Tsessebe|1+|/assets/images/original/20260208/tsessebe-antelopes-real.jpg
+🐺|Sciacallo|1|/assets/images/original/20260208/05b-sciacallo.jpg
+🐦|Grey go-away-bird|1|/assets/images/original/20260208/go-away-bird-real.jpg
+🦤|Kori Bustard|2|/assets/images/pixar/20260208/2026-02-08-kori-birds-pixar-v2.png
+🦃|Faraona|6|
+🦅|Gheppio|1|
+{% endcapture %}
+{% include sightings.html items=sightings title="🔭 Riepilogo Avvistamenti di Oggi" %}

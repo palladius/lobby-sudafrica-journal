@@ -1,0 +1,62 @@
+{% comment %}
+  Compact "sightings" grid: small round thumbnails + emoji + name + count badge.
+  Usage:
+    {% capture sightings %}
+    🐘|Elefante|branco|/assets/images/original/20260208/riccardo-elephant-selfie-real.jpg
+    🦃|Faraona|6|
+    {% endcapture %}
+    {% include sightings.html items=sightings title="Avvistamenti di oggi" %}
+  Format per line: emoji|name|count|image (image optional).
+{% endcomment %}
+<style>
+  .sightings-wrap { margin: 1.5rem 0 2rem 0; }
+  .sightings-title { font-size: 1.1rem; font-weight: 700; margin: 0 0 .8rem 0; }
+  .sightings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(118px, 1fr));
+    gap: 10px;
+  }
+  .sighting-card {
+    display: flex; flex-direction: column; align-items: center; text-align: center;
+    padding: 10px 6px 8px; border-radius: 14px;
+    background: linear-gradient(180deg, #fffaf0 0%, #f4efe2 100%);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: transform .15s ease;
+    text-decoration: none !important; color: inherit !important;
+  }
+  .sighting-card:hover { transform: translateY(-2px) scale(1.03); }
+  .sighting-thumb {
+    width: 64px; height: 64px; border-radius: 50%; object-fit: cover;
+    border: 3px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,0.18); margin-bottom: 6px;
+  }
+  .sighting-emoji-big {
+    width: 64px; height: 64px; border-radius: 50%; margin-bottom: 6px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 2rem; background: #fff; box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+  }
+  .sighting-name { font-size: .85rem; font-weight: 600; line-height: 1.15; }
+  .sighting-count {
+    margin-top: 4px; font-size: .72rem; font-weight: 700; color: #fff;
+    background: #6b8e23; border-radius: 999px; padding: 1px 8px;
+  }
+</style>
+<div class="sightings-wrap">
+  {% if include.title %}<div class="sightings-title">{{ include.title }}</div>{% endif %}
+  <div class="sightings-grid">
+  {% assign lines = include.items | strip | newline_to_br | split: "<br />" %}
+  {% for line in lines %}
+    {% assign l = line | strip %}
+    {% if l == "" %}{% continue %}{% endif %}
+    {% assign f = l | split: "|" %}
+    {% assign emoji = f[0] | strip %}{% assign name = f[1] | strip %}{% assign count = f[2] | strip %}{% assign img = f[3] | strip %}
+    {% if img != "" %}<a class="sighting-card" href="{{ img }}">
+      <img class="sighting-thumb" src="{{ img }}" alt="{{ name }}" loading="lazy">
+    {% else %}<div class="sighting-card">
+      <div class="sighting-emoji-big">{{ emoji }}</div>
+    {% endif %}
+      <div class="sighting-name">{% if img != "" %}{{ emoji }} {% endif %}{{ name }}</div>
+      {% if count != "" %}<div class="sighting-count">{{ count }}</div>{% endif %}
+    {% if img != "" %}</a>{% else %}</div>{% endif %}
+  {% endfor %}
+  </div>
+</div>
