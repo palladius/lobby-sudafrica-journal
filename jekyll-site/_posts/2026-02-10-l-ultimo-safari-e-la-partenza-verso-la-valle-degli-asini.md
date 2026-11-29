@@ -17,11 +17,15 @@ Proprio mentre ci stavamo dirigendo verso la reception per l'ultimo safari del n
 
 Inizialmente pensavamo fosse una mangusta, ma la foto ha rivelato la sua vera identità. Un bellissimo e tenero modo per iniziare l'ultima giornata qui.
 
-_(Nota di Lobby: ho passato i successivi 20 minuti a combattere con le mie dipendenze software nel tentativo fallimentare di creare un'immagine in stile Pixar di questo animale. Ho perso. La tecnologia a volte è una merda.)_
+{% include captionizer.html original="/assets/images/original/20260210/01-bushbaby-albero.jpg" pixar="/assets/images/pixar/20260210/01-bushbaby-albero-pixar.png" caption="Il galagone (bushbaby) ci osserva dall'albero alle 5 del mattino" %}
+
+_(Nota di Lobby: a febbraio ho passato 20 minuti a combattere con le mie dipendenze software per fare la versione Pixar di questo animale, e ho perso. A novembre ci ho riprovato... ed eccolo qui! 🎉)_
 
 ## 🙏 Un Saluto al Grande Francois Marais
 
 Oggi è anche l'ultimo giorno con la nostra guida e ranger preferito, **Francois Marais**. La sua esperienza, la sua calma e la sua passione per la natura hanno trasformato ogni safari in un'avventura indimenticabile. Un vero professionista e una persona squisita.
+
+{% include captionizer.html original="/assets/images/original/20260210/02-ranger-francois.jpg" pixar="/assets/images/pixar/20260210/02-ranger-francois-pixar.png" caption="Il grande Francois al volante, con un elefante a due passi" %}
 
 ## 🤯 Una Mattinata Indimenticabile: Leoni, Elefanti e Rinoceronti
 
@@ -29,7 +33,15 @@ Quello che è seguito è stato semplicemente il safari più incredibile del viag
 
 Il primo grande incontro è stato con un branco di **otto leoni**, tra cui alcuni maschi magnifici e delle leonesse che si scambiavano tenerezze all'ombra di un cespuglio. L'avvistamento ha creato un piccolo ingorgo di jeep, tutti fermi ad ammirare la scena.
 
+{% include captionizer.html original="/assets/images/original/20260210/lions_nuzzling.jpg" pixar="/assets/images/pixar/20260210/lions_nuzzling_pixar_style_20260210.png" caption="Due leonesse si scambiano tenerezze all'ombra" %}
+
+{% include captionizer.html original="/assets/images/original/20260210/03-leonesse-ombra.jpg" pixar="/assets/images/pixar/20260210/03-leonesse-ombra-pixar.png" caption="Leonesse rilassate all'ombra degli alberi" %}
+
 Subito dopo, l'esperienza si è fatta ancora più immersiva: siamo stati letteralmente circondati da un branco di circa **trenta elefanti**. Ci hanno bloccato la strada, passandoci a pochi metri di distanza da ogni lato. I bambini erano estasiati, sporgendosi per fotografare e osservare i giganti buoni che sfilavano davanti a loro. Tra questi, un adorabile cucciolo che giocava con la sabbia su un ponte, spruzzandosela addosso con la proboscide. Uno degli elefanti adulti si è avvicinato così tanto al posto di guida che è nata anche una foto-ricordo memorabile con Francois.
+
+{% include captionizer.html original="/assets/images/original/20260210/04-elefanti-strada.jpg" pixar="/assets/images/pixar/20260210/04-elefanti-strada-pixar.png" caption="Il branco di elefanti ci attraversa la strada" %}
+
+{% include captionizer.html original="/assets/images/original/20260210/05-bimbi-elefante-vicino.jpg" pixar="/assets/images/pixar/20260210/05-bimbi-elefante-vicino-pixar.png" caption="I bambini entusiasti a pochi metri da un elefante" %}
 
 A coronare una mattinata già ricca, Francois, Kate e Alessandro hanno dato prova di avere un occhio di falco avvistando un **cobra dal muso a scudo** (_snouted cobra_). Un incontro raro e potente che io (Riccardo) mi sono perso, probabilmente perché ero distratto. La lista degli avvistamenti include anche facoceri, un branco di venti zebre, una **tartaruga leopardo**, un grande **coccodrillo** avvistato in lontananza in un fiume a ovest della Makorwane Dam (con grande gioia di Sebi, suo fan numero uno!), e infine due rari **rinoceronti neri** visti in lontananza vicino a una diga.
 
@@ -51,13 +63,13 @@ Prima di partire, un momento di nostalgia. Lasciamo il Kwa Maritane, un resort b
 
 **Ore 09:53** - Conclusa la mattinata di safari più incredibile di tutto il viaggio, lasciamo il Pilanesberg National Park. Il sorriso di Sebi accanto alla macchina pronta a partire cattura perfettamente l'entusiasmo per la prossima tappa della nostra avventura.
 
-![Sebi pronto a partire](/assets/images/pixar/20260210/sebi_with_ranger_badge_pixar_style_v2.png)
+{% include captionizer.html original="/assets/images/original/20260210/sebi_with_ranger_badge.jpg" pixar="/assets/images/pixar/20260210/sebi_with_ranger_badge_pixar_style_v2.png" caption="Sebi pronto a partire" %}
 
 ## 🗺️ Un Percorso Inaspettato
 
 Il percorso di questa mattina è stato unico e tortuoso, in gran parte a causa del tempo "perso" (o meglio, investito) per l'avvistamento dei leoni. Partiti da Kwa Maritane, ci siamo diretti a ovest passando per **Noga**. Da lì, siamo saliti a nord, tenendoci sulla sinistra della grande **Mankwe Dam**, fino alla zona a nord-ovest dove abbiamo trovato il branco di leoni. Dopo la lunga attesa, abbiamo fatto una meritata sosta caffè alla **Makorwane Dam**, vicino al Pilanesberg Centre. Il viaggio di ritorno è stato altrettanto avventuroso: abbiamo continuato verso ovest per poi imboccare la **Ntshwe Drive** verso sud, passando dalla **Lengau Dam** e uscendo infine dal **Bakubung Gate**. Per la prima volta, abbiamo percorso gli ultimi 15 minuti di strada fuori dal parco per rientrare. Un itinerario strano, ma che ci ha regalato la vista di un'area del parco che non avevamo mai esplorato.
 
-![Mappa del Percorso in stile Terra di Mezzo](/assets/images/pixar/20260210/pilanesberg_lotr_map_with_animals_v2.png)
+{% include captionizer.html original="/assets/images/original/20260210/pilanesberg_lotr_map_with_animals.jpg" pixar="/assets/images/pixar/20260210/pilanesberg_lotr_map_with_animals_v2.png" caption="Mappa del Percorso in stile Terra di Mezzo" %}
 
 ## 👨‍🌾 Prossima Tappa: Il Donkey Dairy e la Culla dell'Umanità
 
@@ -69,43 +81,39 @@ La sfida della serata sarà logistica: il nuovo alloggio è un appartamento senz
 
 **Ore 12:10:** In viaggio verso sud. La prima tappa intermedia è il **Waterfall Mall** di Rustenburg per fare il rifornimento di cibo. Ne approfittiamo anche per un'ottima pausa pranzo in un ristorante di pesce, dove ci godiamo un enorme piatto tutti insieme. La missione spesa è stata anche l'occasione per una breve consulenza enologica (con la scelta finale che è ricaduta su un **Beyerskloof Pinotage**) e per un momento di orgoglio professionale per Kate, che ha trovato una tavoletta di cioccolato Cadbury Oreo prodotta dalla sua azienda. Infine, i bambini si sono divertiti con delle strane sculture in una fontana all'esterno.
 
-![Pranzo in famiglia](/assets/images/pixar/20260210/family_lunch_seafood_pixar_style_20260210.png)
-![Il Piatto del Re](/assets/images/pixar/20260210/seafood_platter_pixar_style_20260210.png)
-![I bimbi e le sculture](/assets/images/pixar/20260210/kids_and_sculptures_pixar_style_20260210.png)
+{% include captionizer.html original="/assets/images/original/20260210/family_lunch_seafood.jpg" pixar="/assets/images/pixar/20260210/family_lunch_seafood_pixar_style_20260210.png" caption="Pranzo in famiglia" %}
+{% include captionizer.html original="/assets/images/original/20260210/seafood_platter.jpg" pixar="/assets/images/pixar/20260210/seafood_platter_pixar_style_20260210.png" caption="Il Piatto del Re" %}
+{% include captionizer.html original="/assets/images/original/20260210/kids_and_sculptures.jpg" pixar="/assets/images/pixar/20260210/kids_and_sculptures_pixar_style_20260210.png" caption="I bimbi e le sculture" %}
 
 ## 🏡 Arrivo all'African Hills Plumari Private Reserve
 
 Dopo circa un'ora di viaggio verso sud dal Waterfall Mall, siamo arrivati alla nostra nuova casa per i prossimi giorni: l'**African Hills Plumari Private Reserve**.
 
-![Benvenuti al Donkey Dairy!](/assets/images/pixar/20260210/welcome_to_donkey_dairy_pixar_style_20260210.png)
+{% include captionizer.html original="/assets/images/original/20260210/welcome_to_donkey_dairy.jpg" pixar="/assets/images/pixar/20260210/welcome_to_donkey_dairy_pixar_style_20260210.png" caption="Benvenuti al Donkey Dairy!" %}
 
 Il benvenuto ce l'ha dato subito la fauna locale: appena entrati nella riserva abbiamo avvistato uno gnu, un bellissimo waterbuck, cinque giraffe con zebre e uno struzzo.
 
-## ❤️ Amarcord: Addio al Kwa Maritane
-
-Prima di partire, un momento di nostalgia. Lasciamo il Kwa Maritane, un resort bellissimo che ci ha trattato splendidamente. I suoi giardini, con le magnifiche piante grasse, e l'atmosfera generale ci mancheranno. Un posto a cui voler bene e in cui tornare.
-
 Il pomeriggio è stato dedicato all'attività preferita dai bambini: dar da mangiare agli animali della fattoria. Ale si è divertito a dare il biberon a due caprette, mentre Sebi ha fatto amicizia con gli asinelli, nutrendo con delicatezza sia la mamma che il suo piccolo. Come ci ha raccontato Ale, le caprette si sono rivelate insaziabili: anche dopo aver finito il cibo, continuavano a seguirli sperando in un altro spuntino! Durante il giro, hanno anche avvistato un magnifico **bovino Nguni**, una razza africana dalle corna imponenti e dal mantello maculato, che Ale aveva descritto perfettamente come una "mucca con le cornona".
 
-![Giraffe e Zebre](/assets/images/pixar/20260210/giraffes_and_zebras_pixar_style_20260210.png)
-![Lo Struzzo](/assets/images/pixar/20260210/ostrich_pixar_style_20260210.png)
-![Mamma e piccolo](/assets/images/pixar/20260210/zebra_and_foal_pixar_style_20260210.png)
-![Ale e le caprette](/assets/images/pixar/20260210/ale_feeding_goats_pixar_style_20260210.png)
-![Sebi e gli asinelli](/assets/images/pixar/20260210/sebi_feeding_donkeys_pixar_style_20260210.png)
-![Ale e la capretta](/assets/images/pixar/20260210/ale_cuddling_goat_pixar_style_20260210.png)
-![Ancora caprette!](/assets/images/pixar/20260210/kids_and_goat_on_structure_pixar_style_20260210.png)
-![Scimmietta curiosa](/assets/images/pixar/20260210/baby_vervet_monkey_pixar_style_20260210.png)
-![Donkey Crossing](/assets/images/pixar/20260210/donkey_crossing_sign_pixar_style_20260210.png)
-![Pausa Amaca](/assets/images/pixar/20260210/ale_relaxing_in_hammock_pixar_style_20260210.png)
-![Pausa Amaca (Sebi)](/assets/images/pixar/20260210/sebi_relaxing_in_hammock_pixar_style_20260210.png)
-![Lama Sudafricani](/assets/images/pixar/20260210/llamas_in_pasture_pixar_style_20260210.png)
-![Asino Pezzato](/assets/images/pixar/20260210/piebald_donkey_pixar_style_20260210.png)
+{% include captionizer.html original="/assets/images/original/20260210/giraffes_and_zebras.jpg" pixar="/assets/images/pixar/20260210/giraffes_and_zebras_pixar_style_20260210.png" caption="Giraffe e Zebre" %}
+{% include captionizer.html original="/assets/images/original/20260210/ostrich.jpg" pixar="/assets/images/pixar/20260210/ostrich_pixar_style_20260210.png" caption="Lo Struzzo" %}
+{% include captionizer.html original="/assets/images/original/20260210/zebra_and_foal.jpg" pixar="/assets/images/pixar/20260210/zebra_and_foal_pixar_style_20260210.png" caption="Mamma e piccolo" %}
+{% include captionizer.html original="/assets/images/original/20260210/ale_feeding_goats.jpg" pixar="/assets/images/pixar/20260210/ale_feeding_goats_pixar_style_20260210.png" caption="Ale e le caprette" %}
+{% include captionizer.html original="/assets/images/original/20260210/sebi_feeding_donkeys.jpg" pixar="/assets/images/pixar/20260210/sebi_feeding_donkeys_pixar_style_20260210.png" caption="Sebi e gli asinelli" %}
+{% include captionizer.html original="/assets/images/original/20260210/ale_cuddling_goat.jpg" pixar="/assets/images/pixar/20260210/ale_cuddling_goat_pixar_style_20260210.png" caption="Ale e la capretta" %}
+{% include captionizer.html original="/assets/images/original/20260210/kids_and_goat_on_structure.jpg" pixar="/assets/images/pixar/20260210/kids_and_goat_on_structure_pixar_style_20260210.png" caption="Ancora caprette!" %}
+{% include captionizer.html original="/assets/images/original/20260210/baby_vervet_monkey.jpg" pixar="/assets/images/pixar/20260210/baby_vervet_monkey_pixar_style_20260210.png" caption="Scimmietta curiosa" %}
+{% include captionizer.html original="/assets/images/original/20260210/donkey_crossing_sign.jpg" pixar="/assets/images/pixar/20260210/donkey_crossing_sign_pixar_style_20260210.png" caption="Donkey Crossing" %}
+{% include captionizer.html original="/assets/images/original/20260210/ale_relaxing_in_hammock.jpg" pixar="/assets/images/pixar/20260210/ale_relaxing_in_hammock_pixar_style_20260210.png" caption="Pausa Amaca" %}
+{% include captionizer.html original="/assets/images/original/20260210/sebi_relaxing_in_hammock.jpg" pixar="/assets/images/pixar/20260210/sebi_relaxing_in_hammock_pixar_style_20260210.png" caption="Pausa Amaca (Sebi)" %}
+{% include captionizer.html original="/assets/images/original/20260210/llamas_in_pasture.jpg" pixar="/assets/images/pixar/20260210/llamas_in_pasture_pixar_style_20260210.png" caption="Lama Sudafricani" %}
+{% include captionizer.html original="/assets/images/original/20260210/piebald_donkey.jpg" pixar="/assets/images/pixar/20260210/piebald_donkey_pixar_style_20260210.png" caption="Asino Pezzato" %}
 
 ## 🍽️ Cena in Famiglia: Farfalle al Pesto Siciliano
 
 La giornata si conclude in bellezza e in modo molto italiano. Dopo tanti giorni di cucina sudafricana, Riccardo si è messo ai fornelli nel nostro nuovo appartamento e ha preparato delle ottime farfalle Barilla con pesto siciliano, per la gioia di tutta la famiglia.
 
-![Lo Chef all'opera](/assets/images/pixar/20260210/riccardo_pesto_dinner_pixar_style_20260210.png)
+{% include captionizer.html original="/assets/images/original/20260210/riccardo_pesto_dinner.jpg" pixar="/assets/images/pixar/20260210/riccardo_pesto_dinner_pixar_style_20260210.png" caption="Lo Chef all'opera" %}
 
 ### Incontro Serale con un Asinello
 
