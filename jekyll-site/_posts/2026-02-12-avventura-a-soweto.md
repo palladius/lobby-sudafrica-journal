@@ -6,10 +6,13 @@ date: 2026-02-12 09:00:00 +0200
 categories: diario
 cover-img: /assets/images/2026-02-12/2026-02-25-19-11-03-kate-and-ale-tuktuk-pixar.png
 thumbnail-img: /assets/images/2026-02-12/2026-02-25-19-07-40-sebi-and-tuktuk.jpg
-page-status: PENDING
+page-status: REVIEWED
+reviewed: true
 ---
 
 # 12 Febbraio 2026: Avventura a Soweto, Hop-On Bus e Carnazza
+
+{% include audio_story.html it="/assets/audio/2026/02/12/racconto-it.mp3" en="/assets/audio/2026/02/12/story-en.mp3" %}
 
 ## Capitolo 1: Lebo's Soweto e il Tour in Tuk-Tuk
 
@@ -31,25 +34,25 @@ L'entusiasmo per l'inizio del tour è palpabile, soprattutto quello di Seby, inc
 
 {% include captionizer.html original="/assets/images/2026-02-12/2026-02-25-19-07-40-sebi-and-tuktuk.jpg" pixar="/assets/images/2026-02-12/2026-02-25-19-07-54-sebi-and-tuktuk-pixar.png" caption="Seby e il Tuk-Tuk" %}
 
-La famiglia si divide in due tuk-tuk per esplorare le vie della township, con Kate e Ale da una parte e Riccardo e Seby dall'altra.
+La famiglia si divide in due tuk-tuk, con Kate e Ale da una parte e Riccardo e Seby dall'altra. Abbiamo scelto apposta un giro che passasse per la **zona più povera di Soweto**: lì non si potevano fare foto, quindi quella parte non è documentata, ma ci resterà impressa a lungo. Vedere con i nostri occhi le condizioni in cui vivono queste persone nel ghetto è stato forte, e importante anche per i bambini.
 
 {% include captionizer.html original="/assets/images/2026-02-12/2026-02-25-19-10-49-kate-and-ale-tuktuk.jpg" pixar="/assets/images/2026-02-12/2026-02-25-19-11-03-kate-and-ale-tuktuk-pixar.png" caption="Kate e Ale in Tuk-Tuk" %}
 
 ## Capitolo 2: Vilakazi Street e la Casa di Mandela
 
-La tappa più emozionante: **Vilakazi Street**, l'unica strada al mondo dove hanno abitato due premi Nobel per la pace, Nelson Mandela e Desmond Tutu. Fuori dalla **Mandela House** un gruppo di danzatori in costume tradizionale si prepara a esibirsi.
+Finita la visita al ghetto, ci spostiamo verso il centro, tra negozi e bancarelle, fino alla tappa più emozionante: **Vilakazi Street**, l'unica strada al mondo dove hanno abitato due premi Nobel per la pace, Nelson Mandela e Desmond Tutu. Fuori dalla **Mandela House** un gruppo di danzatori in costume tradizionale si prepara a esibirsi.
 
 {% include captionizer.html original="/assets/images/2026-02-12/vilakazi-danzatori-tradizionali.jpg" pixar="/assets/images/2026-02-12/vilakazi-danzatori-tradizionali-pixar.png" caption="Danzatori tradizionali fuori dalla Mandela House in Vilakazi Street" %}
 
 Seby posa fiero davanti al memoriale con la grande "M", e dentro la casa in mattoni rossi ammiriamo i cimeli, le foto e la poltrona di famiglia di Madiba.
 
-![Seby davanti al memoriale di Nelson Rolihlahla Mandela](/assets/images/2026-02-12/seby-mandela-memorial.jpg)
+{% include captionizer.html original="/assets/images/2026-02-12/seby-mandela-memorial-m.jpg" pixar="/assets/images/2026-02-12/seby-mandela-memorial-m-pixar.png" caption="Seby davanti alla grande M del memoriale di Nelson Mandela" %}
 
 {% include captionizer.html original="/assets/images/2026-02-12/mandela-house-interno.jpg" pixar="/assets/images/2026-02-12/mandela-house-interno-pixar.png" caption="Ale, Seby e Kate dentro la Mandela House, tra i cimeli di Madiba" %}
 
 ## Capitolo 3: Pomeriggio sul Bus Hop-On Hop-Off
 
-Nel pomeriggio saliamo sul **bus rosso a due piani** hop-on hop-off per un giro di Johannesburg dal piano scoperto, tra palazzi di mattoni e quartieri moderni.
+Nel pomeriggio saliamo sul **bus rosso a due piani** hop-on hop-off per un giro di Johannesburg dal piano scoperto, tra palazzi di mattoni e quartieri moderni, con sosta per un **pranzo di sushi** nella zona fighetta di **Melrose Arch**, tra Nelson Mandela Square e le gallerie d'arte.
 
 {% include captionizer.html original="/assets/images/2026-02-12/hopon-ale-bus.jpg" pixar="/assets/images/2026-02-12/hopon-ale-bus-pixar.png" caption="Ale felice sul bus hop-on, con le cuffie dell'audioguida" %}
 
@@ -61,7 +64,7 @@ Tappa a **Melrose Arch**, con le sue sculture pazzesche: la gigantesca **lepre c
 
 {% include captionizer.html original="/assets/images/2026-02-12/bimbi-melrose-gallery-scultura.jpg" pixar="/assets/images/2026-02-12/bimbi-melrose-gallery-scultura-pixar.png" caption="Ale e Seby con la scultura di legno davanti alla Melrose Gallery" %}
 
-E prima di cena, una partita ai **videogiochi**: Seby al volante di Asphalt 9, terzo posto e urlo di gioia!
+Nel tardo pomeriggio, tutti stanchi, torniamo a casa con l'aria condizionata a palla. Poi una partita ai **videogiochi**: Seby al volante di Asphalt 9, terzo posto e urlo di gioia!
 
 {% include captionizer.html original="/assets/images/2026-02-12/seby-asphalt-arcade.jpg" pixar="/assets/images/2026-02-12/seby-asphalt-arcade-pixar.png" caption="Seby pilota scatenato ad Asphalt 9: terzo posto!" %}
 
