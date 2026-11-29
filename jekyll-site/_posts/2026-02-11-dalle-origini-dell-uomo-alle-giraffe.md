@@ -54,6 +54,6 @@ Dentro l'albergo c'è anche un centro commerciale con una sala giochi: autoscont
 
 ### Epilogo: Shopping e Sushi
 
-In serata un po' di shopping al centro commerciale (forse è proprio qui che abbiamo comprato il pallone del Sudafrica!) e poi cena con un po' di sushi da **Fugazi**.
+In serata un po' di shopping al centro commerciale (forse è proprio qui che abbiamo comprato il pallone del Sudafrica!). Passando davanti all'insegna di **Fugazi** non ho resistito a fotografarla: mi ricorda troppo *The Wolf of Wall Street*! A cena però siamo andati a mangiare sushi in tutt'altro posto, a 300 metri da lì: prima a destra, dentro un altro mall, e subito il primo locale a sinistra. Di quel sushi non c'è nemmeno una foto, ma me lo ricordo benissimo.
 
-{% include captionizer.html original="/assets/images/2026-02-11/2026-02-25-18-52-19-fugazi-dinner.jpg" pixar="/assets/images/2026-02-11/2026-02-25-18-52-32-fugazi-dinner-pixar.png" caption="Cena da Fugazi" %}
+{% include captionizer.html original="/assets/images/2026-02-11/2026-02-25-18-52-19-fugazi-dinner.jpg" pixar="/assets/images/2026-02-11/2026-02-25-18-52-32-fugazi-dinner-pixar.png" caption="L'insegna di Fugazi, alla Wolf of Wall Street" %}

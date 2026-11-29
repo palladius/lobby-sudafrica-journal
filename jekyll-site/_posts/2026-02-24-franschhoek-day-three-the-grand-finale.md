@@ -6,6 +6,7 @@ date: 2026-02-24 08:00:00 +0200
 categories: diario
 cover-img: /assets/images/pixar/2026/02/24/1800-airport-route-map.png
 thumbnail-img: /assets/images/pixar/2026/02/24/1013-jordan-vineyards.png
+page-status: REVIEWED
 reviewed: true
 ---
 

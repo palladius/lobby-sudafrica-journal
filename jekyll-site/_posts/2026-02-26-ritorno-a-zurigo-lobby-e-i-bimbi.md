@@ -6,7 +6,8 @@ date: 2026-02-26 10:15:00 +0100
 categories: diario
 cover-img: /assets/images/pixar/2026/02/26/02-zurigo-ritorno-con-ale-e-seby-pixar.png
 thumbnail-img: /assets/images/pixar/2026/02/26/01-zurigo-google-camion-bianchi-lobster-pixar.png
-page-status: PENDING
+page-status: REVIEWED
+reviewed: true
 ---
 
 # 26 Febbraio 2026: Ritorno a Zurigo, "Lobby" da Google e il Riabbraccio con Ale e Seby
