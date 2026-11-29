@@ -15,6 +15,10 @@ La sveglia suona alle 4:30 del mattino, un orario che sarebbe brutale in qualsia
 
 ## Safari del Mattino (dalle 5:30)
 
+All'alba la valle del Pilanesberg si accende di rosa, con le mongolfiere che salgono lente all'orizzonte.
+
+{% include captionizer.html original="/assets/images/original/20260208/00-alba-mongolfiere-pilanesberg.jpg" pixar="/assets/images/pixar/20260208/00-alba-mongolfiere-pilanesberg-pixar.png" caption="Alba sul Pilanesberg con le mongolfiere all'orizzonte" %}
+
 La giornata è iniziata alla grande con una serie di avvistamenti incredibili, uno dopo l'altro.
 
 Abbiamo iniziato con tre **Gnu**.
@@ -29,6 +33,9 @@ Poi è stata la volta di un **Rinoceronte bianco**, con Ale in primo piano pieno
 
 {% include captionizer.html original="/assets/images/original/20260208/ale-and-rhino-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-ale-and-rhino-pixar.png" caption="Ale e il rinoceronte bianco" %}
 
+
+{% include captionizer.html original="/assets/images/original/20260208/03b-famiglia-jeep-rinoceronti.jpg" pixar="/assets/images/pixar/20260208/03b-famiglia-jeep-rinoceronti-pixar.png" caption="Foto di famiglia sul fuoristrada, con i rinoceronti alle spalle" %}
+
 Poco dopo, l'avvistamento clou: un **branco di Leoni!** Due adulti e tre cuccioli che riposavano, con una leonessa in perlustrazione.
 
 {% include captionizer.html original="/assets/images/original/20260208/lion-pride-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.png" caption="Il branco di Leoni" %}
@@ -36,6 +43,13 @@ Poco dopo, l'avvistamento clou: un **branco di Leoni!** Due adulti e tre cucciol
 E ancora, un enorme branco di **Gnu**, questa volta con una **Zebra** solitaria in mezzo a loro.
 
 {% include captionizer.html original="/assets/images/original/20260208/zebra-and-gnu-herd-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-zebra-and-gnu-herd-pixar.png" caption="Zebra e Gnu" %}
+
+
+Tra l'erba alta spunta anche uno **sciacallo dalla gualdrappa**, e un'impala ci attraversa la strada con un salto spettacolare!
+
+{% include captionizer.html original="/assets/images/original/20260208/05b-sciacallo.jpg" pixar="/assets/images/pixar/20260208/05b-sciacallo-pixar.png" caption="Lo sciacallo dalla gualdrappa tra l'erba alta" %}
+
+{% include captionizer.html original="/assets/images/original/20260208/05c-impala-salto.jpg" pixar="/assets/images/pixar/20260208/05c-impala-salto-pixar.png" caption="Un'impala immortalata a mezz'aria mentre salta la strada" %}
 
 Abbiamo anche visto un **"Grey go-away-bird"**, due **Kori Bustards**, sei **Faraone**, un **Gheppio** e delle **antilopi Tsessebe**.
 
@@ -46,6 +60,17 @@ Abbiamo anche visto un **"Grey go-away-bird"**, due **Kori Bustards**, sei **Far
 Infine, un incontro ravvicinato con un enorme branco di **Elefanti**, con tanto di cuccioli, che ha regalato a Riccardo l'occasione per un selfie epico!
 
 {% include captionizer.html original="/assets/images/original/20260208/riccardo-elephant-selfie-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-riccardo-elephant-selfie.png" caption="Selfie con gli Elefanti" %}
+
+
+I bambini sono al settimo cielo: il branco scende verso l'acqua, e un cucciolo si mette a sguazzare nel fiume a pochi metri da noi.
+
+{% include captionizer.html original="/assets/images/original/20260208/08b-bimbi-felici-jeep.jpg" pixar="/assets/images/pixar/20260208/08b-bimbi-felici-jeep-pixar.png" caption="Ale e Seby felici sul fuoristrada" %}
+
+{% include captionizer.html original="/assets/images/original/20260208/08c-elefanti-verso-pozza.jpg" pixar="/assets/images/pixar/20260208/08c-elefanti-verso-pozza-pixar.png" caption="Il branco di elefanti in cammino verso la pozza" %}
+
+{% include captionizer.html original="/assets/images/original/20260208/08d-cucciolo-elefante-fiume.jpg" pixar="/assets/images/pixar/20260208/08d-cucciolo-elefante-fiume-pixar.png" caption="Un cucciolo di elefante sguazza felice nel fiume" %}
+
+{% include captionizer.html original="/assets/images/original/20260208/08e-mamma-figlio-jeep-elefanti.jpg" pixar="/assets/images/pixar/20260208/08e-mamma-figlio-jeep-elefanti-pixar.png" caption="Mamma e figlio sorridenti, con gli elefanti alle spalle" %}
 
 ## Relax Post-Safari
 
