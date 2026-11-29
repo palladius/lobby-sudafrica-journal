@@ -4,9 +4,10 @@ title_emoji: "🐧 "
 title: "🐧 Sab 14Feb: Boulders Beach, Cape Point e lo Scivolo nella Roccia"
 date: 2026-02-14 08:00:00 +0200
 categories: diario
-cover-img: /assets/images/pixar/2026/02/14/06-cape-of-good-hope-scogliere-bimbi-pixar.png
+cover-img: /assets/images/pixar/2026/02/14/03-boulders-beach-ale-seby-pinguini-pixar.png
 thumbnail-img: /assets/images/pixar/2026/02/14/03-boulders-beach-ale-seby-pinguini-pixar.png
-page-status: PENDING
+page-status: REVIEWED
+reviewed: true
 ---
 
 # 14 Febbraio 2026: Boulders Beach, Cape Point e lo Scivolo nella Roccia
@@ -49,7 +50,9 @@ Sulla via del ritorno attraverso la riserva (13:55), ecco un incontro immancabil
 
 ### Capitolo 3: Gran Finale a Miller's Point Tidal Pool — Lo Scivolo nella Roccia!
 
-Nel tardo pomeriggio (17:10), prima di rientrare, scopriamo una vera chicca lungo la costa di Simon's Town: la **Miller's Point Tidal Pool**, una piscina naturale oceanica resa leggendaria da uno **scivolo di cemento incastonato direttamente tra gli enormi massi di granito**! Ale e Seby fanno su e giù senza sosta tuffandosi nell'acqua dell'oceano fino al tramonto, per chiudere alla grande una giornata da sogno.
+Nel tardo pomeriggio Kate non ne ha voglia mezza: resta a casa a fare lavatrici e a rilassarsi. Io e i bambini invece partiamo all'avventura verso una vera chicca lungo la costa di Simon's Town: la **Miller's Point Tidal Pool**, una piscina naturale oceanica resa leggendaria da uno **scivolo di cemento incastonato direttamente tra gli enormi massi di granito**!
+
+Arrivarci non è stato uno scherzo: abbiamo camminato un sacco, con un vento fortissimo, e con mille pensieri per la sicurezza della macchina. Chiudi la macchina, e le chiavi dove le metti mentre sei in acqua? Abbiamo fatto fatica anche a trovare un posto dove nascondere i vestiti... ma alla fine ce l'abbiamo fatta! L'acqua era **gelida**, eppure siamo stati bravi e forti: Ale e Seby su e giù dallo scivolo senza sosta, e ci siamo divertiti un mondo.
 
 {% include captionizer.html original="/assets/images/original/2026/02/14/10-millers-point-scivolo-roccia.jpg" pixar="/assets/images/pixar/2026/02/14/10-millers-point-scivolo-roccia-pixar.png" caption="Ale e Seby in cima al mitico scivolo scolpito tra i massi di granito a Miller's Point Tidal Pool!" %}
 
