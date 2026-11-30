@@ -32,9 +32,9 @@ Subito dopo, un branco di circa 20 **Impala**, tra cui una mamma che allattava i
 
 {% include captionizer.html original="/assets/images/original/20260208/impala-nursing-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-impala-nursing-pixar.png" caption="Mamma impala che allatta il suo piccolo" %}
 
-Poi è stata la volta di un **Rinoceronte bianco**, con Ale in primo piano pieno di stupore.
+Poi è stata la volta di un **Rinoceronte bianco**, con Seby in primo piano pieno di stupore.
 
-{% include captionizer.html original="/assets/images/original/20260208/ale-and-rhino-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-ale-and-rhino-pixar.png" caption="Ale e il rinoceronte bianco" %}
+{% include captionizer.html original="/assets/images/original/20260208/ale-and-rhino-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-ale-and-rhino-pixar.png" caption="Seby e il rinoceronte bianco" %}
 
 
 {% include captionizer.html original="/assets/images/original/20260208/03b-famiglia-jeep-rinoceronti.jpg" pixar="/assets/images/pixar/20260208/03b-famiglia-jeep-rinoceronti-pixar.png" caption="Foto di famiglia sul fuoristrada, con i rinoceronti alle spalle" %}
