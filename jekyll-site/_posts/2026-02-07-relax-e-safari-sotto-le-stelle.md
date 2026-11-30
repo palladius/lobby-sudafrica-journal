@@ -56,10 +56,6 @@ Il momento che ha elettrizzato tutti è stato l'avvistamento di un **Elefante** 
 
 {% include captionizer.html original="/assets/images/original/20260208/riccardo-elephant-selfie-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-riccardo-elephant-selfie.png" caption="Selfie con l'elefante" %}
 
-E poi, l'incontro ravvicinato tra Seby e il rinoceronte:
-
-{% include captionizer.html original="/assets/images/original/20260208/ale-and-rhino-real.jpg" pixar="/assets/images/pixar/20260207/2026-02-07-sebi-cuddling-rhino-pixar.png" caption="Seby e il rinoceronte" %}
-
 ### Avvistamenti Notturni e Cena BOMA
 
 Al calar della notte, proprio mentre il buio avvolgeva la savana, abbiamo avuto un avvistamento davvero speciale: non uno, ma ben due **Gufi reali maculati** (Spotted eagle owl) appollaiati su un ramo, poco prima di arrivare per la cena.
