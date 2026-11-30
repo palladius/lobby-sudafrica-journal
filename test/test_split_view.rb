@@ -83,6 +83,15 @@ class TestSplitView < Minitest::Test
 
   SplitView.posts.each do |file|
     name = File.basename(file, '.md')
+    define_method("test_captionizer_not_swapped__#{name.tr('-', '_')}") do
+      text = File.read(file, encoding: 'UTF-8')
+      swapped = text.scan(/captionizer\.html original="([^"]+)" pixar="([^"]+)"/).select do |orig, pix|
+        orig.match?(/pixar/i) && !pix.match?(/pixar/i)
+      end
+      assert_empty swapped, "#{File.basename(file)}: original/pixar swapped in captionizer:\n  " +
+                            swapped.map { |o, p| "original=#{o} pixar=#{p}" }.join("\n  ")
+    end
+
     define_method("test_pairs_use_split_view__#{name.tr('-', '_')}") do
       pairs = SplitView.unsplit_pairs(File.read(file, encoding: 'UTF-8'))
       msg = pairs.map { |l, o, p| "line #{l}: #{o}  +  #{p}" }.join("\n  ")

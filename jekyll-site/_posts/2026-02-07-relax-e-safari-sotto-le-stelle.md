@@ -50,19 +50,13 @@ La lista degli avvistamenti è stata impressionante:
 - Un **Vervet Monkey** 🐒 (avvistato da un attentissimo Seby!)
 - Un branco di **Impala** composto da soli maschi ("bachelor herd")
 
-### Incontri memorabili: Elefanti e Rhino
-
-Il momento che ha elettrizzato tutti è stato l'avvistamento di un **Elefante** davvero vicino. Abbiamo persino fatto un selfie (o quasi)!
-
-{% include captionizer.html original="/assets/images/original/20260208/riccardo-elephant-selfie-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-riccardo-elephant-selfie.png" caption="Selfie con l'elefante" %}
-
 ### Avvistamenti Notturni e Cena BOMA
 
 Al calar della notte, proprio mentre il buio avvolgeva la savana, abbiamo avuto un avvistamento davvero speciale: non uno, ma ben due **Gufi reali maculati** (Spotted eagle owl) appollaiati su un ramo, poco prima di arrivare per la cena.
 
 Dopo il safari, ci siamo immersi in una tradizione sudafricana: la **Boma dinner**. Una cena fantastica attorno a un grande falò sotto le stelle. L'atmosfera era magica, con musica dal vivo. Alessandro si è persino unito alla band, suonando la marimba con grande entusiasmo!
 
-{% include captionizer.html original="/assets/images/pixar/20260207/2026-02-07-ale-zebra-pixar.png" pixar="/assets/images/original/20260207/zebras-real.jpg" caption="Ale e le zebre" %}
+{% include captionizer.html original="/assets/images/original/20260207/zebras-real.jpg" pixar="/assets/images/pixar/20260207/2026-02-07-ale-zebra-pixar.png" caption="Ale e le zebre" %}
 
 {% include captionizer.html original="/assets/images/original/20260207/savana-landscape-real.jpg" pixar="/assets/images/pixar/20260207/savana-landscape-pixar.png" caption="Paesaggio della savana" %}
 
@@ -70,24 +64,18 @@ La serata si è conclusa alla grande e siamo rientrati a tempo di record, tutti 
 
 ---
 
-## Riepilogo Avvistamenti di Oggi
-
-| Animale             | Conteggio   | Thumbnail                                                                             |
-| :------------------ | :---------- | :------------------------------------------------------------------------------------ |
-| Elefante            | 1+          | <img src="/assets/images/original/20260208/elephant-drinking-real.jpg" width="100">   |
-| Faraona             | 6           | _(no photo)_                                                                          |
-| Gufo Reale Maculato | 2           | <img src="/assets/images/original/20260208/double-owl-real.jpg" width="100">          |
-| Impala              | 1+ (branco) | _(no photo)_                                                                          |
-| Ippopotamo          | 1+          | <img src="/assets/images/original/20260208/hippo-yawn-real.jpg" width="100">          |
-| Kori Bustard        | 1           | <img src="/assets/images/original/20260208/kori-bustards-real.jpg" width="100">       |
-| Kudu                | 1           | <img src="/assets/images/original/20260208/kudu-real.jpg" width="100">                |
-| Red Hartebeest      | 1           | _(no photo)_                                                                          |
-| Rinoceronte bianco  | 1           | <img src="/assets/images/original/20260208/ale-and-rhino-real.jpg" width="100">       |
-| Sciacallo           | 2           | _(no photo)_                                                                          |
-| Tasso del miele     | 1           | <img src="/assets/images/pixar/20260207/honey-badger-enhanced-pixar.png" width="100"> |
-| Tsessebe            | 1           | <img src="/assets/images/original/20260208/tsessebe-antelopes-real.jpg" width="100">  |
-| Vervet Monkey       | 1           | _(no photo)_                                                                          |
-
-```
-
-```
+{% capture sightings %}
+🦉|Gufo reale maculato|2|/assets/images/original/20260208/double-owl-real.jpg
+🦛|Ippopotamo|1+|/assets/images/original/20260208/hippo-yawn-real.jpg
+🦌|Kudu|1|/assets/images/original/20260208/kudu-real.jpg
+🦡|Tasso del miele|1|/assets/images/pixar/20260207/honey-badger-enhanced-pixar.png
+🐘|Elefante|1 (lontano)|
+🦤|Kori Bustard|1|
+🦌|Tsessebe|1|
+🦌|Red Hartebeest|1|
+🐺|Sciacallo|2|
+🦌|Impala|branco di maschi|
+🦃|Faraona|6|
+🐒|Vervet Monkey|1|
+{% endcapture %}
+{% include sightings.html items=sightings title="🔭 Riepilogo Avvistamenti di Oggi" %}
