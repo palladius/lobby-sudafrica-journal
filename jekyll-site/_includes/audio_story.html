@@ -222,17 +222,6 @@
     .audio-story-widget.mode-orig .asw-stage-img-orig {
       display: block;
     }
-    /* Support global dev split-view toggle too */
-    body.magic-split-enabled .audio-story-widget .asw-stage-img-pixar {
-      display: block !important;
-      clip-path: inset(0 50% 0 0);
-    }
-    body.magic-split-enabled .audio-story-widget .asw-stage-img-orig {
-      display: block !important;
-      position: absolute;
-      inset: 0;
-      clip-path: inset(0 0 0 50%);
-    }
 
     /* Stage top HUD */
     .asw-stage-top {
@@ -613,7 +602,7 @@
         <span class="asw-pill asw-counter-pill">1 / 1</span>
         <div class="asw-top-right">
           <button type="button" class="asw-pill asw-cc-btn" style="display:none;" title="Mostra/nascondi sottotitoli">CC</button>
-          <button type="button" class="asw-pill asw-mode-btn" title="Passa tra Pixar e Foto Reale">✨ Pixar · 📷 Clicca per Reale</button>
+          <button type="button" class="asw-pill asw-mode-btn" title="Passa tra Nano Banana (Pixar) e Foto Reale">🍌 Nano Banana · 📷 Reale</button>
         </div>
       </div>
 
@@ -889,7 +878,7 @@
 
     function updateModeUI() {
       w.classList.toggle("mode-orig", showOrig);
-      modeBtn.textContent = showOrig ? "📷 Reale · ✨ Clicca per Pixar" : "✨ Pixar · 📷 Clicca per Reale";
+      modeBtn.textContent = showOrig ? "📷 Reale (clicca per 🍌 Nano Banana)" : "🍌 Nano Banana (clicca per 📷 Reale)";
       renderStageEntry(activeEntryIdx, false);
       // Update filmstrip thumbnails to match current mode
       const thumbs = filmstrip.querySelectorAll(".asw-thumb-btn img");
@@ -981,7 +970,6 @@
 
     const toggleMode = (e) => {
       if (e) e.stopPropagation();
-      if (document.body.classList.contains("magic-split-enabled")) return;
       showOrig = !showOrig;
       updateModeUI();
     };

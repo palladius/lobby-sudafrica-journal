@@ -237,6 +237,7 @@ TASKS:
    - MUST start at `{{"start": 0.0, "slide": 0, ...}}`.
    - Include ALL {len(slides)} slides (`0` through `{len(slides) - 1}`) at least once, generally following narrative order, using the exact second (`start`) when the narrator starts mentioning that scene/animal/person!
    - When multiple photos depict the same moment (e.g. two giant chess photos, or multiple elephant/zebra/boma photos), split that moment's time window naturally across those photos (e.g. 5s + 5s).
+   - AVOID long static freezes (> 12 seconds on a single photo): during opening intros or long lists of animals where some species have no dedicated photo, cut dynamically to relevant landscape/safari-jeep/binoculars slides every 5-8 seconds so the visual story stays lively!
    - Timestamps MUST be strictly increasing (`0.0 <= start < {duration - 0.5:.2f}`).
 
 Return ONLY valid JSON with schema:

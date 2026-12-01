@@ -2,7 +2,7 @@
   "version": 2,
   "date": "2026-02-07",
   "post": "2026-02-07-relax-e-safari-sotto-le-stelle.md",
-  "slidesCount": 18,
+  "slidesCount": 20,
   "tracks": {
     "it": {
       "duration": 121.91,
@@ -16,22 +16,22 @@
         {
           "start": 14.87,
           "slide": 1,
-          "note": "Scendendo le scale verso l'Hide"
+          "note": "Scendendo verso il capanno segreto (Hide)"
         },
         {
           "start": 18.2,
           "slide": 2,
-          "note": "Attraversando il tunnel sotterraneo"
+          "note": "Esplorando il tunnel sotterraneo verso la pozza"
         },
         {
           "start": 28.67,
           "slide": 3,
-          "note": "Sfida a scacchi giganti in giardino"
+          "note": "Sfida agli scacchi giganti in giardino"
         },
         {
-          "start": 33.0,
+          "start": 32.5,
           "slide": 4,
-          "note": "Seby e Ale concentrati sulla partita di scacchi"
+          "note": "Seby e Ale concentrati tra pedoni e alfieri giganti"
         },
         {
           "start": 37.09,
@@ -39,71 +39,81 @@
           "note": "Alessandro e il suo primo dentino africano"
         },
         {
-          "start": 43.24,
+          "start": 40.59,
           "slide": 6,
-          "note": "Piscina e tuffi in famiglia"
+          "note": "Momenti di festa in piscina"
+        },
+        {
+          "start": 43.24,
+          "slide": 7,
+          "note": "Papino in totale relax nell'area massaggi a bordo piscina"
         },
         {
           "start": 48.46,
-          "slide": 7,
-          "note": "Relax nell'area massaggi a bordo piscina"
-        },
-        {
-          "start": 51.5,
           "slide": 8,
-          "note": "Babbuini curiosi sotto gli alberi"
+          "note": "I babbuini curiosi a banchetto sotto gli alberi del lodge"
         },
         {
           "start": 56.5,
           "slide": 9,
-          "note": "Partenza in fuoristrada per il safari pomeridiano"
+          "note": "Tutti sul fuoristrada pronti per il safari pomeridiano"
         },
         {
           "start": 60.77,
           "slide": 10,
-          "note": "Seby col binocolo sul fuoristrada"
+          "note": "Seby scruta la savana col binocolo"
         },
         {
-          "start": 63.32,
+          "start": 64.0,
           "slide": 11,
-          "note": "Paesaggio dorato della savana del Pilanesberg"
+          "note": "I colori dorati della savana del Pilanesberg"
         },
         {
-          "start": 68.5,
+          "start": 66.97,
           "slide": 12,
-          "note": "Mamma Kate e Ale con le zebre alle spalle"
+          "note": "Mamma Kate e Ale sorridenti sul fuoristrada con le zebre"
         },
         {
           "start": 72.2,
           "slide": 13,
-          "note": "Mamma zebra e il suo piccolo nell'erba"
+          "note": "Mamma zebra e il suo piccolo tra l'erba alta"
         },
         {
           "start": 75.15,
           "slide": 14,
-          "note": "Ippopotamo che sbadiglia nella pozza"
+          "note": "L'ippopotamo spalanca la bocca nell'acqua"
+        },
+        {
+          "start": 79.81,
+          "slide": 15,
+          "note": "Il maestoso Kudu dalle lunghe corna a spirale"
         },
         {
           "start": 95.0,
-          "slide": 15,
-          "note": "Gufi reali maculati avvistati di notte"
+          "slide": 16,
+          "note": "I due gufi reali maculati illuminati nella notte africana"
+        },
+        {
+          "start": 102.16,
+          "slide": 17,
+          "note": "L'intrepido tasso del miele sorpreso nell'erba di notte"
         },
         {
           "start": 104.9,
-          "slide": 16,
-          "note": "Cena Boma sotto le stelle"
+          "slide": 18,
+          "note": "La magica cena Boma sotto le stelle"
         },
         {
           "start": 113.63,
-          "slide": 17,
-          "note": "Alessandro suona la marimba con la band"
+          "slide": 19,
+          "note": "Ale si unisce alla band suonando la marimba"
         }
       ],
       "subtitles": [
         {
           "start": 0.0,
           "end": 2.4,
-          "text": "Sabato 7 Febbraio 2026."
+          "text": "Sabato 7 febbraio 2026."
         },
         {
           "start": 3.07,
@@ -128,32 +138,32 @@
         {
           "start": 23.54,
           "end": 27.62,
-          "text": "Nessun animale in vista stavolta, ma per i bambini è già una grande avventura."
+          "text": "Nessun animale in vista questa volta, ma per i bambini è già una grande avventura."
         },
         {
           "start": 28.67,
           "end": 36.86,
-          "text": "In giardino Ale e Seby si sfidano a una partita di scacchi giganti sotto gli alberi,"
+          "text": "In giardino, Ale e Seby si sfidano a una partita di scacchi giganti sotto gli alberi, e alle 11:45 arriva il colpo di scena della mattina:"
         },
         {
           "start": 37.09,
           "end": 40.25,
-          "text": "e alle 11:45 arriva il colpo di scena della mattina:"
+          "text": "Alessandro perde il suo primo dentino africano!"
         },
         {
           "start": 40.59,
           "end": 42.81,
-          "text": "Alessandro perde il suo primo dentino africano!"
+          "text": "Poi tutti in piscina tra tuffi e risate."
         },
         {
           "start": 43.24,
           "end": 48.19,
-          "text": "Poi tutti in piscina, tra tuffi e risate."
+          "text": "Dopo pranzo ci ritagliamo un momento di puro benessere nell'area massaggi a bordo piscina."
         },
         {
           "start": 48.46,
           "end": 55.92,
-          "text": "Dopo pranzo ci ritagliamo un momento di puro benessere nell'area massaggi a bordo piscina. Ma fuori dalla camera ci aspetta una visita inaspettata: un gruppo di babbuini curiosi banchetta tranquillo con i frutti caduti sotto gli alberi."
+          "text": "Ma fuori dalla camera ci aspetta una visita inattesa: un gruppo di babbuini curiosi banchetta tranquillo con i frutti caduti sotto gli alberi."
         },
         {
           "start": 56.5,
@@ -173,27 +183,27 @@
         {
           "start": 66.97,
           "end": 71.95,
-          "text": "La savana ci regala incontri meravigliosi! Mamma Kate e Ale sorridono con le zebre alle spalle."
+          "text": "La savana ci regala incontri meravigliosi: Mamma Kate e Ale sorridono con le zebre alle spalle."
         },
         {
           "start": 72.2,
           "end": 74.96,
-          "text": "Vediamo mamma zebra col suo piccolo nell'erba alta."
+          "text": "Vediamo mamma zebra col suo piccolo nell'erba alta,"
         },
         {
           "start": 75.15,
           "end": 79.09,
-          "text": "E nella pozza un ippopotamo spalanca un'enorme bocca sbadigliando."
+          "text": "e nella pozza un ippopotamo spalanca un'enorme bocca sbadigliando."
         },
         {
           "start": 79.81,
           "end": 88.36,
-          "text": "Avvistiamo anche un magnifico kudu dalle corna a spirale, antilopi tsessebe e hartebeest, due sciacalli, sei faraone,"
+          "text": "Avvistiamo anche un magnifico kudu dalle corna a spirale, antilopi tsessebe e red hartebeest, due sciacalli, sei faraone,"
         },
         {
           "start": 88.62,
           "end": 94.33,
-          "text": "uno tarda kori, un branco di impala maschi e una simpatica scimmietta vervet, notata dall'occhio attentissimo di Seby."
+          "text": "un'ottarda di Kori, un branco di impala maschi e una simpatica scimmietta vervet, notata dall'occhio attentissimo di Seby."
         },
         {
           "start": 95.0,
@@ -208,7 +218,7 @@
         {
           "start": 104.9,
           "end": 109.85,
-          "text": "Al rientro al lodge ci attende la magica cena boma sotto un cielo trapunto di stelle,"
+          "text": "Al rientro al lodge ci attende la magica cena Boma sotto un cielo trapunto di stelle,"
         },
         {
           "start": 110.23,
@@ -218,7 +228,7 @@
         {
           "start": 113.63,
           "end": 121.6,
-          "text": "Alessandro non resiste e si unisce entusiasta alla band suonando la marimba. Alle 21:00 tutti a nanna. Domani sveglia all'alba!"
+          "text": "Alessandro non resiste e si unisce entusiasta alla band suonando la marimba! Alle 21:00 tutti a nanna. Domani sveglia all'alba!"
         }
       ]
     },
@@ -229,92 +239,107 @@
         {
           "start": 0.0,
           "slide": 0,
-          "note": "Family breakfast at Kwa Maritane Bush Lodge"
+          "note": "Family breakfast overlooking the waterhole at Kwa Maritane."
         },
         {
           "start": 11.37,
           "slide": 1,
-          "note": "Heading down the stairs to the secret hide"
+          "note": "Heading down the stairs towards the underground hide."
         },
         {
           "start": 15.28,
           "slide": 2,
-          "note": "Exploring the underground tunnel"
+          "note": "Inside the underground tunnel."
         },
         {
           "start": 21.33,
           "slide": 3,
-          "note": "Playing giant garden chess"
+          "note": "Playing giant garden chess."
         },
         {
           "start": 24.0,
           "slide": 4,
-          "note": "Seby and Ale focused on the giant chess board"
+          "note": "Close up of Seby and Ale focused on giant chess."
         },
         {
           "start": 26.71,
           "slide": 5,
-          "note": "Ale shows his first African lost tooth"
-        },
-        {
-          "start": 31.39,
-          "slide": 6,
-          "note": "Splashing in the pool"
+          "note": "Alessandro showing off his first lost African tooth."
         },
         {
           "start": 34.88,
-          "slide": 7,
-          "note": "Relaxing by the spa plunge pool"
+          "slide": 6,
+          "note": "Splashing and laughing in the pool."
         },
         {
-          "start": 41.71,
-          "slide": 8,
-          "note": "Baboons feasting outside the room"
+          "start": 38.41,
+          "slide": 7,
+          "note": "Dad relaxing by the spa plunge pool."
         },
         {
           "start": 47.02,
-          "slide": 9,
-          "note": "Boarding the safari vehicle"
+          "slide": 8,
+          "note": "Troop of baboons feasting outside the room."
         },
         {
           "start": 50.81,
-          "slide": 10,
-          "note": "Seby looking through binoculars with Ale behind him"
+          "slide": 9,
+          "note": "Boarding the open safari vehicle for afternoon drive."
         },
         {
           "start": 55.96,
-          "slide": 11,
-          "note": "Golden light over the Pilanesberg savanna"
+          "slide": 10,
+          "note": "Seby looking through binoculars with Ale behind him."
         },
         {
           "start": 60.33,
-          "slide": 12,
-          "note": "Mamma Kate and Ale on the jeep with zebras behind"
+          "slide": 11,
+          "note": "Golden light over the Pilanesberg savanna."
         },
         {
           "start": 65.6,
-          "slide": 13,
-          "note": "Mother zebra and foal in tall grass"
+          "slide": 12,
+          "note": "Kate and Ale smiling on safari vehicle with zebras in background."
         },
         {
           "start": 69.23,
+          "slide": 13,
+          "note": "Mother zebra and foal in tall grass."
+        },
+        {
+          "start": 72.91,
           "slide": 14,
-          "note": "Hippo yawning in the water"
+          "note": "Hippo yawning with wide open jaws in water."
+        },
+        {
+          "start": 76.29,
+          "slide": 15,
+          "note": "Spiral-horned kudu."
+        },
+        {
+          "start": 85.0,
+          "slide": 10,
+          "note": "Cut back to Seby scanning for wildlife as narrator lists antelopes, birds, and monkey."
         },
         {
           "start": 93.7,
-          "slide": 15,
-          "note": "Spotted eagle-owls in the night spotlight"
+          "slide": 16,
+          "note": "Spotted eagle-owls perched on branches at night."
+        },
+        {
+          "start": 103.0,
+          "slide": 17,
+          "note": "Fearless honey badger in nocturnal light."
         },
         {
           "start": 108.17,
-          "slide": 16,
-          "note": "Boma dinner under the stars with lanterns"
+          "slide": 18,
+          "note": "Traditional Boma dinner under starry sky."
         },
         {
           "start": 117.37,
-          "slide": 17,
-          "note": "Ale playing the marimba with the band"
+          "slide": 19,
+          "note": "Alessandro playing the marimba with the band."
         }
       ],
       "subtitles": [
@@ -336,7 +361,7 @@
         {
           "start": 15.28,
           "end": 20.65,
-          "text": "No animals in sight this time, but for the boys it already feels like a true expedition."
+          "text": "No animals in sight this time, but for the boys, it already feels like a true expedition."
         },
         {
           "start": 21.33,
@@ -346,77 +371,77 @@
         {
           "start": 26.71,
           "end": 31.13,
-          "text": "And at quarter to 12 comes the morning's big surprise: Alessandro loses his very first African tooth!"
+          "text": "And at quarter to 12 comes the morning's big surprise."
         },
         {
           "start": 31.39,
           "end": 34.42,
-          "text": "Then it's straight to the pool for splashes and laughter."
+          "text": "Alessandro loses his very first African tooth!"
         },
         {
           "start": 34.88,
           "end": 37.76,
-          "text": "At lunchtime, we enjoy a relaxing break by the spa plunge pool waiting for our massages,"
+          "text": "Then it's straight to the pool for splashes and laughter."
         },
         {
           "start": 38.41,
           "end": 40.92,
-          "text": "when unexpected guests show up right outside our room:"
+          "text": "At lunchtime, we enjoy a relaxing break by the spa plunge pool,"
         },
         {
           "start": 41.71,
           "end": 46.78,
-          "text": "a troop of curious baboons feasting on fallen fruit beneath the trees."
+          "text": "waiting for our massages when unexpected guests show up right outside our room."
         },
         {
           "start": 47.02,
           "end": 50.5,
-          "text": "At 4:30 in the afternoon, we climb back aboard the open safari vehicle."
+          "text": "A troop of curious baboons, feasting on fallen fruit beneath the trees."
         },
         {
           "start": 50.81,
           "end": 55.24,
-          "text": "Seby takes the front seat with his binoculars in the golden light, with Ale right behind him."
+          "text": "At 4:30 in the afternoon, we climb back aboard the open safari vehicle."
         },
         {
           "start": 55.96,
           "end": 59.85,
-          "text": "The Pilanesberg Bush treats us to wonderful encounters:"
+          "text": "Seby takes the front seat with his binoculars in the golden light with Ale right behind him."
         },
         {
           "start": 60.33,
           "end": 64.93,
-          "text": "Mom, Kate, and Ale smile with zebras grazing behind them;"
+          "text": "The Pilanesberg bush treats us to wonderful encounters."
         },
         {
           "start": 65.6,
           "end": 68.97,
-          "text": "a mother zebra and her foal wander through the tall grass;"
+          "text": "Mom Kate and Ale smile with zebras grazing behind them,"
         },
         {
           "start": 69.23,
           "end": 72.46,
-          "text": "and in the shimmering water, a hippo opens its massive jaws in a giant yawn."
+          "text": "a mother zebra and her foal wander through the tall grass,"
         },
         {
           "start": 72.91,
           "end": 76.02,
-          "text": "Along the way, we also spot a magnificent spiral-horned kudu,"
+          "text": "and in the shimmering water, a hippo opens its massive jaws in a giant yawn."
         },
         {
           "start": 76.29,
           "end": 80.85,
-          "text": "Sessebi and red hartebeest antelopes, two jackals, six guineafowl, a kori bustard,"
+          "text": "Along the way, we also spot a magnificent spiral-horned kudu,"
         },
         {
           "start": 81.77,
           "end": 85.15,
-          "text": "a bachelor herd of impala,"
+          "text": "tsessebe and red hartebeest antelopes,"
         },
         {
           "start": 85.68,
           "end": 93.41,
-          "text": "and a playful vervet monkey spotted by sharp-eyed Seby."
+          "text": "two jackals, six guineafowl, a kori bustard, a bachelor herd of impala, and a playful vervet monkey spotted by sharp-eyed Seby."
         },
         {
           "start": 93.7,

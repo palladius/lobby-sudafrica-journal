@@ -74,11 +74,15 @@ La lista degli avvistamenti del pomeriggio è stata ricchissima:
 
 {% include captionizer.html original="/assets/images/original/20260207/06-ippopotamo-sbadiglio.jpg" pixar="/assets/images/pixar/20260207/06-ippopotamo-sbadiglio-pixar.png" caption="L'ippopotamo spalanca la bocca nell'acqua scintillante" %}
 
+{% include captionizer.html original="/assets/images/original/20260207/08-kudu.jpg" pixar="/assets/images/pixar/20260207/08-kudu-pixar.png" caption="Il maestoso Kudu dalle lunghe corna a spirale" %}
+
 ### Avvistamenti Notturni e Cena Boma sotto le Stelle
 
 Al calar della notte, mentre il buio avvolgeva la savana, i riflettori hanno illuminato un incontro davvero speciale: ben due **Gufi reali maculati** (*Spotted eagle-owl*) appollaiati vicini su un ramo spinoso, oltre a un impavido **Tasso del miele**!
 
 {% include captionizer.html original="/assets/images/original/20260207/double-owl-real.jpg" pixar="/assets/images/pixar/20260207/double-owl-pixar.png" caption="I due gufi reali maculati illuminati nella notte africana" %}
+
+{% include captionizer.html original="/assets/images/original/20260207/honey-badger-blurry-real.jpg" pixar="/assets/images/pixar/20260207/honey-badger-enhanced-pixar.png" caption="L'intrepido tasso del miele sorpreso nell'erba di notte" %}
 
 Rientrati al lodge, ci siamo immersi in una delle tradizioni sudafricane più autentiche: la **Boma dinner**, una cena tipica all'aperto attorno al grande falò sotto il cielo stellato, tra lanterne calde e canti dal vivo. L'atmosfera era così coinvolgente che **Alessandro** si è unito alla band, suonando la marimba con un entusiasmo contagioso!
 

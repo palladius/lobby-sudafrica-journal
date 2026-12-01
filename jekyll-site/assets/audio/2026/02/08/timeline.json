@@ -2,7 +2,7 @@
   "version": 2,
   "date": "2026-02-08",
   "post": "2026-02-08-safari-alba-e-leoni.md",
-  "slidesCount": 29,
+  "slidesCount": 30,
   "tracks": {
     "it": {
       "duration": 130.33,
@@ -19,7 +19,7 @@
           "note": "Tre gnu all'alba"
         },
         {
-          "start": 29.8,
+          "start": 30.0,
           "slide": 2,
           "note": "Mamma impala che allatta il suo piccolo"
         },
@@ -31,32 +31,32 @@
         {
           "start": 38.0,
           "slide": 4,
-          "note": "Foto di famiglia sul fuoristrada, con i rinoceronti alle spalle"
+          "note": "Foto di famiglia sul fuoristrada con i rinoceronti"
         },
         {
           "start": 42.73,
           "slide": 5,
-          "note": "Il branco di Leoni"
+          "note": "Il branco di leoni"
         },
         {
           "start": 51.74,
           "slide": 6,
-          "note": "Zebra e Gnu"
+          "note": "Zebra e gnu"
         },
         {
           "start": 58.43,
           "slide": 7,
-          "note": "Lo sciacallo dalla gualdrappa tra l'erba alta"
+          "note": "Sciacallo dalla gualdrappa tra l'erba alta"
         },
         {
           "start": 61.5,
           "slide": 8,
-          "note": "Un'impala immortalata a mezz'aria mentre salta la strada"
+          "note": "Impala a mezz'aria mentre salta la strada"
         },
         {
           "start": 65.75,
           "slide": 9,
-          "note": "Grey go-away-bird"
+          "note": "Grey go-away bird"
         },
         {
           "start": 68.5,
@@ -64,93 +64,98 @@
           "note": "Kori Bustards"
         },
         {
-          "start": 73.86,
+          "start": 71.51,
           "slide": 11,
-          "note": "Selfie con gli Elefanti"
+          "note": "Le antilopi Tsessebe nella savana"
+        },
+        {
+          "start": 73.86,
+          "slide": 12,
+          "note": "Selfie con gli elefanti"
         },
         {
           "start": 83.0,
-          "slide": 12,
+          "slide": 13,
           "note": "Ale e Seby felici sul fuoristrada"
         },
         {
-          "start": 84.2,
-          "slide": 13,
+          "start": 84.8,
+          "slide": 14,
           "note": "Il branco di elefanti in cammino verso la pozza"
         },
         {
-          "start": 85.47,
-          "slide": 14,
+          "start": 86.5,
+          "slide": 15,
           "note": "Un cucciolo di elefante sguazza felice nel fiume"
         },
         {
-          "start": 88.5,
-          "slide": 15,
-          "note": "Mamma e figlio sorridenti, con gli elefanti alle spalle"
+          "start": 89.0,
+          "slide": 16,
+          "note": "Mamma e figlio sorridenti con gli elefanti"
         },
         {
           "start": 90.8,
-          "slide": 16,
+          "slide": 17,
           "note": "I bambini in piscina"
         },
         {
-          "start": 95.0,
-          "slide": 17,
+          "start": 94.5,
+          "slide": 18,
           "note": "Riposo in camera"
         },
         {
           "start": 98.44,
-          "slide": 18,
-          "note": "La mappa del Pilanesberg"
+          "slide": 19,
+          "note": "Mappa del Pilanesberg"
         },
         {
-          "start": 101.5,
-          "slide": 19,
+          "start": 102.0,
+          "slide": 20,
           "note": "Famiglia in auto"
         },
         {
-          "start": 107.5,
-          "slide": 20,
+          "start": 105.67,
+          "slide": 21,
           "note": "Elefante che beve"
         },
         {
-          "start": 110.5,
-          "slide": 21,
-          "note": "Seby nell'Hide"
+          "start": 110.0,
+          "slide": 22,
+          "note": "Seby nell'hide"
         },
         {
           "start": 115.64,
-          "slide": 22,
+          "slide": 23,
           "note": "Impala maschio al lago"
         },
         {
           "start": 118.43,
-          "slide": 23,
-          "note": "Selfie con Sebi e la Zebra"
-        },
-        {
-          "start": 120.2,
           "slide": 24,
-          "note": "Primo piano della Zebra"
+          "note": "Selfie con Sebi e la zebra"
         },
         {
-          "start": 121.8,
+          "start": 120.0,
           "slide": 25,
+          "note": "Primo piano della zebra"
+        },
+        {
+          "start": 121.5,
+          "slide": 26,
           "note": "Zebra di profilo"
         },
         {
           "start": 123.26,
-          "slide": 26,
+          "slide": 27,
           "note": "Ippopotami in acqua"
         },
         {
           "start": 126.0,
-          "slide": 27,
-          "note": "Kate e la Giraffa"
+          "slide": 28,
+          "note": "Kate e la giraffa"
         },
         {
           "start": 128.0,
-          "slide": 28,
+          "slide": 29,
           "note": "Giraffa al tramonto"
         }
       ],
@@ -218,7 +223,7 @@
         {
           "start": 47.63,
           "end": 51.11,
-          "text": "Due adulti e tre cuccioli che riposano con una leonessa in perlustrazione."
+          "text": "Due adulti e tre cuccioli che riposano, con una leonessa in perlustrazione."
         },
         {
           "start": 51.74,
@@ -238,7 +243,7 @@
         {
           "start": 60.84,
           "end": 65.1,
-          "text": "e un'impala ci attraversa la strada con un salto spettacolare."
+          "text": "e un impala ci attraversa la strada con un salto spettacolare."
         },
         {
           "start": 65.75,
@@ -273,17 +278,17 @@
         {
           "start": 98.44,
           "end": 105.04,
-          "text": "Alle 15:45 si riparte, stavolta in solitaria! Kate al volante, Papino e i bambini terrorizzati e felicissimi."
+          "text": "Alle 15:45 si riparte, stavolta in solitaria. Kate al volante, Papino e i bambini terrorizzati e felicissimi."
         },
         {
           "start": 105.67,
           "end": 114.9,
-          "text": "Entriamo dal Manyane Gate con la mappa del parco in mano. Un magnifico elefante si abbevera e da un capanno di avvistamento osserviamo gli elefanti in lontananza. Seby è entusiasta!"
+          "text": "Entriamo dal Manyane Gate con la mappa del parco in mano. Un magnifico elefante si abbevera e da un capanno di avvistamento osserviamo gli elefanti in lontananza. Seby è entusiasta."
         },
         {
           "start": 115.64,
           "end": 117.83,
-          "text": "Incontriamo un bell'impala vicino al lago"
+          "text": "Incontriamo un bellissimo impala maschio vicino al lago"
         },
         {
           "start": 118.43,
@@ -293,7 +298,7 @@
         {
           "start": 123.26,
           "end": 130.07,
-          "text": "Poco dopo quattro ippopotami e proprio al tramonto l'avvistamento che aspettavamo: una giraffa! Che giornata!"
+          "text": "Poco dopo, 4 ippopotami e proprio al tramonto una giraffa! Anche Kate si fa un selfie con lei."
         }
       ]
     },
@@ -304,52 +309,52 @@
         {
           "start": 0.0,
           "slide": 0,
-          "note": "Dawn over Pilanesberg valley with hot air balloons"
+          "note": "Alba sul Pilanesberg e mongolfiere"
         },
         {
-          "start": 26.5,
+          "start": 28.28,
           "slide": 1,
-          "note": "Three wildebeest at dawn"
+          "note": "Tre gnu all'alba"
         },
         {
-          "start": 28.3,
+          "start": 31.0,
           "slide": 2,
-          "note": "Mother impala nursing baby"
+          "note": "Mamma impala che allatta il suo piccolo"
         },
         {
-          "start": 34.5,
+          "start": 34.47,
           "slide": 3,
-          "note": "White rhino with Seby in foreground"
+          "note": "Seby e il rinoceronte bianco"
         },
         {
-          "start": 39.5,
+          "start": 37.34,
           "slide": 4,
-          "note": "Family photo on safari jeep with rhinos behind"
+          "note": "Foto di famiglia sul fuoristrada con rinoceronti"
         },
         {
-          "start": 43.5,
+          "start": 43.49,
           "slide": 5,
-          "note": "Pride of lions resting"
+          "note": "Il branco di leoni"
         },
         {
-          "start": 51.8,
+          "start": 51.84,
           "slide": 6,
-          "note": "Zebra and wildebeest herd"
+          "note": "Zebra e gnu"
         },
         {
-          "start": 58.0,
+          "start": 58.07,
           "slide": 7,
-          "note": "Black-backed jackal in tall grass"
+          "note": "Lo sciacallo dalla gualdrappa"
         },
         {
           "start": 60.2,
           "slide": 8,
-          "note": "Impala jumping across the road"
+          "note": "Impala che salta la strada"
         },
         {
-          "start": 65.4,
+          "start": 65.38,
           "slide": 9,
-          "note": "Grey go-away bird"
+          "note": "Grey go-away-bird"
         },
         {
           "start": 68.0,
@@ -357,94 +362,99 @@
           "note": "Kori Bustards"
         },
         {
-          "start": 78.4,
+          "start": 73.0,
           "slide": 11,
-          "note": "Elephant selfie with Daddy"
+          "note": "Antilopi Tsessebe"
         },
         {
-          "start": 87.0,
+          "start": 78.36,
           "slide": 12,
-          "note": "Happy kids on the safari jeep"
+          "note": "Selfie con gli elefanti"
         },
         {
-          "start": 89.0,
+          "start": 83.0,
           "slide": 13,
-          "note": "Elephant herd walking to the pool"
+          "note": "Ale e Seby felici sul fuoristrada"
         },
         {
-          "start": 90.5,
+          "start": 86.72,
           "slide": 14,
-          "note": "Baby elephant splashing in the river"
+          "note": "Il branco di elefanti in cammino"
         },
         {
-          "start": 94.0,
+          "start": 90.16,
           "slide": 15,
-          "note": "Mom and son smiling with elephants behind"
+          "note": "Cucciolo di elefante sguazza nel fiume"
         },
         {
-          "start": 97.2,
+          "start": 93.5,
           "slide": 16,
-          "note": "Kids by the pool"
+          "note": "Mamma e figlio sorridenti"
         },
         {
-          "start": 99.5,
+          "start": 97.21,
           "slide": 17,
-          "note": "Nap time in the room"
+          "note": "I bambini in piscina"
         },
         {
-          "start": 102.0,
+          "start": 100.0,
           "slide": 18,
-          "note": "Map of Pilanesberg National Park"
+          "note": "Riposo in camera"
         },
         {
-          "start": 108.3,
+          "start": 101.93,
           "slide": 19,
-          "note": "Family car selfie"
+          "note": "Mappa del Pilanesberg"
         },
         {
-          "start": 115.1,
+          "start": 104.59,
           "slide": 20,
-          "note": "Elephant drinking"
+          "note": "Famiglia in auto"
         },
         {
-          "start": 118.5,
+          "start": 115.16,
           "slide": 21,
-          "note": "Seby inside the bird hide"
+          "note": "Elefante che beve"
         },
         {
-          "start": 119.5,
+          "start": 118.54,
           "slide": 22,
-          "note": "Male impala by the lake"
+          "note": "Seby nell'Hide"
         },
         {
-          "start": 120.0,
+          "start": 119.3,
           "slide": 23,
-          "note": "Selfie with Sebi and zebra"
+          "note": "Impala maschio al lago"
         },
         {
-          "start": 120.5,
+          "start": 119.8,
           "slide": 24,
-          "note": "Zebra closeup"
+          "note": "Selfie con Sebi e la zebra"
         },
         {
-          "start": 121.0,
+          "start": 120.3,
           "slide": 25,
-          "note": "Zebra profile"
+          "note": "Primo piano della zebra"
         },
         {
-          "start": 121.5,
+          "start": 120.8,
           "slide": 26,
-          "note": "Hippos peeking out of water"
+          "note": "Zebra di profilo"
         },
         {
-          "start": 122.0,
+          "start": 121.3,
           "slide": 27,
-          "note": "Kate selfie with giraffe"
+          "note": "Ippopotami in acqua"
         },
         {
-          "start": 122.4,
+          "start": 121.8,
           "slide": 28,
-          "note": "Giraffe at sunset"
+          "note": "Kate e la giraffa"
+        },
+        {
+          "start": 122.3,
+          "slide": 29,
+          "note": "Giraffa al tramonto"
         }
       ],
       "subtitles": [
@@ -466,7 +476,7 @@
         {
           "start": 8.0,
           "end": 13.86,
-          "text": "The air is fresh and crisp, and the promise of watching the savanna wake up gives us all the energy we need."
+          "text": "The air is fresh and crisp, and the promise of watching the savannah wake up gives us all the energy we need."
         },
         {
           "start": 14.52,
@@ -486,32 +496,32 @@
         {
           "start": 24.24,
           "end": 27.89,
-          "text": "The sightings come one after another: three wildebeest,"
+          "text": "The sightings come one after another."
         },
         {
           "start": 28.28,
           "end": 34.03,
-          "text": "then a herd of about 20 impala, including a mother nursing her baby,"
+          "text": "Three wildebeest, then a herd of about 20 impala, including a mother nursing her baby."
         },
         {
           "start": 34.47,
           "end": 36.95,
-          "text": "then a white rhino,"
+          "text": "Then a white rhino with Seby in the foreground full of wonder,"
         },
         {
           "start": 37.34,
           "end": 43.11,
-          "text": "with Seby in the foreground full of wonder, and a lovely family photo with the rhinos behind us."
+          "text": "and a lovely family photo with the rhinos behind us."
         },
         {
           "start": 43.49,
           "end": 46.58,
-          "text": "And then, the highlight: a pride of lions,"
+          "text": "And then, the highlight: a pride of lions."
         },
         {
           "start": 47.12,
           "end": 51.08,
-          "text": "two adults and three cubs resting, with a lioness on patrol."
+          "text": "Two adults and three cubs resting, with a lioness on patrol."
         },
         {
           "start": 51.84,
@@ -531,7 +541,7 @@
         {
           "start": 65.38,
           "end": 69.94,
-          "text": "We also spot a grey go-away bird, two kori bustards,"
+          "text": "We also spot a grey go-away-bird, two kori bustards,"
         },
         {
           "start": 70.16,
@@ -541,37 +551,37 @@
         {
           "start": 78.36,
           "end": 86.72,
-          "text": "The grand finale of the morning is a huge herd of elephants, babies included. Daddy snaps an epic selfie,"
+          "text": "The grand finale of the morning is a huge herd of elephants, babies included."
         },
         {
           "start": 87.17,
           "end": 89.98,
-          "text": "the boys are over the moon,"
+          "text": "Daddy snaps an epic selfie, the boys are over the moon,"
         },
         {
           "start": 90.16,
           "end": 96.89,
-          "text": "and a baby elephant starts splashing in the river just a few meters away. After a great breakfast,"
+          "text": "and a baby elephant starts splashing in the river just a few meters away."
         },
         {
           "start": 97.21,
           "end": 101.43,
-          "text": "we stop by the pool and then enjoy a well-deserved nap."
+          "text": "After a great breakfast, we stop by the pool and then enjoy a well-deserved nap."
         },
         {
           "start": 101.93,
           "end": 104.18,
-          "text": "At 3:45, we're off again,"
+          "text": "At 3:45, we're off again."
         },
         {
           "start": 104.59,
           "end": 107.63,
-          "text": "this time on our own, Kate at the wheel,"
+          "text": "This time on our own, Kate at the wheel,"
         },
         {
           "start": 108.35,
           "end": 111.56,
-          "text": "Daddy and the boys terrified and thrilled."
+          "text": "Daddy and the boys, terrified and thrilled."
         },
         {
           "start": 112.19,
@@ -586,7 +596,7 @@
         {
           "start": 118.54,
           "end": 122.68,
-          "text": "and from a bird hide, we watch elephants in the distance. Seby is ecstatic."
+          "text": "and from a bird hide we watch elephants in the distance. Seby is ecstatic."
         }
       ]
     }

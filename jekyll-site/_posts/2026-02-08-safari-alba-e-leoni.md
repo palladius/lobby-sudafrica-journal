@@ -60,6 +60,8 @@ Abbiamo anche visto un **"Grey go-away-bird"**, due **Kori Bustards**, sei **Far
 
 {% include captionizer.html original="/assets/images/original/20260208/kori-bustards-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-kori-birds-pixar-v2.png" caption="Kori Bustards" %}
 
+{% include captionizer.html original="/assets/images/original/20260208/tsessebe-antelopes-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-tsessebe-antelopes-pixar.png" caption="Le antilopi Tsessebe nella savana" %}
+
 Infine, un incontro ravvicinato con un enorme branco di **Elefanti**, con tanto di cuccioli, che ha regalato a Riccardo l'occasione per un selfie epico!
 
 {% include captionizer.html original="/assets/images/original/20260208/riccardo-elephant-selfie-real.jpg" pixar="/assets/images/pixar/20260208/2026-02-08-riccardo-elephant-selfie.png" caption="Selfie con gli Elefanti" %}
