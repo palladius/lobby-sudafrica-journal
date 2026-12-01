@@ -15,6 +15,10 @@ Il nostro viaggio in Sudafrica entra ufficialmente nel vivo! Dopo il lungo volo 
 
 {% include captionizer.html original="/assets/images/original/20260206/family-landed-real.png" pixar="/assets/images/pixar/20260206/family-landed-pixar.png" caption="Appena atterrati a Johannesburg dopo il volo notturno: stanchi ma felicissimi!" %}
 
+Mentre attraversiamo i corridoi dell'aeroporto, Seby fa subito il suo primissimo avvistamento sudafricano sedendosi su un ceppo accanto a un grande **elefante scolpito nel legno** a strati colorati!
+
+{% include captionizer.html original="/assets/images/original/20260206/01b-seby-elefante-legno-aeroporto.jpg" pixar="/assets/images/pixar/20260206/01b-seby-elefante-legno-aeroporto-pixar.png" caption="Il primo elefante sudafricano di Seby… scolpito nel legno in aeroporto a O.R. Tambo!" %}
+
 ### In Auto verso il Pilanesberg (e la Lezione sulla "Cazzabubbola"!)
 
 Alle **11:00** ritiriamo la nostra auto a noleggio — bellissima! — e ci mettiamo subito in marcia verso nord-ovest, direzione **Pilanesberg**, con Papino che per comodità tiene ancora il cuscino da viaggio attorno al collo e Ale che saluta felice dal sedile posteriore.
@@ -45,9 +49,17 @@ Lungo la terra rossa facciamo amicizia anche con ben due **tartarughe leopardo**
 
 {% include captionizer.html original="/assets/images/original/20260206/tortoise.jpg" pixar="/assets/images/pixar/20260206/tortoise-pixar.png" caption="Una splendida tartaruga leopardo cammina sulla terra rossa del Pilanesberg" %}
 
-Al tramonto arriva l'emozione più grande della giornata: l'incontro ravvicinato con i maestosi **rinoceronti bianchi** che camminano placidi lungo la pista sterrata proprio dietro il nostro fuoristrada, mentre Seby sorseggia la sua bibita in lattina e Ale posa fiero!
+Mentre proseguiamo tra le vallate vulcaniche del parco, Seby si gode il vento tiepido sul fuoristrada con un gran sorriso davanti alle scenografiche **colline di granito rosso** (*kopje*) del Pilanesberg illuminate dalla luce dorata della sera.
 
-{% include captionizer.html original="/assets/images/original/20260206/07-bimbi-rinoceronti-jeep.jpg" pixar="/assets/images/pixar/20260206/07-bimbi-rinoceronti-jeep-pixar.png" caption="Ale e Seby sul fuoristrada al tramonto con due rinoceronti bianchi alle spalle!" %}
+{% include captionizer.html original="/assets/images/original/20260206/06b-seby-collina-pilanesberg.jpg" pixar="/assets/images/pixar/20260206/06b-seby-collina-pilanesberg-pixar.png" caption="Seby sorridente sul fuoristrada davanti alle colline di granito rosso del Pilanesberg" %}
+
+Al tramonto arriva l'emozione più grande della giornata: vicino allo specchio d'acqua del lago spuntano due maestosi **rinoceronti bianchi** nella prateria dorata! Poi si avvicinano fino a camminare placidi lungo la pista sterrata proprio dietro il nostro fuoristrada: tra Ale che posa col lago sullo sfondo, Seby che sorseggia la sua bibita e il selfie a bocca spalancata di Papino e Ale, lo stupore è totale!
+
+{% include captionizer.html original="/assets/images/original/20260206/07b-ale-due-rinoceronti-lago.jpg" pixar="/assets/images/pixar/20260206/07b-ale-due-rinoceronti-lago-pixar.png" caption="Ale al tramonto con il lago del Pilanesberg e due rinoceronti nella prateria alle spalle" %}
+
+{% include captionizer.html original="/assets/images/original/20260206/07-bimbi-rinoceronti-jeep.jpg" pixar="/assets/images/pixar/20260206/07-bimbi-rinoceronti-jeep-pixar.png" caption="Ale e Seby sul fuoristrada al tramonto con due rinoceronti bianchi sulla pista!" %}
+
+{% include captionizer.html original="/assets/images/original/20260206/07c-papino-ale-stupiti-rinoceronti.jpg" pixar="/assets/images/pixar/20260206/07c-papino-ale-stupiti-rinoceronti-pixar.png" caption="A bocca aperta! Lo stupore di Papino e Ale con i due rinoceronti bianchi proprio dietro la jeep" %}
 
 {% include captionizer.html original="/assets/images/original/20260206/08-rinoceronte-primo-piano.jpg" pixar="/assets/images/pixar/20260206/2026-02-06-20-29-rhino-cartoon.png" caption="Incontro ravvicinato col maestoso rinoceronte bianco" %}
 
