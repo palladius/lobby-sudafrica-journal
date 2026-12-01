@@ -1,0 +1,459 @@
+{
+  "version": 2,
+  "date": "2026-02-14",
+  "post": "2026-02-14-boulders-beach-cape-point-e-scivolo-nella-roccia.md",
+  "slidesCount": 25,
+  "tracks": {
+    "it": {
+      "duration": 103.41,
+      "srt": "/assets/audio/2026/02/14/racconto-it.srt",
+      "slides": [
+        {
+          "start": 0.0,
+          "slide": 0,
+          "note": "Colazione a Simon's Town all'inizio della giornata"
+        },
+        {
+          "start": 7.51,
+          "slide": 1,
+          "note": "Selfie a Boulders Beach con i pinguini"
+        },
+        {
+          "start": 10.0,
+          "slide": 2,
+          "note": "Coppia di pinguini africani"
+        },
+        {
+          "start": 12.5,
+          "slide": 3,
+          "note": "Ale e Seby abbracciati davanti ai pinguini"
+        },
+        {
+          "start": 14.5,
+          "slide": 4,
+          "note": "Ale e Seby guancia a guancia"
+        },
+        {
+          "start": 16.5,
+          "slide": 5,
+          "note": "Ale tra i massi di granito"
+        },
+        {
+          "start": 18.37,
+          "slide": 6,
+          "note": "Seby urla di gioia davanti ai pinguini"
+        },
+        {
+          "start": 20.5,
+          "slide": 7,
+          "note": "Papino abbraccia i bimbi sulla passerella"
+        },
+        {
+          "start": 22.5,
+          "slide": 8,
+          "note": "Un dassie tra i rami"
+        },
+        {
+          "start": 26.56,
+          "slide": 9,
+          "note": "Bagno nelle acque cristalline di Boulders Beach"
+        },
+        {
+          "start": 30.5,
+          "slide": 10,
+          "note": "Nel tunnel di alberi negli asciugamani"
+        },
+        {
+          "start": 34.09,
+          "slide": 11,
+          "note": "Panorama mozzafiato su Smitswinkel Bay"
+        },
+        {
+          "start": 38.0,
+          "slide": 12,
+          "note": "Selfie al belvedere di Smitswinkel Bay"
+        },
+        {
+          "start": 45.71,
+          "slide": 13,
+          "note": "Gradini di legno lungo la Scenic Walk"
+        },
+        {
+          "start": 48.0,
+          "slide": 14,
+          "note": "Ale e Seby sulle scogliere del Capo di Buona Speranza"
+        },
+        {
+          "start": 50.0,
+          "slide": 15,
+          "note": "Bimbi seduti sulle rocce sopra l'oceano"
+        },
+        {
+          "start": 51.5,
+          "slide": 16,
+          "note": "Ale e Seby in cima al sentiero"
+        },
+        {
+          "start": 53.5,
+          "slide": 17,
+          "note": "Agama delle rocce al sole"
+        },
+        {
+          "start": 57.21,
+          "slide": 18,
+          "note": "Cartello di Cape Point"
+        },
+        {
+          "start": 65.15,
+          "slide": 19,
+          "note": "Panorama e selfie dal faro di Cape Point"
+        },
+        {
+          "start": 75.3,
+          "slide": 20,
+          "note": "Babbuino del Capo lungo la strada"
+        },
+        {
+          "start": 82.59,
+          "slide": 21,
+          "note": "Scivolo di cemento a Miller's Point Tidal Pool"
+        },
+        {
+          "start": 88.0,
+          "slide": 22,
+          "note": "Bimbi sul bordo della piscina naturale"
+        },
+        {
+          "start": 92.0,
+          "slide": 23,
+          "note": "Panorama generale di Miller's Point Tidal Pool"
+        },
+        {
+          "start": 96.88,
+          "slide": 24,
+          "note": "Asciugamani verdi dopo i tuffi al tramonto"
+        }
+      ],
+      "subtitles": [
+        {
+          "start": 0.0,
+          "end": 2.88,
+          "text": "Sabato 14 febbraio 2026."
+        },
+        {
+          "start": 3.33,
+          "end": 6.68,
+          "text": "Un San Valentino davvero indimenticabile nella penisola del Capo!"
+        },
+        {
+          "start": 7.51,
+          "end": 18.12,
+          "text": "La mattina inizia presto a Simon's Town. Alle 8:00 siamo già sulle passerelle di legno di Boulders Beach, circondati da centinaia di pinguini africani che si godono il sole sulla sabbia bianca tra i massi di granito."
+        },
+        {
+          "start": 18.37,
+          "end": 20.47,
+          "text": "Ale e Seby sono incantati."
+        },
+        {
+          "start": 20.75,
+          "end": 26.02,
+          "text": "Tra i cespugli scopriamo perfino i nidi con le uova di pinguino e qualche buffo dassie appollaiato sui rami."
+        },
+        {
+          "start": 26.56,
+          "end": 33.46,
+          "text": "Subito dopo, alle 9:00 in punto, Kate, Ale e Seby si tuffano nell'acqua trasparente della caletta protetta tra le rocce giganti di Boulders Beach."
+        },
+        {
+          "start": 34.09,
+          "end": 41.7,
+          "text": "A metà mattina partiamo verso sud lungo la costa mozzafiato della penisola del Capo, con una sosta panoramica sopra Smitswinkel Bay..."
+        },
+        {
+          "start": 41.9,
+          "end": 45.17,
+          "text": "...fino a entrare nella riserva naturale del Capo di Buona Speranza."
+        },
+        {
+          "start": 45.71,
+          "end": 52.54,
+          "text": "Saliamo insieme lungo la Scenic Walk tra gradini di legno, scogliere a picco sull'Oceano Atlantico e lucertole nere delle rocce..."
+        },
+        {
+          "start": 52.9,
+          "end": 56.64,
+          "text": "...scattando foto pazzesche abbracciati davanti all'oceano sconfinato."
+        },
+        {
+          "start": 57.21,
+          "end": 61.33,
+          "text": "Dopo il celebre cartello del Capo di Buona Speranza arriviamo a Cape Point."
+        },
+        {
+          "start": 61.75,
+          "end": 64.79,
+          "text": "Foto di rito davanti al cartello con le coordinate geografiche..."
+        },
+        {
+          "start": 65.15,
+          "end": 74.59,
+          "text": "...e poi su fino al vecchio faro, dove papino col suo cappellino sudafricano e i bimbi coi cappellini gialli si godono un panorama da brividi sul punto dove si incontrano le correnti."
+        },
+        {
+          "start": 75.3,
+          "end": 81.94,
+          "text": "Sulla via del ritorno, lungo la strada nella riserva, incontriamo persino i babbuini del Capo che passeggiano tranquilli sull'asfalto."
+        },
+        {
+          "start": 82.59,
+          "end": 89.4,
+          "text": "E per chiudere la giornata nel modo più divertente possibile, nel tardo pomeriggio scopriamo Miller's Point Tidal Pool..."
+        },
+        {
+          "start": 89.67,
+          "end": 96.45,
+          "text": "...una piscina naturale oceanica con un incredibile scivolo di cemento incastonato direttamente tra gli enormi massi di granito."
+        },
+        {
+          "start": 96.88,
+          "end": 103.19,
+          "text": "Ale e Seby fanno su e giù tuffandosi nell'oceano fino al tramonto. Che giornata meravigliosa!"
+        }
+      ]
+    },
+    "en": {
+      "duration": 100.25,
+      "srt": "/assets/audio/2026/02/14/story-en.srt",
+      "slides": [
+        {
+          "start": 0.0,
+          "slide": 0,
+          "note": "Breakfast on the veranda in Simon's Town"
+        },
+        {
+          "start": 3.9,
+          "slide": 1,
+          "note": "Selfie on Boulders Beach boardwalk"
+        },
+        {
+          "start": 10.45,
+          "slide": 2,
+          "note": "Couple of African penguins at Boulders Beach"
+        },
+        {
+          "start": 16.76,
+          "slide": 3,
+          "note": "Ale and Seby hugging by the penguin colony"
+        },
+        {
+          "start": 20.01,
+          "slide": 4,
+          "note": "Ale and Seby cheek to cheek with penguins"
+        },
+        {
+          "start": 22.67,
+          "slide": 5,
+          "note": "Ale among granite boulders"
+        },
+        {
+          "start": 25.5,
+          "slide": 6,
+          "note": "Seby shouting with joy"
+        },
+        {
+          "start": 28.0,
+          "slide": 7,
+          "note": "Papino hugging Ale and Seby on boardwalk"
+        },
+        {
+          "start": 31.0,
+          "slide": 8,
+          "note": "Rock hyrax (dassie) in the branches"
+        },
+        {
+          "start": 38.11,
+          "slide": 9,
+          "note": "Swimming in the cove at Boulders Beach"
+        },
+        {
+          "start": 45.0,
+          "slide": 10,
+          "note": "Wrapped in towels walking through tree tunnel"
+        },
+        {
+          "start": 48.09,
+          "slide": 11,
+          "note": "Overlook above Smitswinkel Bay"
+        },
+        {
+          "start": 54.51,
+          "slide": 12,
+          "note": "Selfie at Smitswinkel Bay overlook"
+        },
+        {
+          "start": 58.29,
+          "slide": 13,
+          "note": "Wooden steps on the Cape of Good Hope walk"
+        },
+        {
+          "start": 63.5,
+          "slide": 14,
+          "note": "Ale and Seby hugging at Cape of Good Hope cliffs"
+        },
+        {
+          "start": 66.93,
+          "slide": 15,
+          "note": "Sitting on rocks above the Atlantic ocean"
+        },
+        {
+          "start": 70.0,
+          "slide": 16,
+          "note": "Top of the trail at Cape of Good Hope"
+        },
+        {
+          "start": 73.0,
+          "slide": 17,
+          "note": "Rock agama lizard warming in the sun"
+        },
+        {
+          "start": 75.95,
+          "slide": 18,
+          "note": "Family at Cape Point coordinates sign"
+        },
+        {
+          "start": 81.39,
+          "slide": 19,
+          "note": "View from Cape Point old lighthouse"
+        },
+        {
+          "start": 89.33,
+          "slide": 20,
+          "note": "Chacma baboon crossing the road"
+        },
+        {
+          "start": 93.7,
+          "slide": 21,
+          "note": "At the top of the rock slide at Miller's Point"
+        },
+        {
+          "start": 95.5,
+          "slide": 22,
+          "note": "Walking around Miller's Point tidal pool"
+        },
+        {
+          "start": 97.0,
+          "slide": 23,
+          "note": "Panoramic view of Miller's Point tidal pool"
+        },
+        {
+          "start": 98.5,
+          "slide": 24,
+          "note": "Wrapped in green towels after swimming"
+        }
+      ],
+      "subtitles": [
+        {
+          "start": 0.0,
+          "end": 3.47,
+          "text": "Saturday, February 14th, 2026."
+        },
+        {
+          "start": 3.9,
+          "end": 7.15,
+          "text": "An unforgettable Valentine's Day on the Cape Peninsula."
+        },
+        {
+          "start": 7.83,
+          "end": 9.94,
+          "text": "Our morning starts early in Simon's Town."
+        },
+        {
+          "start": 10.45,
+          "end": 16.54,
+          "text": "By 8:00 we are already walking along the wooden boardwalks of Boulders Beach,"
+        },
+        {
+          "start": 16.76,
+          "end": 19.71,
+          "text": "surrounded by hundreds of African penguins,"
+        },
+        {
+          "start": 20.01,
+          "end": 22.41,
+          "text": "sunbathing on the white sand among the granite boulders."
+        },
+        {
+          "start": 22.67,
+          "end": 29.23,
+          "text": "Ale and Seby are completely mesmerized. Tucked inside the bushes we even spot penguin nests with eggs,"
+        },
+        {
+          "start": 29.76,
+          "end": 37.32,
+          "text": "plus a few cheeky rock hyraxes perched in the branches."
+        },
+        {
+          "start": 38.11,
+          "end": 42.03,
+          "text": "Right after the walk at 9:00 sharp,"
+        },
+        {
+          "start": 42.46,
+          "end": 47.85,
+          "text": "Kate, Ale and Seby go for a refreshing swim in the crystal clear cove, sheltered by the giant granite rocks."
+        },
+        {
+          "start": 48.09,
+          "end": 53.95,
+          "text": "Mid-morning we drive south along the breathtaking coast of the Cape Peninsula,"
+        },
+        {
+          "start": 54.51,
+          "end": 57.54,
+          "text": "pausing at a scenic overlook above Smitswinkel Bay"
+        },
+        {
+          "start": 58.29,
+          "end": 60.65,
+          "text": "before entering the Cape of Good Hope Nature Reserve."
+        },
+        {
+          "start": 60.84,
+          "end": 66.45,
+          "text": "Together we hike the scenic walk up wooden steps and rocky trails,"
+        },
+        {
+          "start": 66.93,
+          "end": 75.73,
+          "text": "spotting black rock lizards along the way, all the way to the dramatic cliffs overlooking the Atlantic Ocean."
+        },
+        {
+          "start": 75.95,
+          "end": 80.69,
+          "text": "After the famous Cape of Good Hope sign, we head over to Cape Point for the classic family photo by the coordinate sign"
+        },
+        {
+          "start": 81.39,
+          "end": 86.49,
+          "text": "and climb up to the old lighthouse. Daddy in his South Africa cap and the boys in their yellow sun hats"
+        },
+        {
+          "start": 86.79,
+          "end": 89.06,
+          "text": "take in the dizzying views over the crashing waves below."
+        },
+        {
+          "start": 89.33,
+          "end": 93.42,
+          "text": "On the drive back through the reserve, we even encounter wild Chacma baboons strolling calmly across the road."
+        },
+        {
+          "start": 93.7,
+          "end": 99.9,
+          "text": "To top off a dream day in the late afternoon, we discover Miller's Point tidal pool, a natural ocean rock pool featuring an awesome concrete water slide built right into the massive granite boulders. Ale and Seby slide and splash into the ocean over and over until sunset. What an incredible adventure!"
+        }
+      ]
+    }
+  }
+}

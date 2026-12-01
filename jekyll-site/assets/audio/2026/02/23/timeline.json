@@ -1,0 +1,334 @@
+{
+  "version": 2,
+  "date": "2026-02-23",
+  "post": "2026-02-23-franschhoek-day-two-solo-adventure.md",
+  "slidesCount": 16,
+  "tracks": {
+    "it": {
+      "duration": 73.63,
+      "srt": "/assets/audio/2026/02/23/racconto-it.srt",
+      "slides": [
+        {
+          "start": 0.0,
+          "slide": 0,
+          "note": "Franschhoek Wine Tram Entrance"
+        },
+        {
+          "start": 10.19,
+          "slide": 1,
+          "note": "Groot Drakenstein e Wine Tram"
+        },
+        {
+          "start": 17.13,
+          "slide": 2,
+          "note": "Franschhoek Wine Tram - Back to the Future Style"
+        },
+        {
+          "start": 18.8,
+          "slide": 3,
+          "note": "Official Wine Tram Map - Pixar Style"
+        },
+        {
+          "start": 20.24,
+          "slide": 4,
+          "note": "Boschendal Wine & Cheese Tasting"
+        },
+        {
+          "start": 28.95,
+          "slide": 5,
+          "note": "Plaisir Wine Tasting"
+        },
+        {
+          "start": 34.98,
+          "slide": 6,
+          "note": "Vrede en Lust Winery"
+        },
+        {
+          "start": 37.5,
+          "slide": 7,
+          "note": "Vrede en Lust Selfie"
+        },
+        {
+          "start": 39.91,
+          "slide": 8,
+          "note": "Allée Bleue View"
+        },
+        {
+          "start": 44.02,
+          "slide": 9,
+          "note": "Mountain View on the Bus"
+        },
+        {
+          "start": 46.2,
+          "slide": 10,
+          "note": "Breathtaking View from Bartinney"
+        },
+        {
+          "start": 48.09,
+          "slide": 11,
+          "note": "Bartinney Wine Tasting"
+        },
+        {
+          "start": 54.66,
+          "slide": 12,
+          "note": "Reunion con Michael e Lucy sul Bus"
+        },
+        {
+          "start": 57.5,
+          "slide": 13,
+          "note": "Incontro con Martin e Martina"
+        },
+        {
+          "start": 65.2,
+          "slide": 14,
+          "note": "Arrivo a Le Pommier"
+        },
+        {
+          "start": 67.8,
+          "slide": 15,
+          "note": "Selfie at Zorgvliet Herenhuis"
+        }
+      ],
+      "subtitles": [
+        {
+          "start": 0.0,
+          "end": 2.31,
+          "text": "Lunedì 23 febbraio 2026."
+        },
+        {
+          "start": 2.61,
+          "end": 4.76,
+          "text": "Secondo giorno in solitaria a Franschhoek,"
+        },
+        {
+          "start": 5.1,
+          "end": 9.48,
+          "text": "salvato alle 7 del mattino dalla sveglia telefonica provvidenziale di Kate da Zurigo."
+        },
+        {
+          "start": 10.19,
+          "end": 16.68,
+          "text": "Dal terminal centrale di Groot Drakenstein parte la mia avventura sulla Navy Line del Franschhoek Wine Tram,"
+        },
+        {
+          "start": 17.13,
+          "end": 19.45,
+          "text": "tra treno storico a due piani e bus panoramico."
+        },
+        {
+          "start": 20.24,
+          "end": 24.32,
+          "text": "Prima fermata nell'immensa tenuta di Boschendal per vini e formaggi nel verde,"
+        },
+        {
+          "start": 24.7,
+          "end": 28.34,
+          "text": "chiacchierando con coppie inglesi, irlandesi e viaggiatori in smart working."
+        },
+        {
+          "start": 28.95,
+          "end": 32.06,
+          "text": "Seconda tappa nella storica proprietà secentesca di Plaisir,"
+        },
+        {
+          "start": 32.52,
+          "end": 34.67,
+          "text": "abbinando tre vini al torrone artigianale,"
+        },
+        {
+          "start": 34.98,
+          "end": 39.71,
+          "text": "seguita dai cinque calici al sole di Vrede en Lust."
+        },
+        {
+          "start": 39.91,
+          "end": 43.81,
+          "text": "Passati al bus, ammiro i filari infiniti sotto l'ombrellone blu di Allée Bleue"
+        },
+        {
+          "start": 44.02,
+          "end": 47.87,
+          "text": "e mi inarpico tra le montagne fino alla vetta panoramica di Bartinney."
+        },
+        {
+          "start": 48.09,
+          "end": 53.96,
+          "text": "La sosta più spettacolare del tour, con una degustazione executive di grandi rossi vista lago."
+        },
+        {
+          "start": 54.66,
+          "end": 60.13,
+          "text": "Sul bus ritrovo con gioia gli amici Michael e Lucy e conosco Martin e Martina dalla Repubblica Ceca,"
+        },
+        {
+          "start": 60.33,
+          "end": 69.93,
+          "text": "parlando appassionatamente di Google Cloud, OpenClaw e intelligenza artificiale, prima di chiudere tra le olive di Le Pommier e l'edificio storico del 1692 di Zorgvliet."
+        },
+        {
+          "start": 70.19,
+          "end": 73.33,
+          "text": "Sette tappe memorabili e incontri meravigliosi."
+        }
+      ]
+    },
+    "en": {
+      "duration": 73.94,
+      "srt": "/assets/audio/2026/02/23/story-en.srt",
+      "slides": [
+        {
+          "start": 0.0,
+          "slide": 0,
+          "note": "Franschhoek Wine Tram Entrance"
+        },
+        {
+          "start": 11.9,
+          "slide": 1,
+          "note": "Groot Drakenstein e Wine Tram"
+        },
+        {
+          "start": 15.0,
+          "slide": 2,
+          "note": "Franschhoek Wine Tram - Back to the Future Style"
+        },
+        {
+          "start": 18.5,
+          "slide": 3,
+          "note": "Official Wine Tram Map - Pixar Style"
+        },
+        {
+          "start": 21.69,
+          "slide": 4,
+          "note": "Boschendal Wine & Cheese Tasting"
+        },
+        {
+          "start": 30.34,
+          "slide": 5,
+          "note": "Plaisir Wine Tasting"
+        },
+        {
+          "start": 35.6,
+          "slide": 6,
+          "note": "Vrede en Lust Winery"
+        },
+        {
+          "start": 38.5,
+          "slide": 7,
+          "note": "Vrede en Lust Selfie"
+        },
+        {
+          "start": 40.94,
+          "slide": 8,
+          "note": "Allée Bleue View"
+        },
+        {
+          "start": 46.0,
+          "slide": 9,
+          "note": "Mountain View on the Bus"
+        },
+        {
+          "start": 48.0,
+          "slide": 10,
+          "note": "Breathtaking View from Bartinney"
+        },
+        {
+          "start": 50.74,
+          "slide": 11,
+          "note": "Bartinney Wine Tasting"
+        },
+        {
+          "start": 55.67,
+          "slide": 12,
+          "note": "Reunion con Michael e Lucy sul Bus"
+        },
+        {
+          "start": 59.0,
+          "slide": 13,
+          "note": "Incontro con Martin e Martina"
+        },
+        {
+          "start": 63.05,
+          "slide": 14,
+          "note": "Arrivo a Le Pommier"
+        },
+        {
+          "start": 66.5,
+          "slide": 15,
+          "note": "Selfie at Zorgvliet Herenhuis"
+        }
+      ],
+      "subtitles": [
+        {
+          "start": 0.0,
+          "end": 0.47,
+          "text": "Monday,"
+        },
+        {
+          "start": 0.69,
+          "end": 2.78,
+          "text": "February 23rd, 2026."
+        },
+        {
+          "start": 3.2,
+          "end": 5.69,
+          "text": "Day 2 of my solo Franschhoek adventure."
+        },
+        {
+          "start": 6.49,
+          "end": 11.15,
+          "text": "Rescued at 7:00 AM by a lifesaving wake-up call from Kate back in Zurich."
+        },
+        {
+          "start": 11.9,
+          "end": 21.12,
+          "text": "From the central hub at Groot Drakenstein, I hop aboard the Franschhoek Wine Tram Navy Line, combining the vintage double-decker train and open-air bus."
+        },
+        {
+          "start": 21.69,
+          "end": 29.57,
+          "text": "Stop 1 is sprawling Boschendal Estate for outdoor wine and cheese tasting alongside friendly travelers from England, Ireland, and Germany."
+        },
+        {
+          "start": 30.34,
+          "end": 35.3,
+          "text": "Stop 2 takes me to 17th-century Plaisir for artisanal nougat pairings..."
+        },
+        {
+          "start": 35.6,
+          "end": 40.27,
+          "text": "...followed by a sunny premium tasting and mountain selfie at Vrede en Lust."
+        },
+        {
+          "start": 40.94,
+          "end": 42.88,
+          "text": "Switching to the bus loop..."
+        },
+        {
+          "start": 43.06,
+          "end": 50.01,
+          "text": "...I take in the endless vineyards of Allée Bleue and climb high into the mountains to breathtaking Bartinney overlooking the valley lake."
+        },
+        {
+          "start": 50.74,
+          "end": 54.91,
+          "text": "Easily the scenic crown jewel of the day, paired with executive reserve reds."
+        },
+        {
+          "start": 55.67,
+          "end": 63.05,
+          "text": "Back on the bus, I happily reunite with Michael and Lucy, and meet Czech couple Martin and Martina for lively chats about Google Cloud, OpenClaw, and AI..."
+        },
+        {
+          "start": 63.05,
+          "end": 70.44,
+          "text": "...before wrapping up at rustic Le Pommier and historic Zorgvliet, just ahead of the rain."
+        },
+        {
+          "start": 70.95,
+          "end": 73.58,
+          "text": "Seven stops and unforgettable new friendships."
+        }
+      ]
+    }
+  }
+}

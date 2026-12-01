@@ -1,0 +1,334 @@
+{
+  "version": 2,
+  "date": "2026-02-19",
+  "post": "2026-02-19-groot-constantia-acrobranch-e-troni-camps-bay.md",
+  "slidesCount": 18,
+  "tracks": {
+    "it": {
+      "duration": 71.45,
+      "srt": "/assets/audio/2026/02/19/racconto-it.srt",
+      "slides": [
+        {
+          "start": 0.0,
+          "slide": 0,
+          "note": "Colazione estiva prima di iniziare la giornata"
+        },
+        {
+          "start": 3.8,
+          "slide": 4,
+          "note": "Arrivo a Groot Constantia tra i filari della tenuta vinicola"
+        },
+        {
+          "start": 13.2,
+          "slide": 5,
+          "note": "Passeggiata al laghetto con le anatre davanti alla manor house"
+        },
+        {
+          "start": 16.98,
+          "slide": 6,
+          "note": "Visita al museo delle carrozze storiche"
+        },
+        {
+          "start": 18.8,
+          "slide": 3,
+          "note": "Tour della storica cantina delle botti"
+        },
+        {
+          "start": 20.8,
+          "slide": 2,
+          "note": "Super pranzo in famiglia sotto le querce"
+        },
+        {
+          "start": 23.5,
+          "slide": 1,
+          "note": "Foto di rito nella grande cornice di legno di Groot Constantia"
+        },
+        {
+          "start": 33.5,
+          "slide": 7,
+          "note": "Inizio avventura ad Acrobranch: Ale imbragato tra le corde"
+        },
+        {
+          "start": 38.0,
+          "slide": 9,
+          "note": "Ale sospeso tra le cime degli alberi"
+        },
+        {
+          "start": 42.6,
+          "slide": 8,
+          "note": "Seby sulla piattaforma con l'istruttore"
+        },
+        {
+          "start": 46.5,
+          "slide": 10,
+          "note": "Seby affronta impavido il percorso"
+        },
+        {
+          "start": 51.0,
+          "slide": 13,
+          "note": "Rientro a Camps Bay: corsa sul lungomare al tramonto"
+        },
+        {
+          "start": 54.0,
+          "slide": 14,
+          "note": "Allenamento nella palestra all'aperto sul lungomare"
+        },
+        {
+          "start": 56.88,
+          "slide": 15,
+          "note": "Seby entusiasta sul lungomare con le nuvole al tramonto"
+        },
+        {
+          "start": 60.5,
+          "slide": 12,
+          "note": "Ale e Seby incoronati sui troni giganti di legno"
+        },
+        {
+          "start": 65.5,
+          "slide": 11,
+          "note": "Le nuvole sul controsoffitto dei Twelve Apostles"
+        },
+        {
+          "start": 67.5,
+          "slide": 16,
+          "note": "Ale al tramonto con i Twelve Apostles"
+        },
+        {
+          "start": 69.5,
+          "slide": 17,
+          "note": "Gran finale d'oro e selfie sugli scogli al tramonto"
+        }
+      ],
+      "subtitles": [
+        {
+          "start": 0.26,
+          "end": 3.59,
+          "text": "19 febbraio 2026. Groot Constantia, Parco Avventura sugli alberi e i troni giganti di Camps Bay."
+        },
+        {
+          "start": 3.8,
+          "end": 7.04,
+          "text": "La mattinata inizia nella tenuta vinicola più antica del Sudafrica:"
+        },
+        {
+          "start": 7.95,
+          "end": 12.98,
+          "text": "Groot Constantia, fondata addirittura nel 1685."
+        },
+        {
+          "start": 13.24,
+          "end": 16.22,
+          "text": "Passeggiamo intorno al laghetto con le anatre davanti alla storica casa bianca,"
+        },
+        {
+          "start": 16.98,
+          "end": 21.22,
+          "text": "esploriamo il museo delle carrozze d'epoca e ci fermiamo per un super pranzo in famiglia."
+        },
+        {
+          "start": 21.43,
+          "end": 23.43,
+          "text": "Prima di ripartire, foto di rito"
+        },
+        {
+          "start": 23.64,
+          "end": 26.02,
+          "text": "con tutti e quattro dentro la grande cornice di legno."
+        },
+        {
+          "start": 26.83,
+          "end": 33.68,
+          "text": "I'm Groot Constantia! Nel pomeriggio si cambia completamente ritmo!"
+        },
+        {
+          "start": 35.16,
+          "end": 42.1,
+          "text": "Tutti imbragati al parco avventura Acrobranch, sospesi tra le cime degli alberi."
+        },
+        {
+          "start": 42.6,
+          "end": 49.47,
+          "text": "Ale vola sicuro sui ponti di legno e sui cavi a metri d'altezza, mentre Seby affronta impavido le piattaforme insieme all'istruttore."
+        },
+        {
+          "start": 51.18,
+          "end": 52.65,
+          "text": "Rientrati a Camps Bay,"
+        },
+        {
+          "start": 52.98,
+          "end": 56.07,
+          "text": "ci godiamo una passeggiata d'oro sul lungomare al tramonto."
+        },
+        {
+          "start": 56.88,
+          "end": 59.54,
+          "text": "Seby sugli scogli con Lion's Head alle spalle."
+        },
+        {
+          "start": 60.68,
+          "end": 66.01,
+          "text": "Poi, Ale e Seby incoronati come piccoli re sui due troni giganti di legno davanti all'oceano,"
+        },
+        {
+          "start": 66.43,
+          "end": 71.12,
+          "text": "mentre i Twelve Apostles si avvolgono nella spettacolare tovaglia di nuvole tinte d'arancia."
+        }
+      ]
+    },
+    "en": {
+      "duration": 67.41,
+      "srt": "/assets/audio/2026/02/19/story-en.srt",
+      "slides": [
+        {
+          "start": 0.0,
+          "slide": 0,
+          "note": "Colazione estiva sudafricana con Seby e l'anguria."
+        },
+        {
+          "start": 4.3,
+          "slide": 4,
+          "note": "Ale e Seby tra i filari della vigna di Groot Constantia."
+        },
+        {
+          "start": 9.0,
+          "slide": 5,
+          "note": "Il laghetto con le anatre e la storica manor house."
+        },
+        {
+          "start": 18.5,
+          "slide": 6,
+          "note": "Ale e Seby nel museo delle carrozze storiche."
+        },
+        {
+          "start": 21.0,
+          "slide": 2,
+          "note": "Pranzo all'aperto in famiglia sotto le querce."
+        },
+        {
+          "start": 23.5,
+          "slide": 3,
+          "note": "La storica cantina delle botti a Groot Constantia."
+        },
+        {
+          "start": 25.8,
+          "slide": 1,
+          "note": "Foto di famiglia nella cornice 'I am Groot Constantia'."
+        },
+        {
+          "start": 33.5,
+          "slide": 7,
+          "note": "Ale imbragato in equilibrio tra le corde di Acrobranch."
+        },
+        {
+          "start": 37.0,
+          "slide": 8,
+          "note": "Seby sulla piattaforma con l'istruttore ad Acrobranch."
+        },
+        {
+          "start": 40.8,
+          "slide": 9,
+          "note": "Ale sospeso tra le cime degli alberi."
+        },
+        {
+          "start": 44.5,
+          "slide": 10,
+          "note": "Seby coraggioso lungo il percorso tra gli alberi."
+        },
+        {
+          "start": 49.0,
+          "slide": 13,
+          "note": "Corsa sul lungomare di Camps Bay al tramonto."
+        },
+        {
+          "start": 51.5,
+          "slide": 14,
+          "note": "Allenamento nella palestra all'aperto davanti all'Atlantico."
+        },
+        {
+          "start": 54.0,
+          "slide": 15,
+          "note": "Seby sugli scogli con Lion's Head e nuvole al tramonto."
+        },
+        {
+          "start": 57.5,
+          "slide": 12,
+          "note": "Ale e Seby incoronati sui due troni giganti in riva al mare."
+        },
+        {
+          "start": 60.5,
+          "slide": 16,
+          "note": "Ale al tramonto con i Twelve Apostles avvolti dalle nuvole."
+        },
+        {
+          "start": 63.0,
+          "slide": 11,
+          "note": "Cascata di nuvole dorate sopra i Twelve Apostles."
+        },
+        {
+          "start": 65.2,
+          "slide": 17,
+          "note": "Gran finale d'oro sugli scogli di Camps Bay al tramonto."
+        }
+      ],
+      "subtitles": [
+        {
+          "start": 0.32,
+          "end": 3.99,
+          "text": "February 19th, 2026."
+        },
+        {
+          "start": 4.3,
+          "end": 8.31,
+          "text": "Groot Constantia, Treetop Adventures at Acrobranch, and the giant thrones of Camps Bay."
+        },
+        {
+          "start": 9.02,
+          "end": 12.83,
+          "text": "The morning begins at South Africa's oldest wine estate, Groot Constantia,"
+        },
+        {
+          "start": 13.19,
+          "end": 15.89,
+          "text": "founded way back in 1685."
+        },
+        {
+          "start": 16.52,
+          "end": 25.6,
+          "text": "We stroll around the duck pond in front of the historic white manor house, explore the antique carriage museum, and enjoy a wonderful family lunch."
+        },
+        {
+          "start": 25.79,
+          "end": 32.5,
+          "text": "Before leaving, it is time for the classic family photo inside the giant wooden frame: I am Groot Constantia."
+        },
+        {
+          "start": 33.46,
+          "end": 40.79,
+          "text": "In the afternoon, we switch gears completely and harness up at Acrobranch Constantia, high up in the treetops."
+        },
+        {
+          "start": 40.79,
+          "end": 48.12,
+          "text": "Ale flies across suspended wooden bridges and cables meters above the ground, while Seby bravely tackles the tree platforms with the instructor."
+        },
+        {
+          "start": 49.05,
+          "end": 53.48,
+          "text": "Back in Camps Bay, we enjoy a golden sunset walk along the oceanfront."
+        },
+        {
+          "start": 53.97,
+          "end": 62.6,
+          "text": "Seby climbing the rocks with Lion's Head behind him, then Ale and Seby crowned like little kings on two giant wooden thrones facing the sea,"
+        },
+        {
+          "start": 63.04,
+          "end": 67.1,
+          "text": "as the Twelve Apostles wrap themselves in a glowing blanket of orange clouds."
+        }
+      ]
+    }
+  }
+}

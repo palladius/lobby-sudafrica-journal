@@ -10,6 +10,9 @@ page-status: REVIEWED
 reviewed: true
 ---
 
+
+{% include audio_story.html it="/assets/audio/2026/02/24/racconto-it.mp3" en="/assets/audio/2026/02/24/story-en.mp3" %}
+
 # 2026-02-24: Franschhoek, Day Three (The Grand Finale)
 
 

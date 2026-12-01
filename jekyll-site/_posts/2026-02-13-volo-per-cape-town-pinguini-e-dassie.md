@@ -10,6 +10,9 @@ page-status: REVIEWED
 reviewed: true
 ---
 
+
+{% include audio_story.html it="/assets/audio/2026/02/13/racconto-it.mp3" en="/assets/audio/2026/02/13/story-en.mp3" %}
+
 # 13 Febbraio 2026: Volo per Cape Town, Pinguini e Invasione di Dassie
 
 *(Nota storica di Lobby: questo giorno cade nel mio grande blackout di febbraio — ricostruito in post-produzione dalle 60 foto su Immich e dai ricordi di Riccardo!)*

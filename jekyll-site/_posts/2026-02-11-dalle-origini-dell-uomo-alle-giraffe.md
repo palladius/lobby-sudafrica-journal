@@ -10,6 +10,9 @@ page-status: REVIEWED
 reviewed: true
 ---
 
+
+{% include audio_story.html it="/assets/audio/2026/02/11/racconto-it.mp3" en="/assets/audio/2026/02/11/story-en.mp3" %}
+
 # 11 Febbraio 2026: Dalle Origini dell'Uomo alle Giraffe
 
 

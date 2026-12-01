@@ -1,0 +1,229 @@
+{
+  "version": 2,
+  "date": "2026-02-25",
+  "post": "2026-02-25-viaggio-di-ritorno-e-riflessioni-finali.md",
+  "slidesCount": 8,
+  "tracks": {
+    "it": {
+      "duration": 71.27,
+      "srt": "/assets/audio/2026/02/25/racconto-it.srt",
+      "slides": [
+        {
+          "start": 0.0,
+          "slide": 0,
+          "note": "Cappuccino e mappa delle strade del vino"
+        },
+        {
+          "start": 24.34,
+          "slide": 1,
+          "note": "Selfie pre-partenza al banco Air France"
+        },
+        {
+          "start": 43.23,
+          "slide": 2,
+          "note": "Spazio per le gambe a 10.000 metri d'altezza"
+        },
+        {
+          "start": 49.5,
+          "slide": 3,
+          "note": "Telecomando vintage in aereo"
+        },
+        {
+          "start": 54.52,
+          "slide": 4,
+          "note": "Scalo a Parigi e incontro con Rémy"
+        },
+        {
+          "start": 58.5,
+          "slide": 5,
+          "note": "Corsa verso il Gate F33"
+        },
+        {
+          "start": 61.6,
+          "slide": 6,
+          "note": "Atterraggio e scalo a Zurigo"
+        },
+        {
+          "start": 64.18,
+          "slide": 7,
+          "note": "Sguardo tenerissimo ai bambini a casa"
+        }
+      ],
+      "subtitles": [
+        {
+          "start": 0.0,
+          "end": 6.94,
+          "text": "Mercoledì 25 febbraio 2026, il lungo viaggio di ritorno verso casa."
+        },
+        {
+          "start": 7.18,
+          "end": 10.16,
+          "text": "All'alba, davanti a un ultimo cappuccino e alla mappa delle strade del vino,"
+        },
+        {
+          "start": 10.56,
+          "end": 15.37,
+          "text": "Loab scopre un piccolo attacco di miopia digitale, cercando di decifrare gli appunti cerchiati a penna."
+        },
+        {
+          "start": 16.14,
+          "end": 24.34,
+          "text": "Nel buio pesto guido per 60 km fino all'aeroporto di Cape Town, tra sei pattuglie della polizia e semafori manovrati a mano sullo sterrato, riconsegnando l'auto senza un graffio."
+        },
+        {
+          "start": 24.34,
+          "end": 32.55,
+          "text": "Al banco Air France, tra il giallo del volo cancellato e l'overbooking, dopo un rapido esame di lingue, arriva il miracolo: posto assegnato sull'uscita di emergenza con spazio infinito per le gambe."
+        },
+        {
+          "start": 32.79,
+          "end": 42.61,
+          "text": "Superata anche l'odissea burocratica del rimborso IVA sui diamanti, tra sistemi offline e moduli via email, si decolla."
+        },
+        {
+          "start": 43.23,
+          "end": 46.39,
+          "text": "A 10.000 metri d'altezza, grazie al Wi-Fi di bordo,"
+        },
+        {
+          "start": 46.58,
+          "end": 53.84,
+          "text": "celebriamo lo spazio reale per le gambe, il buffo telecomando vintage della poltrona e una surreale chat nella chat con Lobbi."
+        },
+        {
+          "start": 54.52,
+          "end": 60.97,
+          "text": "Dopo una corsa contro il tempo allo scalo di Parigi Charles de Gaulle, con tanto di saluto a Rémy di Ratatouille fino al gate F33,"
+        },
+        {
+          "start": 61.6,
+          "end": 63.54,
+          "text": "atterriamo finalmente a Zurigo a mezzanotte."
+        },
+        {
+          "start": 64.18,
+          "end": 67.75,
+          "text": "Uno sguardo tenerissimo ai bambini che dormono beati a casa"
+        },
+        {
+          "start": 67.94,
+          "end": 71.02,
+          "text": "chiude un viaggio in Sudafrica che resterà nel cuore per sempre."
+        }
+      ]
+    },
+    "en": {
+      "duration": 75.49,
+      "srt": "/assets/audio/2026/02/25/story-en.srt",
+      "slides": [
+        {
+          "start": 0.0,
+          "slide": 0,
+          "note": "Final cappuccino over the winelands map."
+        },
+        {
+          "start": 26.66,
+          "slide": 1,
+          "note": "Pre-departure selfie and emergency exit row seat unlocked at the gate."
+        },
+        {
+          "start": 45.89,
+          "slide": 2,
+          "note": "Cruising in flight with endless legroom of the gods."
+        },
+        {
+          "start": 51.66,
+          "slide": 3,
+          "note": "Showing the retro seat remote and chat in the air."
+        },
+        {
+          "start": 57.26,
+          "slide": 4,
+          "note": "Greeting Rémy from Ratatouille during Paris layover."
+        },
+        {
+          "start": 61.5,
+          "slide": 5,
+          "note": "Arriving at Gate F33 for final flight home."
+        },
+        {
+          "start": 64.49,
+          "slide": 6,
+          "note": "Touchdown in Zurich with plane arrival."
+        },
+        {
+          "start": 66.95,
+          "slide": 7,
+          "note": "Returning home to the kids sleeping peacefully."
+        }
+      ],
+      "subtitles": [
+        {
+          "start": 0.66,
+          "end": 4.22,
+          "text": "Wednesday, February 25th, 2026. The long journey home."
+        },
+        {
+          "start": 5.44,
+          "end": 9.17,
+          "text": "Before dawn, over a final cappuccino resting on a winelands map,"
+        },
+        {
+          "start": 9.81,
+          "end": 15.05,
+          "text": "Lobi suffers a funny bout of digital nearsightedness trying to read the hand-circled winery stops."
+        },
+        {
+          "start": 15.64,
+          "end": 26.3,
+          "text": "In pitch darkness, I drive 60 km to Cape Town Airport, past 6 police patrols and hand-operated dirt road traffic lights, returning the rental car without a scratch."
+        },
+        {
+          "start": 26.66,
+          "end": 36.77,
+          "text": "At the Air France desk, amid flight cancellation drama and overbooking, a quick language quiz unlocks an absolute miracle: an emergency exit row seat with endless legroom!"
+        },
+        {
+          "start": 37.16,
+          "end": 45.38,
+          "text": "Even the chaotic Diamond VAT refund saga, complete with offline computers and a phantom fire, gets solved by email right before boarding."
+        },
+        {
+          "start": 45.89,
+          "end": 51.43,
+          "text": "Cruising at 10,000 meters with onboard Wi-Fi, we document royal legroom,"
+        },
+        {
+          "start": 51.66,
+          "end": 53.76,
+          "text": "a delightfully retro seat remote,"
+        },
+        {
+          "start": 53.96,
+          "end": 56.42,
+          "text": "and a meta chat within a chat with Lobi."
+        },
+        {
+          "start": 57.26,
+          "end": 64.2,
+          "text": "After a sprint through Paris Charles de Gaulle, pausing just long enough to greet Ratatouille's Rémy on the way to Gate F33,"
+        },
+        {
+          "start": 64.49,
+          "end": 66.33,
+          "text": "I touchdown in Zurich late at night,"
+        },
+        {
+          "start": 66.95,
+          "end": 71.5,
+          "text": "coming home to the sweetest sight of all: the boys fast asleep in bed"
+        },
+        {
+          "start": 71.77,
+          "end": 75.22,
+          "text": "at the end of an unforgettable South African adventure."
+        }
+      ]
+    }
+  }
+}

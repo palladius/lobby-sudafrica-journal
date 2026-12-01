@@ -1,0 +1,284 @@
+{
+  "version": 2,
+  "date": "2026-02-11",
+  "post": "2026-02-11-dalle-origini-dell-uomo-alle-giraffe.md",
+  "slidesCount": 13,
+  "tracks": {
+    "it": {
+      "duration": 74.75,
+      "srt": "/assets/audio/2026/02/11/racconto-it.srt",
+      "slides": [
+        {
+          "start": 0.0,
+          "slide": 0,
+          "note": "Fattoria degli asinelli"
+        },
+        {
+          "start": 12.5,
+          "slide": 1,
+          "note": "Sebi che dà il biberon alle caprette"
+        },
+        {
+          "start": 14.0,
+          "slide": 2,
+          "note": "Ale con la capretta"
+        },
+        {
+          "start": 15.5,
+          "slide": 3,
+          "note": "Sebi circondato dalle caprette"
+        },
+        {
+          "start": 17.81,
+          "slide": 4,
+          "note": "Ingresso alla culla dell'umanità e grotte di Sterkfontein"
+        },
+        {
+          "start": 22.0,
+          "slide": 5,
+          "note": "Selfie della famiglia con i caschetti"
+        },
+        {
+          "start": 25.0,
+          "slide": 6,
+          "note": "Esploratori nelle caverne"
+        },
+        {
+          "start": 30.87,
+          "slide": 7,
+          "note": "Sosta al ristorante Neck & Deck"
+        },
+        {
+          "start": 47.0,
+          "slide": 8,
+          "note": "I bambini danno da mangiare alla giraffa"
+        },
+        {
+          "start": 52.08,
+          "slide": 9,
+          "note": "Tuffo in piscina nell'albergo di Johannesburg"
+        },
+        {
+          "start": 59.93,
+          "slide": 10,
+          "note": "Giro sugli autoscontri alla sala giochi"
+        },
+        {
+          "start": 62.0,
+          "slide": 11,
+          "note": "Videogioco di Kung Fu Panda"
+        },
+        {
+          "start": 64.88,
+          "slide": 12,
+          "note": "Insegna di Fugazi durante lo shopping serale"
+        }
+      ],
+      "subtitles": [
+        {
+          "start": 0.0,
+          "end": 5.76,
+          "text": "Mercoledì 11 febbraio 2026. Ci svegliamo nella fattoria degli asinelli della sera prima."
+        },
+        {
+          "start": 5.95,
+          "end": 10.79,
+          "text": "Kate si è un po' vergognata del posto rustico, a Papino invece è piaciuta un sacco."
+        },
+        {
+          "start": 11.14,
+          "end": 17.13,
+          "text": "Prima di partire, Ale e Sebi salutano un dolcissimo asinello e allattano col biberon un gregge di caprette affamate."
+        },
+        {
+          "start": 17.81,
+          "end": 21.21,
+          "text": "La tappa culturale della mattina ci porta nella culla dell'umanità,"
+        },
+        {
+          "start": 21.47,
+          "end": 30.35,
+          "text": "alle grotte di Sterkfontein. Indossiamo i caschetti da veri speleologi tra le caverne, anche se il museo si rivela una mezza delusione per tutta la famiglia."
+        },
+        {
+          "start": 30.87,
+          "end": 35.27,
+          "text": "Affamati, ci fermiamo per pranzo in un locale dall'aria datata, Neck & Deck,"
+        },
+        {
+          "start": 35.68,
+          "end": 38.38,
+          "text": "dove il personale ci avvisa con disarmante onestà:"
+        },
+        {
+          "start": 38.81,
+          "end": 44.54,
+          "text": "il cibo fa schifo, però ci sono le giraffe! Colpo di scena, il cibo è squisito,"
+        },
+        {
+          "start": 44.76,
+          "end": 51.43,
+          "text": "inclusa la migliore pizza mangiata in Sudafrica e i bambini fanno la spola tra il tavolo e la terrazza per dare da mangiare da vicino alle giraffe."
+        },
+        {
+          "start": 52.08,
+          "end": 59.66,
+          "text": "Nel pomeriggio arriviamo in uno splendido albergo di Johannesburg collegato direttamente al centro commerciale. Subito tuffo in piscina,"
+        },
+        {
+          "start": 59.93,
+          "end": 64.04,
+          "text": "poi sala giochi scatenata tra autoscontri e il videogioco di Kung Fu Panda."
+        },
+        {
+          "start": 64.88,
+          "end": 74.37,
+          "text": "La sera facciamo un giro di shopping immortalando l'insegna di Fugazi in onore di The Wolf of Wall Street, prima di gustarci un ottimo sushi a 300 metri da lì."
+        }
+      ]
+    },
+    "en": {
+      "duration": 72.33,
+      "srt": "/assets/audio/2026/02/11/story-en.srt",
+      "slides": [
+        {
+          "start": 0.0,
+          "slide": 0,
+          "note": "Waking up at the donkey farm and cuddling the friendly donkey."
+        },
+        {
+          "start": 13.5,
+          "slide": 1,
+          "note": "Bottle-feeding hungry baby goats (Sebi)."
+        },
+        {
+          "start": 15.0,
+          "slide": 2,
+          "note": "Ale bottle-feeding the baby goat."
+        },
+        {
+          "start": 16.5,
+          "slide": 3,
+          "note": "Sebi surrounded by affection from baby goats."
+        },
+        {
+          "start": 18.63,
+          "slide": 4,
+          "note": "Arriving at Sterkfontein Caves."
+        },
+        {
+          "start": 23.34,
+          "slide": 5,
+          "note": "Selfie wearing hard hats for cave exploration."
+        },
+        {
+          "start": 26.5,
+          "slide": 6,
+          "note": "Little explorers inside the cave."
+        },
+        {
+          "start": 30.55,
+          "slide": 7,
+          "note": "Stopping at Neck & Deck restaurant."
+        },
+        {
+          "start": 42.0,
+          "slide": 8,
+          "note": "Hand-feeding giraffes during lunch."
+        },
+        {
+          "start": 58.3,
+          "slide": 9,
+          "note": "Taking a dip in the hotel pool."
+        },
+        {
+          "start": 62.21,
+          "slide": 10,
+          "note": "Arcade session with bumper cars."
+        },
+        {
+          "start": 64.56,
+          "slide": 11,
+          "note": "Playing the Kung Fu Panda arcade game."
+        },
+        {
+          "start": 68.56,
+          "slide": 12,
+          "note": "Strolling through the mall and seeing the Fugazi sign."
+        }
+      ],
+      "subtitles": [
+        {
+          "start": 0.34,
+          "end": 2.58,
+          "text": "Wednesday, February 11th, 2026."
+        },
+        {
+          "start": 3.37,
+          "end": 5.69,
+          "text": "We wake up at the donkey farm from the night before."
+        },
+        {
+          "start": 6.21,
+          "end": 10.86,
+          "text": "Kate was slightly embarrassed by the rustic spot, whereas Daddy loved every bit of it."
+        },
+        {
+          "start": 11.5,
+          "end": 17.94,
+          "text": "Before setting off, Ale and Sebi cuddle a friendly donkey and bottle-feed a lively crowd of hungry baby goats."
+        },
+        {
+          "start": 18.63,
+          "end": 23.15,
+          "text": "Our main morning stop takes us to the Cradle of Humankind and the Sterkfontein Caves."
+        },
+        {
+          "start": 23.34,
+          "end": 29.9,
+          "text": "We put on hard hats like real cave explorers underground, though the museum itself turns out to be a total letdown for the whole family."
+        },
+        {
+          "start": 30.55,
+          "end": 38.11,
+          "text": "Hungry for lunch, we pull into a slightly dated-looking spot called Neck & Deck, where the staff warn us with hilarious honesty,"
+        },
+        {
+          "start": 38.35,
+          "end": 41.53,
+          "text": "\"the food is terrible, but we have giraffes!\""
+        },
+        {
+          "start": 41.82,
+          "end": 50.38,
+          "text": "Plot twist: the food turns out fantastic, including the best pizza we eat in all of South Africa, while the boys run back and forth between bites to hand-feed the giraffes."
+        },
+        {
+          "start": 51.17,
+          "end": 57.97,
+          "text": "In the afternoon, we check into a gorgeous hotel in Johannesburg connected to a shopping mall."
+        },
+        {
+          "start": 58.3,
+          "end": 61.61,
+          "text": "First, a dip in the pool,"
+        },
+        {
+          "start": 62.21,
+          "end": 64.17,
+          "text": "then an arcade session with bumper cars"
+        },
+        {
+          "start": 64.56,
+          "end": 68.06,
+          "text": "and the Kung Fu Panda game."
+        },
+        {
+          "start": 68.56,
+          "end": 71.87,
+          "text": "In the evening, we stroll through the mall, stopping for a photo of the Fugazi sign straight out of The Wolf of Wall Street, before enjoying a great sushi dinner 300 meters down the road."
+        }
+      ]
+    }
+  }
+}

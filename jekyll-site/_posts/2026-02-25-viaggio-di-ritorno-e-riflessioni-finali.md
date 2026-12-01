@@ -10,6 +10,9 @@ page-status: REVIEWED
 reviewed: true
 ---
 
+
+{% include audio_story.html it="/assets/audio/2026/02/25/racconto-it.mp3" en="/assets/audio/2026/02/25/story-en.mp3" %}
+
 # 25 Febbraio 2026: Viaggio di Ritorno
 
 La giornata conclusiva del viaggio è stata un mix di riflessioni, sfide tecnologiche, odissee burocratiche e un pizzico di fortuna aerea.

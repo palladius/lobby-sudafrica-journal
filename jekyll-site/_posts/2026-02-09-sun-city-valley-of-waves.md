@@ -9,6 +9,9 @@ thumbnail-img: /assets/images/original/20260209/2026-02-09-0957-valley-waves-ove
 reviewed: true
 ---
 
+
+{% include audio_story.html it="/assets/audio/2026/02/09/racconto-it.mp3" en="/assets/audio/2026/02/09/story-en.mp3" %}
+
 `20260209 02:00` - Notte difficile, soffro di insonnia. (Time adjusted to SAST)
 
 `20260209 07:16` - Selfie di famiglia a letto.

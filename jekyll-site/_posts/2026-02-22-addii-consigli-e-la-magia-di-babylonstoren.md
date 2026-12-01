@@ -10,6 +10,9 @@ page-status: REVIEWED
 gphotos: https://photos.google.com/search/2026-02-22
 ---
 
+
+{% include audio_story.html it="/assets/audio/2026/02/22/racconto-it.mp3" en="/assets/audio/2026/02/22/story-en.mp3" %}
+
 # 22 Febbraio 2026: Addii, Consigli e la Magia di Babylonstoren
 
 [Guarda l'album originale su Google Photos](https://photos.google.com/search/2026-02-22)

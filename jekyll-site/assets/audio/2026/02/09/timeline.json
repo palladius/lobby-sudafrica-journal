@@ -1,0 +1,409 @@
+{
+  "version": 2,
+  "date": "2026-02-09",
+  "post": "2026-02-09-sun-city-valley-of-waves.md",
+  "slidesCount": 23,
+  "tracks": {
+    "it": {
+      "duration": 88.06,
+      "srt": "/assets/audio/2026/02/09/racconto-it.srt",
+      "slides": [
+        {
+          "start": 0.0,
+          "slide": 0,
+          "note": "Mamma babbuino e piccolo all'inizio della giornata."
+        },
+        {
+          "start": 14.46,
+          "slide": 1,
+          "note": "Colazione in famiglia."
+        },
+        {
+          "start": 16.5,
+          "slide": 2,
+          "note": "Waffle caldi per i bambini."
+        },
+        {
+          "start": 18.8,
+          "slide": 3,
+          "note": "Sebi corre nei giardini del resort."
+        },
+        {
+          "start": 21.0,
+          "slide": 4,
+          "note": "Sebi nei giardini rigogliosi."
+        },
+        {
+          "start": 23.2,
+          "slide": 5,
+          "note": "Incontro con lo gnu blu lungo il vialetto."
+        },
+        {
+          "start": 25.72,
+          "slide": 6,
+          "note": "In attesa della navetta per Sun City."
+        },
+        {
+          "start": 29.5,
+          "slide": 7,
+          "note": "Scale mobili verso l'ingresso della Valley of Waves."
+        },
+        {
+          "start": 33.99,
+          "slide": 8,
+          "note": "Panoramica della Valley of Waves."
+        },
+        {
+          "start": 36.0,
+          "slide": 9,
+          "note": "Enormi portoni di legno."
+        },
+        {
+          "start": 37.5,
+          "slide": 10,
+          "note": "Tuffo nella grande piscina a onde."
+        },
+        {
+          "start": 39.72,
+          "slide": 11,
+          "note": "Sul ponte degli elefanti davanti al Palace of the Lost City."
+        },
+        {
+          "start": 45.46,
+          "slide": 12,
+          "note": "Pranzo nella food court dal soffitto tropicale."
+        },
+        {
+          "start": 48.32,
+          "slide": 13,
+          "note": "Nel labirinto della città perduta."
+        },
+        {
+          "start": 51.82,
+          "slide": 14,
+          "note": "Meritatissimo gelato dopo il labirinto."
+        },
+        {
+          "start": 54.3,
+          "slide": 15,
+          "note": "Sosta alla fontana delle scimmie."
+        },
+        {
+          "start": 56.89,
+          "slide": 18,
+          "note": "Ingresso dal Bakubung Gate per il safari al tramonto."
+        },
+        {
+          "start": 63.17,
+          "slide": 16,
+          "note": "Ippopotamo che sbadiglia alla diga di Kubu."
+        },
+        {
+          "start": 66.2,
+          "slide": 17,
+          "note": "Elefante maestoso vicino all'acqua."
+        },
+        {
+          "start": 69.76,
+          "slide": 21,
+          "note": "Giraffe scovate dietro gli alberi."
+        },
+        {
+          "start": 73.0,
+          "slide": 20,
+          "note": "Ippopotami nella diga."
+        },
+        {
+          "start": 75.47,
+          "slide": 22,
+          "note": "Elefante all'acqua al crepuscolo."
+        },
+        {
+          "start": 80.92,
+          "slide": 19,
+          "note": "Cena finale di famiglia con calamari alla griglia."
+        }
+      ],
+      "subtitles": [
+        {
+          "start": 0.0,
+          "end": 2.54,
+          "text": "Lunedì 9 febbraio 2026."
+        },
+        {
+          "start": 3.25,
+          "end": 13.92,
+          "text": "Dopo una notte un po' insonne, la giornata al Kwa Maritane inizia con un bel selfie di famiglia a letto, e subito fuori dall'hotel un incontro tenerissimo con mamma babbuino e il suo piccolo."
+        },
+        {
+          "start": 14.46,
+          "end": 25.1,
+          "text": "A colazione Ale e Sebi fanno festa con i waffle caldi. Poi Sebi corre felice nei giardini rigogliosi del resort, dove incrociamo persino uno gnu blu lungo il vialetto."
+        },
+        {
+          "start": 25.72,
+          "end": 33.35,
+          "text": "Alle 9:36 prendiamo la navetta per Sun City, e l'emozione sale alle stelle sulle scale mobili verso la mitica Valley of Waves."
+        },
+        {
+          "start": 33.99,
+          "end": 38.93,
+          "text": "Superati gli enormi portoni di legno, ci tuffiamo finalmente nella grande piscina a onde."
+        },
+        {
+          "start": 39.72,
+          "end": 44.75,
+          "text": "A mezzogiorno e mezza posiamo sul maestoso ponte degli elefanti davanti al Palace of the Lost City."
+        },
+        {
+          "start": 45.46,
+          "end": 47.91,
+          "text": "Pranziamo sotto il soffitto tropicale della food court,"
+        },
+        {
+          "start": 48.32,
+          "end": 51.45,
+          "text": "e nel pomeriggio conquistiamo il labirinto della città perduta,"
+        },
+        {
+          "start": 51.82,
+          "end": 56.21,
+          "text": "festeggiando l'uscita con un meritatissimo gelato e una sosta alla fontana delle scimmie."
+        },
+        {
+          "start": 56.89,
+          "end": 62.66,
+          "text": "Sulla via del ritorno entriamo di nuovo nel parco del Pilanesberg dal Bakubung Gate per un'ora di safari al tramonto."
+        },
+        {
+          "start": 63.17,
+          "end": 69.55,
+          "text": "Alla diga di Kubu un ippopotamo spalanca la bocca sbadigliando, subito seguito da un elefante maestoso vicino all'acqua,"
+        },
+        {
+          "start": 69.76,
+          "end": 74.99,
+          "text": "mentre l'occhio di falco di Alessandro scova due giraffe nascoste dietro un albero e un rinoceronte."
+        },
+        {
+          "start": 75.47,
+          "end": 77.56,
+          "text": "Scendendo dalla collina al crepuscolo,"
+        },
+        {
+          "start": 77.75,
+          "end": 80.24,
+          "text": "due manguste snelle sfrecciano sulla strada sterrata."
+        },
+        {
+          "start": 80.92,
+          "end": 87.79,
+          "text": "Chiudiamo con l'ultima ottima cena di calamari alla griglia al Kwa Maritane e 10 minuti di cartoni prima della sveglia alle 5."
+        }
+      ]
+    },
+    "en": {
+      "duration": 81.29,
+      "srt": "/assets/audio/2026/02/09/story-en.srt",
+      "slides": [
+        {
+          "start": 0.0,
+          "slide": 0,
+          "note": "Baboon mother and baby outside the hotel"
+        },
+        {
+          "start": 14.7,
+          "slide": 1,
+          "note": "Family breakfast"
+        },
+        {
+          "start": 17.0,
+          "slide": 2,
+          "note": "Waffle brothers breakfast"
+        },
+        {
+          "start": 19.0,
+          "slide": 3,
+          "note": "Sebi running through gardens"
+        },
+        {
+          "start": 21.0,
+          "slide": 4,
+          "note": "Sebi exploring resort garden"
+        },
+        {
+          "start": 22.5,
+          "slide": 5,
+          "note": "Blue wildebeest encounter"
+        },
+        {
+          "start": 24.03,
+          "slide": 6,
+          "note": "Shuttle bus stop at Sun City"
+        },
+        {
+          "start": 26.79,
+          "slide": 7,
+          "note": "Valley of Waves entrance escalators"
+        },
+        {
+          "start": 31.71,
+          "slide": 8,
+          "note": "Valley of Waves overview"
+        },
+        {
+          "start": 33.2,
+          "slide": 9,
+          "note": "Giant wooden gates"
+        },
+        {
+          "start": 34.5,
+          "slide": 10,
+          "note": "Family in wave pool"
+        },
+        {
+          "start": 36.06,
+          "slide": 11,
+          "note": "Grand Elephant Bridge"
+        },
+        {
+          "start": 40.78,
+          "slide": 12,
+          "note": "Sun City Mall food court jungle ceiling"
+        },
+        {
+          "start": 43.63,
+          "slide": 13,
+          "note": "Maze of the Lost City"
+        },
+        {
+          "start": 46.55,
+          "slide": 14,
+          "note": "Ice cream reward"
+        },
+        {
+          "start": 48.5,
+          "slide": 15,
+          "note": "Break by the Monkey Fountain"
+        },
+        {
+          "start": 50.7,
+          "slide": 18,
+          "note": "Bakubung Gate sign safari drive entry"
+        },
+        {
+          "start": 57.02,
+          "slide": 16,
+          "note": "Yawning hippo at Kubu Dam"
+        },
+        {
+          "start": 58.5,
+          "slide": 20,
+          "note": "Hippos in the dam"
+        },
+        {
+          "start": 59.51,
+          "slide": 17,
+          "note": "Afternoon safari elephant"
+        },
+        {
+          "start": 62.0,
+          "slide": 22,
+          "note": "Elephant by the water"
+        },
+        {
+          "start": 64.5,
+          "slide": 21,
+          "note": "Giraffe eating in trees"
+        },
+        {
+          "start": 73.47,
+          "slide": 19,
+          "note": "Family final dinner at Kwa Maritane"
+        }
+      ],
+      "subtitles": [
+        {
+          "start": 0.0,
+          "end": 2.43,
+          "text": "Monday, February 9th, 2026."
+        },
+        {
+          "start": 3.1,
+          "end": 5.31,
+          "text": "After a slightly sleepless night,"
+        },
+        {
+          "start": 5.55,
+          "end": 14.03,
+          "text": "our morning at Kwa Maritane begins with a cozy family selfie in bed, and right outside the hotel, a sweet encounter with a mother baboon and her baby."
+        },
+        {
+          "start": 14.7,
+          "end": 23.53,
+          "text": "At breakfast, Ale and Sebi feast on warm waffles, then Sebi runs happily through the lush resort gardens, where we even cross paths with a blue wildebeest."
+        },
+        {
+          "start": 24.03,
+          "end": 26.38,
+          "text": "At 9:36, we hop on the shuttle to Sun City,"
+        },
+        {
+          "start": 26.79,
+          "end": 31.02,
+          "text": "excitement building on the escalators down to the legendary Valley of Waves."
+        },
+        {
+          "start": 31.71,
+          "end": 35.42,
+          "text": "Past the massive wooden gates, we finally dive into the giant wave pool."
+        },
+        {
+          "start": 36.06,
+          "end": 40.3,
+          "text": "Around midday, we pose on the grand Elephant Bridge leading to the Palace of the Lost City,"
+        },
+        {
+          "start": 40.78,
+          "end": 43.25,
+          "text": "grab lunch beneath the jungle ceiling of the food court,"
+        },
+        {
+          "start": 43.63,
+          "end": 46.21,
+          "text": "and conquer the maze of the Lost City in the afternoon,"
+        },
+        {
+          "start": 46.55,
+          "end": 50.13,
+          "text": "celebrating with well-earned ice cream and a break by the Monkey Fountain."
+        },
+        {
+          "start": 50.7,
+          "end": 56.61,
+          "text": "On the way back, we re-enter Pilanesberg National Park through Bakubung Gate for a golden hour safari drive."
+        },
+        {
+          "start": 57.02,
+          "end": 59.33,
+          "text": "At Kubu Dam, a hippo opens wide in an epic yawn,"
+        },
+        {
+          "start": 59.51,
+          "end": 68.19,
+          "text": "followed right away by a majestic elephant near the water, while eagle-eyed Ale spots two giraffes tucked behind a tree and a rhino."
+        },
+        {
+          "start": 68.9,
+          "end": 73.0,
+          "text": "Descending the hill at dusk, two slender mongooses dart across the dirt track."
+        },
+        {
+          "start": 73.47,
+          "end": 80.97,
+          "text": "We wrap up with a delicious final dinner of grilled calamari at Kwa Maritane and 10 minutes of TV before tomorrow's 5:00 AM alarm."
+        }
+      ]
+    }
+  }
+}

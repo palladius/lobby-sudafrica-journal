@@ -9,6 +9,9 @@ thumbnail-img: /assets/images/2026-02-21/2026-02-25-11-48-00-belvedere-selfie.jp
 page-status: REVIEWED
 ---
 
+
+{% include audio_story.html it="/assets/audio/2026/02/21/racconto-it.mp3" en="/assets/audio/2026/02/21/story-en.mp3" %}
+
 # 21 Febbraio 2026: Colori, Panorami e una Lezione di Vita
 
 

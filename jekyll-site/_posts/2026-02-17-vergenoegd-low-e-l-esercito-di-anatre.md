@@ -10,6 +10,9 @@ page-status: REVIEWED
 reviewed: true
 ---
 
+
+{% include audio_story.html it="/assets/audio/2026/02/17/racconto-it.mp3" en="/assets/audio/2026/02/17/story-en.mp3" %}
+
 # 17 Febbraio 2026: Galeoni Pirata, l'Esercito di Anatre, Delaire Graff e Camps Bay
 
 *(Nota: post arricchito dalle 129 foto su Immich mantenendo il racconto originale di Riccardo — pronto per la revisione!)*

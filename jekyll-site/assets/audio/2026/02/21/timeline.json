@@ -1,0 +1,329 @@
+{
+  "version": 2,
+  "date": "2026-02-21",
+  "post": "2026-02-21-colori-panorami-e-una-lezione-di-vita.md",
+  "slidesCount": 17,
+  "tracks": {
+    "it": {
+      "duration": 76.34,
+      "srt": "/assets/audio/2026/02/21/racconto-it.srt",
+      "slides": [
+        {
+          "start": 0.0,
+          "slide": 0,
+          "note": "La colazione dei campioni di Seby con la pasta al sugo."
+        },
+        {
+          "start": 15.16,
+          "slide": 1,
+          "note": "Esplorazione del quartiere colorato di Bo-Kaap."
+        },
+        {
+          "start": 19.9,
+          "slide": 2,
+          "note": "La casa gialla di Bo-Kaap."
+        },
+        {
+          "start": 21.4,
+          "slide": 3,
+          "note": "Foto di famiglia tra i colori di Bo-Kaap."
+        },
+        {
+          "start": 23.0,
+          "slide": 4,
+          "note": "Murales e arte di strada a Bo-Kaap."
+        },
+        {
+          "start": 24.99,
+          "slide": 5,
+          "note": "Visita al Museo di Storia Naturale: Seby col dinosauro."
+        },
+        {
+          "start": 27.2,
+          "slide": 6,
+          "note": "Ale a spasso col dinosauro al museo."
+        },
+        {
+          "start": 29.2,
+          "slide": 7,
+          "note": "Papino Riccardo ammirando l'elefante gigante."
+        },
+        {
+          "start": 31.2,
+          "slide": 8,
+          "note": "Incontro con gli scoiattoli nei Company's Gardens."
+        },
+        {
+          "start": 33.0,
+          "slide": 9,
+          "note": "Primo piano dell'attento scoiattolo."
+        },
+        {
+          "start": 34.5,
+          "slide": 10,
+          "note": "Passeggiata nel parco sotto i grandi alberi."
+        },
+        {
+          "start": 36.63,
+          "slide": 11,
+          "note": "Il pranzo al ristorante del cuore del 2019."
+        },
+        {
+          "start": 57.2,
+          "slide": 12,
+          "note": "Selfie di famiglia al belvedere vicini a Lion's Head."
+        },
+        {
+          "start": 63.56,
+          "slide": 13,
+          "note": "Foto nella cornice gialla con la Table Mountain."
+        },
+        {
+          "start": 67.5,
+          "slide": 14,
+          "note": "Ultimo bagno rinfrescante in piscina."
+        },
+        {
+          "start": 69.81,
+          "slide": 15,
+          "note": "Tramonto incantevole a Camps Bay."
+        },
+        {
+          "start": 73.0,
+          "slide": 16,
+          "note": "Cena finale a base di pesce fresco da Codfather."
+        }
+      ],
+      "subtitles": [
+        {
+          "start": 0.0,
+          "end": 3.08,
+          "text": "Sabato 21 febbraio 2026,"
+        },
+        {
+          "start": 3.38,
+          "end": 6.52,
+          "text": "ultimo giorno tutti insieme a Cape Town."
+        },
+        {
+          "start": 7.31,
+          "end": 14.4,
+          "text": "La mattina a Camps Bay si apre con l'epica colazione dei campioni di Seby davanti a un piatto di farfalle al sugo avanzate."
+        },
+        {
+          "start": 15.16,
+          "end": 19.68,
+          "text": "Andiamo poi a esplorare Bo-Kaap, il celebre quartiere arcobaleno di Cape Town,"
+        },
+        {
+          "start": 19.9,
+          "end": 24.42,
+          "text": "una festa di facciate gialle, verdi e fucsia, murales e arte di strada."
+        },
+        {
+          "start": 24.99,
+          "end": 35.91,
+          "text": "Da lì raggiungiamo il museo di storia naturale, dove Seby e Ale restano a bocca aperta davanti a dinosauri, balene ed elefanti giganti, prima di dare da mangiare agli scoiattoli curiosi nei Company's Gardens."
+        },
+        {
+          "start": 36.63,
+          "end": 40.17,
+          "text": "A pranzo torniamo in un ristorante del cuore del 2019,"
+        },
+        {
+          "start": 40.93,
+          "end": 44.47,
+          "text": "ma tra poca fame e capricci, il pasto vira in frustrazione."
+        },
+        {
+          "start": 44.99,
+          "end": 52.19,
+          "text": "Impacchettiamo il pollo e il riso avanzato e appena usciti, Kate lo regala con spontanea generosità a una famiglia di senzatetto,"
+        },
+        {
+          "start": 52.52,
+          "end": 56.61,
+          "text": "trasformando un momento storto in una toccante lezione di vita per i bambini."
+        },
+        {
+          "start": 57.2,
+          "end": 63.29,
+          "text": "Nel pomeriggio saliamo al belvedere panoramico accanto a Lion's Head, cantando in auto una canzone creata da Gemini."
+        },
+        {
+          "start": 63.56,
+          "end": 69.81,
+          "text": "Scattiamo un selfie eroico con Kate nella cornice gialla davanti alla Table Mountain, facciamo l'ultimo bagno in piscina,"
+        },
+        {
+          "start": 69.81,
+          "end": 76.06,
+          "text": "e chiudiamo l'ultima magica serata a Camps Bay al tramonto con una scorpacciata di pesce fresco da Codfather."
+        }
+      ]
+    },
+    "en": {
+      "duration": 72.21,
+      "srt": "/assets/audio/2026/02/21/story-en.srt",
+      "slides": [
+        {
+          "start": 0.0,
+          "slide": 0,
+          "note": "Seby enjoying his breakfast of champions pasta"
+        },
+        {
+          "start": 11.15,
+          "slide": 1,
+          "note": "Exploring the colorful Bo-Kaap neighborhood"
+        },
+        {
+          "start": 13.95,
+          "slide": 2,
+          "note": "The famous bright yellow house in Bo-Kaap"
+        },
+        {
+          "start": 15.8,
+          "slide": 3,
+          "note": "Family photo by the green house wall"
+        },
+        {
+          "start": 17.5,
+          "slide": 4,
+          "note": "Vibrant street art and murals in Cape Town"
+        },
+        {
+          "start": 19.16,
+          "slide": 5,
+          "note": "Seby wide-eyed in front of the giant dinosaur exhibit"
+        },
+        {
+          "start": 21.0,
+          "slide": 6,
+          "note": "Ale exploring the museum dinosaur exhibit"
+        },
+        {
+          "start": 22.5,
+          "slide": 7,
+          "note": "Admiring the giant elephant display"
+        },
+        {
+          "start": 23.97,
+          "slide": 8,
+          "note": "Befriending squirrels in Company's Garden"
+        },
+        {
+          "start": 26.0,
+          "slide": 9,
+          "note": "Close-up of a curious squirrel"
+        },
+        {
+          "start": 28.0,
+          "slide": 10,
+          "note": "Tree climbing adventure in the park"
+        },
+        {
+          "start": 30.0,
+          "slide": 11,
+          "note": "Tense lunch experience and lesson in kindness"
+        },
+        {
+          "start": 47.61,
+          "slide": 12,
+          "note": "Family selfie at the panoramic lookout"
+        },
+        {
+          "start": 52.88,
+          "slide": 13,
+          "note": "In the iconic yellow Table Mountain frame"
+        },
+        {
+          "start": 58.61,
+          "slide": 14,
+          "note": "Splashing in the pool one last time"
+        },
+        {
+          "start": 64.63,
+          "slide": 15,
+          "note": "Beautiful sunset view over Camps Bay"
+        },
+        {
+          "start": 68.0,
+          "slide": 16,
+          "note": "Unforgettable farewell seafood dinner at Codfather"
+        }
+      ],
+      "subtitles": [
+        {
+          "start": 0.0,
+          "end": 2.84,
+          "text": "Saturday, February 21st, 2026."
+        },
+        {
+          "start": 3.11,
+          "end": 5.66,
+          "text": "Our final full family day in Cape Town."
+        },
+        {
+          "start": 6.16,
+          "end": 10.95,
+          "text": "Morning in Camps Bay begins with Seby's legendary breakfast of champions: a big plate of leftover tomato pasta."
+        },
+        {
+          "start": 11.15,
+          "end": 13.32,
+          "text": "Next, we explore vibrant Bo-Kaap,"
+        },
+        {
+          "start": 13.95,
+          "end": 18.9,
+          "text": "Cape Town's rainbow neighborhood, bursting with bright yellow and green houses, murals, and street art."
+        },
+        {
+          "start": 19.16,
+          "end": 23.42,
+          "text": "From there, we walk to the Natural History Museum, where Seby and Ale stare wide-eyed at giant dinosaurs and elephants,"
+        },
+        {
+          "start": 23.97,
+          "end": 33.54,
+          "text": "before befriending fearless squirrels in the Company's Garden. Lunch at a beloved restaurant from 6 years ago turns frustrating when the boys aren't hungry and tempers flare."
+        },
+        {
+          "start": 34.24,
+          "end": 40.49,
+          "text": "So we pack up the untouched chicken and rice to go."
+        },
+        {
+          "start": 40.82,
+          "end": 43.05,
+          "text": "Right outside, Kate spontaneously gives the warm meal to a homeless family,"
+        },
+        {
+          "start": 43.58,
+          "end": 47.08,
+          "text": "turning a tense lunch into a deeply moving life lesson in gratitude and kindness."
+        },
+        {
+          "start": 47.61,
+          "end": 52.28,
+          "text": "In the afternoon, we drive up to the panoramic lookout beside Lion's Head, singing along to a custom Gemini song,"
+        },
+        {
+          "start": 52.88,
+          "end": 58.61,
+          "text": "snap brave family photos inside the iconic yellow Table Mountain frame,"
+        },
+        {
+          "start": 58.61,
+          "end": 64.33,
+          "text": "jump into the pool one last time,"
+        },
+        {
+          "start": 64.63,
+          "end": 71.95,
+          "text": "and bid farewell to Camps Bay at sunset with an unforgettable seafood feast at Codfather."
+        }
+      ]
+    }
+  }
+}

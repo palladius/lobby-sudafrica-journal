@@ -1,0 +1,254 @@
+{
+  "version": 2,
+  "date": "2026-02-13",
+  "post": "2026-02-13-volo-per-cape-town-pinguini-e-dassie.md",
+  "slidesCount": 10,
+  "tracks": {
+    "it": {
+      "duration": 76.87,
+      "srt": "/assets/audio/2026/02/13/racconto-it.srt",
+      "slides": [
+        {
+          "start": 0.0,
+          "slide": 0,
+          "note": "Addetto all'aeroporto O.R. Tambo con il pallone da rugby Springboks"
+        },
+        {
+          "start": 14.92,
+          "slide": 1,
+          "note": "Ale e Seby carichissimi sul volo verso Cape Town"
+        },
+        {
+          "start": 19.74,
+          "slide": 2,
+          "note": "Kate, Ale e Seby davanti ai gioielli di Tanzanite"
+        },
+        {
+          "start": 26.5,
+          "slide": 3,
+          "note": "Guida panoramica e vista sulla Penisola del Capo"
+        },
+        {
+          "start": 36.87,
+          "slide": 4,
+          "note": "Arrivo a Boulders Beach e incontro col primo pinguino africano"
+        },
+        {
+          "start": 45.87,
+          "slide": 5,
+          "note": "Scontro col dassie in mezzo alla passerella"
+        },
+        {
+          "start": 55.8,
+          "slide": 6,
+          "note": "Ale e Seby nel tunnel di alberi a Boulders Beach"
+        },
+        {
+          "start": 59.3,
+          "slide": 7,
+          "note": "La celebre baia di Boulders Beach con i massi granitici"
+        },
+        {
+          "start": 63.08,
+          "slide": 8,
+          "note": "Arrivo alla casa con terrazza vista oceano a Simon's Town"
+        },
+        {
+          "start": 67.9,
+          "slide": 9,
+          "note": "Vino Groot Constantia conquistato prima della chiusura"
+        }
+      ],
+      "subtitles": [
+        {
+          "start": 0.0,
+          "end": 2.53,
+          "text": "Venerdì 13 febbraio 2026."
+        },
+        {
+          "start": 2.95,
+          "end": 8.66,
+          "text": "Lasciamo Johannesburg sotto la pioggia, diretti all'aeroporto O. R. Tambo,"
+        },
+        {
+          "start": 8.66,
+          "end": 14.38,
+          "text": "dove al check-in un addetto sorridente ispeziona divertito il nostro pallone da rugby giallo e verde degli Springboks."
+        },
+        {
+          "start": 14.92,
+          "end": 16.1,
+          "text": "In volo verso sud."
+        },
+        {
+          "start": 16.42,
+          "end": 19.42,
+          "text": "Ale e Seby sono carichissimi vicino al finestrino."
+        },
+        {
+          "start": 19.74,
+          "end": 21.82,
+          "text": "Appena atterrati a Cape Town alle 15:00,"
+        },
+        {
+          "start": 22.03,
+          "end": 26.26,
+          "text": "posiamo con Kate davanti al pannello gigante dei gioielli di Tanzanite."
+        },
+        {
+          "start": 26.5,
+          "end": 32.81,
+          "text": "Ritiriamo la nostra auto a noleggio e ci lanciamo nella guida a sinistra lungo il passo panoramico di Ou Kaapse Weg,"
+        },
+        {
+          "start": 33.0,
+          "end": 36.15,
+          "text": "con una vista mozzafiato sulla penisola del Capo."
+        },
+        {
+          "start": 36.87,
+          "end": 45.87,
+          "text": "Alle 17:00 arriviamo a Boulders Beach, a Simon's Town. Sulle passerelle di legno sbuca subito il primo pinguino africano a due passi da noi,"
+        },
+        {
+          "start": 45.87,
+          "end": 54.87,
+          "text": "ma il vero shock arriva pochi minuti dopo quando un dassie, la procavia delle rocce, ci taglia tranquillamente la strada scatenando le facce più sconvolte della vacanza da parte di Ale e Seby."
+        },
+        {
+          "start": 55.8,
+          "end": 62.82,
+          "text": "Attraversiamo il tunnel di alberi intrecciati fino alla celebre baia dai grandi massi granitici e l'acqua turchese."
+        },
+        {
+          "start": 63.08,
+          "end": 67.55,
+          "text": "Alle 18:00 prendiamo possesso della nostra casa con terrazza bianca vista oceano su False Bay."
+        },
+        {
+          "start": 67.9,
+          "end": 76.57,
+          "text": "Facciamo in tempo a conquistare una bottiglia di Groot Constantia prima della chiusura e chiudiamo con un piatto di pasta fatto in casa e un crollo totale sul letto."
+        }
+      ]
+    },
+    "en": {
+      "duration": 71.79,
+      "srt": "/assets/audio/2026/02/13/story-en.srt",
+      "slides": [
+        {
+          "start": 0.0,
+          "slide": 0,
+          "note": "Check-in agent inspects the Gilbert rugby ball at OR Tambo Airport."
+        },
+        {
+          "start": 13.01,
+          "slide": 1,
+          "note": "Ale and Seby on the flight south by the window."
+        },
+        {
+          "start": 16.33,
+          "slide": 2,
+          "note": "Posing with Kate in front of the giant Tanzanite jewelry billboard in Cape Town airport."
+        },
+        {
+          "start": 22.87,
+          "slide": 3,
+          "note": "Driving over Ou Kaapse Weg Pass with views of the Cape Peninsula."
+        },
+        {
+          "start": 29.54,
+          "slide": 4,
+          "note": "First African penguin spotted under the fence along Boulders Beach boardwalk."
+        },
+        {
+          "start": 37.58,
+          "slide": 5,
+          "note": "A rock dassie strolls on the boardwalk causing shocked faces."
+        },
+        {
+          "start": 45.84,
+          "slide": 6,
+          "note": "Walking beneath the tree tunnel at Boulders Beach."
+        },
+        {
+          "start": 50.12,
+          "slide": 7,
+          "note": "Viewing the famous turquoise bay framed by giant granite boulders."
+        },
+        {
+          "start": 56.48,
+          "slide": 8,
+          "note": "Settle into the white ocean view terrace at Simon's Town."
+        },
+        {
+          "start": 61.65,
+          "slide": 9,
+          "note": "Holding the bottle of Groot Constantia wine from Pick n Pay."
+        }
+      ],
+      "subtitles": [
+        {
+          "start": 0.0,
+          "end": 2.92,
+          "text": "Friday, February 13th, 2026."
+        },
+        {
+          "start": 3.22,
+          "end": 6.4,
+          "text": "We leave rainy Johannesburg for OR Tambo Airport,"
+        },
+        {
+          "start": 6.64,
+          "end": 12.21,
+          "text": "where a smiling check-in agent inspects our yellow and green Springboks Gilbert rugby ball before boarding."
+        },
+        {
+          "start": 13.01,
+          "end": 15.88,
+          "text": "On the flight south, Ale and Seby are all smiles by the window."
+        },
+        {
+          "start": 16.33,
+          "end": 22.67,
+          "text": "Landing in Cape Town just after 3:00 PM, we pose with Kate in front of a giant Tanzanite jewelry billboard,"
+        },
+        {
+          "start": 22.87,
+          "end": 28.98,
+          "text": "pick up our rental Kia and dive into left-hand driving over the scenic Ou Kaapse Weg Pass, taking in sweeping views of the Cape Peninsula."
+        },
+        {
+          "start": 29.54,
+          "end": 37.58,
+          "text": "By 5:00 PM, we reach Boulders Beach in Simon's Town. Along the wooden boardwalks, our very first African penguin pops out right beside us,"
+        },
+        {
+          "start": 37.58,
+          "end": 45.62,
+          "text": "followed minutes later by an unexpected plot twist when a fearless rock dassie strolls straight down the middle of the walkway, triggering the most epic shocked faces of the entire holiday from Ale and Seby."
+        },
+        {
+          "start": 45.84,
+          "end": 49.39,
+          "text": "We walk beneath the twisted tree tunnel"
+        },
+        {
+          "start": 50.12,
+          "end": 55.92,
+          "text": "out onto the famous turquoise bay framed by giant granite boulders."
+        },
+        {
+          "start": 56.48,
+          "end": 61.43,
+          "text": "At 6:00, we settle into our white ocean view terrace overlooking False Bay,"
+        },
+        {
+          "start": 61.65,
+          "end": 71.56,
+          "text": "dash to Pick n Pay just before closing for a bottle of Groot Constantia wine, and end a marathon travel day with homemade pasta before collapsing straight into bed."
+        }
+      ]
+    }
+  }
+}

@@ -9,6 +9,9 @@ thumbnail-img: /assets/images/pixar/2026/02/23/01-wine-tram-entrance.png
 page-status: REVIEWED
 ---
 
+
+{% include audio_story.html it="/assets/audio/2026/02/23/racconto-it.mp3" en="/assets/audio/2026/02/23/story-en.mp3" %}
+
 # 2026-02-23: Franschhoek, Day Two (Solo Adventure)
 
 Seconda giornata a Franschhoek, questa volta in solitaria dopo che la famiglia è rientrata. Una giornata intensa, segnata da panorami mozzafiato, ottimi vini e incontri internazionali inaspettati.

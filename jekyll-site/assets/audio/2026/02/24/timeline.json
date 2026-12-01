@@ -1,0 +1,484 @@
+{
+  "version": 2,
+  "date": "2026-02-24",
+  "post": "2026-02-24-franschhoek-day-three-the-grand-finale.md",
+  "slidesCount": 32,
+  "tracks": {
+    "it": {
+      "duration": 89.32,
+      "srt": "/assets/audio/2026/02/24/racconto-it.srt",
+      "slides": [
+        {
+          "start": 0.0,
+          "slide": 0,
+          "note": "Jordan Vineyards"
+        },
+        {
+          "start": 5.0,
+          "slide": 1,
+          "note": "Jordan Cappuccino"
+        },
+        {
+          "start": 8.5,
+          "slide": 2,
+          "note": "Jordan Terrace"
+        },
+        {
+          "start": 13.0,
+          "slide": 3,
+          "note": "Jordan Olives and Vineyards"
+        },
+        {
+          "start": 16.54,
+          "slide": 4,
+          "note": "Impantanato tra le vigne"
+        },
+        {
+          "start": 20.0,
+          "slide": 5,
+          "note": "DeMorgenzon: Deliveries Only!"
+        },
+        {
+          "start": 23.0,
+          "slide": 6,
+          "note": "I pilastri bianchi dell'ingresso di DeMorgenzon"
+        },
+        {
+          "start": 26.34,
+          "slide": 7,
+          "note": "Spier Lily Pond"
+        },
+        {
+          "start": 28.5,
+          "slide": 8,
+          "note": "Spier Arrival"
+        },
+        {
+          "start": 32.14,
+          "slide": 9,
+          "note": "Spier Bridge"
+        },
+        {
+          "start": 34.0,
+          "slide": 10,
+          "note": "Spier River"
+        },
+        {
+          "start": 36.0,
+          "slide": 11,
+          "note": "Spier Ancient Tree"
+        },
+        {
+          "start": 38.0,
+          "slide": 12,
+          "note": "Spier Manor Interior"
+        },
+        {
+          "start": 39.5,
+          "slide": 13,
+          "note": "Spier Tasting Setup"
+        },
+        {
+          "start": 41.0,
+          "slide": 14,
+          "note": "Spier Red Wine Tasting"
+        },
+        {
+          "start": 42.72,
+          "slide": 15,
+          "note": "Asara Entrance"
+        },
+        {
+          "start": 44.0,
+          "slide": 16,
+          "note": "Asara Winged Sculpture"
+        },
+        {
+          "start": 45.5,
+          "slide": 17,
+          "note": "Asara Art Gallery"
+        },
+        {
+          "start": 47.0,
+          "slide": 18,
+          "note": "Asara Gourmet Lunch"
+        },
+        {
+          "start": 48.0,
+          "slide": 19,
+          "note": "Pranzo ad Asara con vista"
+        },
+        {
+          "start": 49.29,
+          "slide": 20,
+          "note": "Thelema Swing View"
+        },
+        {
+          "start": 52.5,
+          "slide": 21,
+          "note": "Tokara Alto Fountain"
+        },
+        {
+          "start": 55.99,
+          "slide": 22,
+          "note": "Thelema Mountain Landscape"
+        },
+        {
+          "start": 60.46,
+          "slide": 23,
+          "note": "Delaire Graff Water Causeway"
+        },
+        {
+          "start": 61.8,
+          "slide": 24,
+          "note": "Delaire Graff Vineyard Signs"
+        },
+        {
+          "start": 63.2,
+          "slide": 25,
+          "note": "Delaire Graff Cheetah Sculpture"
+        },
+        {
+          "start": 64.5,
+          "slide": 26,
+          "note": "Selfie tra le vigne di Delaire Graff"
+        },
+        {
+          "start": 65.93,
+          "slide": 27,
+          "note": "I Re di Bacco"
+        },
+        {
+          "start": 68.5,
+          "slide": 28,
+          "note": "Bacco Grand Hall"
+        },
+        {
+          "start": 76.5,
+          "slide": 29,
+          "note": "Viale dei Cipressi all'uscita da Bacco"
+        },
+        {
+          "start": 80.65,
+          "slide": 30,
+          "note": "Route to Airport Pixar Style"
+        },
+        {
+          "start": 84.5,
+          "slide": 31,
+          "note": "L'ultima cena allo Station Pub & Grill"
+        }
+      ],
+      "subtitles": [
+        {
+          "start": 0.0,
+          "end": 4.47,
+          "text": "Martedì 24 febbraio 2026. Gran finale in Sudafrica."
+        },
+        {
+          "start": 4.67,
+          "end": 10.47,
+          "text": "Pianifico la rotta da ovest verso est come un vero sistema di priorità ingegneristiche,"
+        },
+        {
+          "start": 10.47,
+          "end": 16.27,
+          "text": "partendo alle 10:13 con un cappuccino panoramico tra vigne e ulivi a Jordan Wine Estate."
+        },
+        {
+          "start": 16.54,
+          "end": 25.76,
+          "text": "Tentando una scorciatoia verso De Toren finisco impantanato nel fango tra i filari, ma la manovra di salvataggio mi fa scoprire i viali di cipressi e lavanda di DeMorgenzon."
+        },
+        {
+          "start": 26.34,
+          "end": 31.89,
+          "text": "Alle 11:00 esploro l'immensa Spier Wine Farm,"
+        },
+        {
+          "start": 32.14,
+          "end": 42.0,
+          "text": "tra lo stagno di ninfee, ponti sospesi, alberi secolari e la Manor House storica, guidato da Raina alla scoperta dei 21 frontoni olandesi del Capo e dell'ottimo rosso bordolese Creative Block 5."
+        },
+        {
+          "start": 42.72,
+          "end": 48.66,
+          "text": "A mezzogiorno e mezza, sosta tra le sculture sul lago e la galleria d'arte di Asara, con ceviche e vista montagne."
+        },
+        {
+          "start": 49.29,
+          "end": 55.42,
+          "text": "Nel pomeriggio salgo per errore a Tokara Alto, scoprendo un'altalena panoramica sulla valle e una fontana bizzarra."
+        },
+        {
+          "start": 55.99,
+          "end": 60.22,
+          "text": "Raggiungo le vigne d'alta quota di Thelema sul passo di Helshoogte,"
+        },
+        {
+          "start": 60.46,
+          "end": 65.18,
+          "text": "e faccio un nuovo salto tra l'architettura d'acqua e i ghepardi di bronzo di Delaire Graff."
+        },
+        {
+          "start": 65.93,
+          "end": 69.17,
+          "text": "Alle 16:00 chiudo col botto nella tenuta italiana Bacco."
+        },
+        {
+          "start": 69.66,
+          "end": 74.41,
+          "text": "Nonostante l'orario di chiusura, la gentilissima Giulia mi accoglie per assaggiare Sangiovese,"
+        },
+        {
+          "start": 74.62,
+          "end": 79.91,
+          "text": "Super Tuscan e Vermentino sotto lo sguardo del David e lungo il viale di cipressi vista Paarl."
+        },
+        {
+          "start": 80.65,
+          "end": 88.73,
+          "text": "In serata supero il brivido del volo cancellato strappando un rientro via Parigi, e brindo per l'ultima cena allo Station Pub & Grill di Franschhoek."
+        }
+      ]
+    },
+    "en": {
+      "duration": 85.22,
+      "srt": "/assets/audio/2026/02/24/story-en.srt",
+      "slides": [
+        {
+          "start": 0.0,
+          "slide": 0,
+          "note": "Tuesday grand finale at Jordan Wine Estate"
+        },
+        {
+          "start": 7.2,
+          "slide": 1,
+          "note": "Terrace cappuccino"
+        },
+        {
+          "start": 9.5,
+          "slide": 2,
+          "note": "Jordan Terrace and autumn vines"
+        },
+        {
+          "start": 12.0,
+          "slide": 3,
+          "note": "Olive groves of Jordan Wine Estate"
+        },
+        {
+          "start": 15.31,
+          "slide": 4,
+          "note": "Muddy off-road detour stuck between vineyards"
+        },
+        {
+          "start": 19.0,
+          "slide": 5,
+          "note": "Arriving at DeMorgenzon sign"
+        },
+        {
+          "start": 21.0,
+          "slide": 6,
+          "note": "Mediterranean cypress pillars of DeMorgenzon"
+        },
+        {
+          "start": 23.91,
+          "slide": 7,
+          "note": "Exploring Spier Wine Farm lily ponds"
+        },
+        {
+          "start": 27.68,
+          "slide": 8,
+          "note": "Spier arrival map and overview"
+        },
+        {
+          "start": 29.0,
+          "slide": 9,
+          "note": "Spier suspension bridge"
+        },
+        {
+          "start": 30.2,
+          "slide": 10,
+          "note": "Spier river view"
+        },
+        {
+          "start": 31.2,
+          "slide": 11,
+          "note": "Ancient trees at Spier"
+        },
+        {
+          "start": 32.2,
+          "slide": 12,
+          "note": "Historic Cape Dutch Manor House interior"
+        },
+        {
+          "start": 33.39,
+          "slide": 13,
+          "note": "Tasting setup and learning about 21 gables"
+        },
+        {
+          "start": 36.63,
+          "slide": 14,
+          "note": "Favorite Bordeaux blend Creative Block 5"
+        },
+        {
+          "start": 40.09,
+          "slide": 15,
+          "note": "Asara entrance"
+        },
+        {
+          "start": 41.2,
+          "slide": 16,
+          "note": "Lakeside sculptures at Asara"
+        },
+        {
+          "start": 42.2,
+          "slide": 17,
+          "note": "Contemporary art gallery at Asara"
+        },
+        {
+          "start": 43.1,
+          "slide": 18,
+          "note": "Gourmet lunch dish at Asara"
+        },
+        {
+          "start": 44.0,
+          "slide": 19,
+          "note": "Lunch selfie with lakeside view"
+        },
+        {
+          "start": 44.76,
+          "slide": 20,
+          "note": "Upper Tokara tyre swing"
+        },
+        {
+          "start": 48.5,
+          "slide": 21,
+          "note": "Whimsical fountain"
+        },
+        {
+          "start": 51.91,
+          "slide": 22,
+          "note": "High-altitude Thelema landscape on Helshoogte Pass"
+        },
+        {
+          "start": 55.0,
+          "slide": 23,
+          "note": "Water walkways at Delaire Graff"
+        },
+        {
+          "start": 56.5,
+          "slide": 24,
+          "note": "Vineyard signs at Delaire Graff"
+        },
+        {
+          "start": 57.5,
+          "slide": 25,
+          "note": "Bronze cheetah sculpture at Delaire Graff"
+        },
+        {
+          "start": 58.8,
+          "slide": 26,
+          "note": "Selfie in Delaire Graff vineyards"
+        },
+        {
+          "start": 59.82,
+          "slide": 27,
+          "note": "Arriving at Italian-owned Bacco Estate for private tasting"
+        },
+        {
+          "start": 68.0,
+          "slide": 28,
+          "note": "Grand hall beneath giant David prints"
+        },
+        {
+          "start": 71.5,
+          "slide": 29,
+          "note": "Tuscan-style cypress avenue at Bacco"
+        },
+        {
+          "start": 75.39,
+          "slide": 30,
+          "note": "Route to airport after flight scare rebooking"
+        },
+        {
+          "start": 80.0,
+          "slide": 31,
+          "note": "Toast to unforgettable journey at Station Pub & Grill"
+        }
+      ],
+      "subtitles": [
+        {
+          "start": 0.0,
+          "end": 2.48,
+          "text": "Tuesday, February 24th, 2026."
+        },
+        {
+          "start": 2.75,
+          "end": 4.6,
+          "text": "The grand finale in South Africa."
+        },
+        {
+          "start": 5.19,
+          "end": 14.67,
+          "text": "Organizing the route from West to East with engineering priority tiers, I start at 10:13 with a terrace cappuccino among the autumn vines and olive groves of Jordan Wine Estate."
+        },
+        {
+          "start": 15.31,
+          "end": 23.2,
+          "text": "A muddy off-road detour toward De Toren nearly gets me stuck between the vineyards, only to reveal the Mediterranean cypress pillars of DeMorgenzon."
+        },
+        {
+          "start": 23.91,
+          "end": 27.32,
+          "text": "Before 11:00, I explore vast Spier Wine Farm:"
+        },
+        {
+          "start": 27.68,
+          "end": 33.17,
+          "text": "lily ponds, suspension bridges, ancient trees, and the historic Cape Dutch Manor House,"
+        },
+        {
+          "start": 33.39,
+          "end": 36.44,
+          "text": "where Reyno walks me through the story of the 21 gables"
+        },
+        {
+          "start": 36.63,
+          "end": 39.29,
+          "text": "and my favorite Bordeaux blend, Creative Block 5."
+        },
+        {
+          "start": 40.09,
+          "end": 43.99,
+          "text": "Lunch follows amid lakeside sculptures and contemporary art at Asara."
+        },
+        {
+          "start": 44.76,
+          "end": 51.91,
+          "text": "An afternoon navigation twist leads me up to Upper Tokara's tyre swing and whimsical fountain"
+        },
+        {
+          "start": 51.91,
+          "end": 59.05,
+          "text": "before reaching high-altitude Thelema on Helshoogte Pass and revisiting the water walkways and bronze cheetahs of Delaire Graff."
+        },
+        {
+          "start": 59.82,
+          "end": 67.22,
+          "text": "Just before 4:00, I arrive at Italian-owned Bacco Estate right at closing time, where wonderful Giulia welcomes me in for a private tasting"
+        },
+        {
+          "start": 67.22,
+          "end": 74.61,
+          "text": "of Sangiovese, Super Tuscan blends, and Vermentino beneath giant David prints and a Tuscan-style cypress avenue."
+        },
+        {
+          "start": 75.39,
+          "end": 84.81,
+          "text": "Back home, I survive a last-minute flight cancellation scare by rebooking via Paris, and toast to an unforgettable journey at Franschhoek's Station Pub & Grill."
+        }
+      ]
+    }
+  }
+}

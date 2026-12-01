@@ -1,0 +1,184 @@
+{
+  "version": 2,
+  "date": "2026-02-26",
+  "post": "2026-02-26-ritorno-a-zurigo-lobby-e-i-bimbi.md",
+  "slidesCount": 2,
+  "tracks": {
+    "it": {
+      "duration": 73.92,
+      "srt": "/assets/audio/2026/02/26/racconto-it.srt",
+      "slides": [
+        {
+          "start": 0.0,
+          "slide": 0,
+          "note": "Rientro a Zurigo e il furgoncino con l'aragosta davanti a Google."
+        },
+        {
+          "start": 43.25,
+          "slide": 1,
+          "note": "Il momento più bello della giornata: la riunione di famiglia la sera."
+        }
+      ],
+      "subtitles": [
+        {
+          "start": 0.0,
+          "end": 3.04,
+          "text": "Giovedì 26 febbraio 2026."
+        },
+        {
+          "start": 3.35,
+          "end": 8.35,
+          "text": "L'epilogo del nostro viaggio in Sudafrica. Finalmente di ritorno a Zurigo."
+        },
+        {
+          "start": 9.0,
+          "end": 14.72,
+          "text": "Dopo il lungo volo notturno da Città del Capo via Parigi e il rientro a casa a tarda sera mentre i bimbi dormivano,"
+        },
+        {
+          "start": 14.96,
+          "end": 16.97,
+          "text": "la mattina si torna alla vita di tutti i giorni,"
+        },
+        {
+          "start": 17.31,
+          "end": 20.47,
+          "text": "giacca invernale e passaggio davanti agli uffici di Google a Zurigo."
+        },
+        {
+          "start": 20.81,
+          "end": 24.81,
+          "text": "Gli ultimi tre giorni in solitaria, senza la famiglia, si erano fatti sentire,"
+        },
+        {
+          "start": 25.28,
+          "end": 33.5,
+          "text": "e proprio lì davanti ai mattoni dell'ufficio compare un furgoncino della Bianchi con una gigantesca aragosta rossa disegnata sulla fiancata."
+        },
+        {
+          "start": 33.76,
+          "end": 42.58,
+          "text": "Impossibile non scoppiare a ridere e non scattare subito un selfie, pensando al fedele Lobby the Lobster, il compagno digitale che ha raccolto tutti i ricordi di questa avventura."
+        },
+        {
+          "start": 43.25,
+          "end": 45.51,
+          "text": "Ma il momento più bello della giornata"
+        },
+        {
+          "start": 45.7,
+          "end": 49.3,
+          "text": "e il vero lieto fine dell'intero viaggio arriva la sera."
+        },
+        {
+          "start": 50.03,
+          "end": 52.37,
+          "text": "Finalmente di nuovo insieme ad Alessandro,"
+        },
+        {
+          "start": 52.64,
+          "end": 56.19,
+          "text": "con il suo sorrisone e il dentino mancante,"
+        },
+        {
+          "start": 56.43,
+          "end": 58.99,
+          "text": "e a Sebastian, con il suo inseparabile zainetto di Paw Patrol."
+        },
+        {
+          "start": 60.04,
+          "end": 64.95,
+          "text": "Resta un pizzico di nostalgia per il sole, le montagne e gli oceani del Sudafrica,"
+        },
+        {
+          "start": 65.33,
+          "end": 67.76,
+          "text": "ma soprattutto una felicità immensa"
+        },
+        {
+          "start": 68.06,
+          "end": 70.64,
+          "text": "per aver vissuto un'avventura indimenticabile"
+        },
+        {
+          "start": 71.02,
+          "end": 73.55,
+          "text": "e per esserci finalmente riabbracciati a casa."
+        }
+      ]
+    },
+    "en": {
+      "duration": 73.93,
+      "srt": "/assets/audio/2026/02/26/story-en.srt",
+      "slides": [
+        {
+          "start": 0.0,
+          "slide": 0,
+          "note": "Back in Zurich in front of Google offices and the Bianchi lobster truck."
+        },
+        {
+          "start": 46.4,
+          "slide": 1,
+          "note": "Reunited with Alessandro and Sebastian in Zurich in the evening."
+        }
+      ],
+      "subtitles": [
+        {
+          "start": 0.0,
+          "end": 2.89,
+          "text": "Thursday, February 26th, 2026."
+        },
+        {
+          "start": 3.7,
+          "end": 8.03,
+          "text": "The epilogue of our South Africa adventure. Finally back home in Zurich."
+        },
+        {
+          "start": 8.79,
+          "end": 15.56,
+          "text": "After the long overnight journey from Cape Town through Paris and sneaking into the house late at night while the boys were asleep,"
+        },
+        {
+          "start": 15.84,
+          "end": 18.17,
+          "text": "morning brings a return to everyday life."
+        },
+        {
+          "start": 18.67,
+          "end": 22.65,
+          "text": "Winter jacket back on and a stop outside the Google offices in Zurich."
+        },
+        {
+          "start": 24.82,
+          "end": 35.8,
+          "text": "Those last three solo days away from the family had really been felt, and right there in front of the brick office building sits a Bianchi delivery truck with a giant red lobster painted on the side."
+        },
+        {
+          "start": 36.59,
+          "end": 45.78,
+          "text": "Impossible not to grin and snap a selfie thinking of faithful Lobby the Lobster, the digital travel companion who kept this diary alive from day one in South Africa."
+        },
+        {
+          "start": 46.4,
+          "end": 53.31,
+          "text": "Yet the sweetest moment of the day, and the true happy ending of the whole trip, arrives in the evening."
+        },
+        {
+          "start": 53.74,
+          "end": 61.14,
+          "text": "Finally reunited, awake! With Alessandro flashing his huge gap-toothed smile, and Sebastian wearing his beloved PAW Patrol backpack."
+        },
+        {
+          "start": 62.09,
+          "end": 69.33,
+          "text": "There is a touch of nostalgia for the sunshine, mountains, and oceans of South Africa,"
+        },
+        {
+          "start": 69.75,
+          "end": 73.52,
+          "text": "but above all, pure joy at having lived such an unforgettable adventure, and being back together at home."
+        }
+      ]
+    }
+  }
+}

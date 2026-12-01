@@ -73,30 +73,38 @@ def apply_edge_fade(pcm: bytes, sample_rate: int = 24000, fade_ms: int = 15) -> 
 
 
 def generate_tts_chunk(client: genai.Client, text: str, voice_name: str, model: str) -> bytes:
-    response = client.models.generate_content(
-        model=model,
-        contents=text,
-        config=types.GenerateContentConfig(
-            response_modalities=["AUDIO"],
-            speech_config=types.SpeechConfig(
-                voice_config=types.VoiceConfig(
-                    prebuilt_voice_config=types.PrebuiltVoiceConfig(
-                        voice_name=voice_name
-                    )
-                )
-            ),
-        ),
-    )
-    pcm = bytearray()
-    for cand in (response.candidates or []):
-        if not cand.content or not cand.content.parts:
-            continue
-        for part in cand.content.parts:
-            if part.inline_data is not None and part.inline_data.data:
-                pcm.extend(strip_wav_header(part.inline_data.data))
-    if not pcm:
-        raise RuntimeError(f"No audio returned for chunk: {text[:60]!r}")
-    return apply_edge_fade(bytes(pcm))
+    import time
+    last_err = None
+    for attempt in range(1, 5):
+        try:
+            response = client.models.generate_content(
+                model=model,
+                contents=text,
+                config=types.GenerateContentConfig(
+                    response_modalities=["AUDIO"],
+                    speech_config=types.SpeechConfig(
+                        voice_config=types.VoiceConfig(
+                            prebuilt_voice_config=types.PrebuiltVoiceConfig(
+                                voice_name=voice_name
+                            )
+                        )
+                    ),
+                ),
+            )
+            pcm = bytearray()
+            for cand in (response.candidates or []):
+                if not cand.content or not cand.content.parts:
+                    continue
+                for part in cand.content.parts:
+                    if part.inline_data is not None and part.inline_data.data:
+                        pcm.extend(strip_wav_header(part.inline_data.data))
+            if not pcm:
+                raise RuntimeError(f"No audio returned for chunk: {text[:60]!r}")
+            return apply_edge_fade(bytes(pcm))
+        except Exception as exc:
+            last_err = exc
+            time.sleep(2.5 * attempt)
+    raise RuntimeError(f"TTS chunk failed after 4 attempts: {last_err}")
 
 
 def main() -> None:

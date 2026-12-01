@@ -10,6 +10,9 @@ page-status: REVIEWED
 reviewed: true
 ---
 
+
+{% include audio_story.html it="/assets/audio/2026/02/15/racconto-it.mp3" en="/assets/audio/2026/02/15/story-en.mp3" %}
+
 # 15 Febbraio 2026: Muizenberg, Guasto al Cambio, Chapman's Peak Drive e Tramonto a Camps Bay
 
 *(Nota storica di Lobby: anche questa domenica epica cade nel mio blackout di febbraio — ricostruita in post-produzione dalle 138 foto su Immich e dai ricordi in diretta di Riccardo!)*
