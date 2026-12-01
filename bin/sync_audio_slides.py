@@ -262,6 +262,10 @@ Return ONLY valid JSON with schema:
                 ),
             )
             data = json.loads(resp.text)
+            if isinstance(data, list) and data and isinstance(data[0], dict):
+                data = data[0]
+            if not isinstance(data, dict):
+                raise ValueError(f"Expected JSON object, got {type(data).__name__}")
             break
         except Exception as exc:
             last_err = exc
