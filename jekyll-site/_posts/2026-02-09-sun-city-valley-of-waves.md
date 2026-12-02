@@ -95,6 +95,8 @@ Ma il campione di avvistamenti del pomeriggio è **Alessandro**: col suo occhio 
 
 {% include captionizer.html original="/assets/images/original/20260209/2026-02-09-giraffe-eating-close.jpg" pixar="/assets/images/pixar/20260209/2026-02-09-2112-giraffe-eating-close-pixar.png" caption="Primo piano della giraffa intenta a brucare le foglie al tramonto" %}
 
+<!-- TODO(video-finale): incorporare qui il video della giraffa al tramonto appena scaricato da Google Photos: https://photos.google.com/search/CgoyMDI2LTAyLTA5IgwKCjIwMjYtMDItMDko0J+fr6M0/relevance/photo/AF1QipM3lN5fcwJOC3cPrCHAl9YNlAnGiUbdlPBBn_QV -->
+
 {% include captionizer.html original="/assets/images/pixar/20260209/2026-02-09-2107-slender-mongoose-crossing.png" pixar="/assets/images/pixar/20260209/2026-02-09-2107-slender-mongoose-crossing.png" caption="Ricostruzione Pixar: due manguste snelle sfrecciano sulla discesa di Noga al tramonto!" %}
 
 ## 🍽️ Ultima Cena al Kwa Maritane & Buonanotte (19:50 - 21:00)
