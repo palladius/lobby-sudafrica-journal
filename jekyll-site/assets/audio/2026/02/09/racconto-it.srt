@@ -1,59 +1,91 @@
 1
-00:00:00,000 --> 00:00:02,540
+00:00:00,000 --> 00:00:04,470
 Lunedì 9 febbraio 2026.
 
 2
-00:00:03,250 --> 00:00:13,920
-Dopo una notte un po' insonne, la giornata al Kwa Maritane inizia con un bel selfie di famiglia a letto, e subito fuori dall'hotel un incontro tenerissimo con mamma babbuino e il suo piccolo.
+00:00:04,800 --> 00:00:12,870
+Dopo una notte un po' insonne, la giornata al Kwa Maritane inizia alle 7:30 con un incontro tenerissimo fuori dall'hotel: mamma babbuino col suo piccolo aggrappato.
 
 3
-00:00:14,460 --> 00:00:25,100
-A colazione Ale e Sebi fanno festa con i waffle caldi. Poi Sebi corre felice nei giardini rigogliosi del resort, dove incrociamo persino uno gnu blu lungo il vialetto.
+00:00:13,740 --> 00:00:17,360
+Poi tutti a tavola per un allegro selfie di famiglia a colazione,
 
 4
-00:00:25,720 --> 00:00:33,350
-Alle 9:36 prendiamo la navetta per Sun City, e l'emozione sale alle stelle sulle scale mobili verso la mitica Valley of Waves.
+00:00:17,570 --> 00:00:23,690
+dove Ale e Seby diventano ufficialmente i "fratelli del waffle". Ale sorride davanti al piatto
 
 5
-00:00:33,990 --> 00:00:38,930
-Superati gli enormi portoni di legno, ci tuffiamo finalmente nella grande piscina a onde.
+00:00:23,890 --> 00:00:27,150
+e Seby addenta felice il suo waffle con panna e cioccolato.
 
 6
-00:00:39,720 --> 00:00:44,750
-A mezzogiorno e mezza posiamo sul maestoso ponte degli elefanti davanti al Palace of the Lost City.
+00:00:27,720 --> 00:00:35,590
+Dopo colazione, Seby corre a perdifiato nei vialetti per raggiungere Papino ed esplora i giardini tropicali del resort con la piscina sullo sfondo,
 
 7
-00:00:45,460 --> 00:00:47,910
-Pranziamo sotto il soffitto tropicale della food court,
+00:00:36,010 --> 00:00:39,600
+finché uno gnu blu ci attraversa il sentiero a pochi passi.
 
 8
-00:00:48,320 --> 00:00:51,450
-e nel pomeriggio conquistiamo il labirinto della città perduta,
+00:00:40,310 --> 00:00:48,250
+Alle 9:30 aspettiamo carichi d'entusiasmo la navetta per Sun City e scendiamo le scale mobili verso l'ingresso di Valley of Waves.
 
 9
-00:00:51,820 --> 00:00:56,210
-festeggiando l'uscita con un meritatissimo gelato e una sosta alla fontana delle scimmie.
+00:00:48,710 --> 00:00:57,810
+Dall'alto ammiriamo la grande laguna delle onde e gli imponenti portali della città perduta, prima di tuffarci finalmente tutti insieme nell'acqua turchese.
 
 10
-00:00:56,890 --> 00:01:02,660
-Sulla via del ritorno entriamo di nuovo nel parco del Pilanesberg dal Bakubung Gate per un'ora di safari al tramonto.
+00:00:58,390 --> 00:01:03,450
+A mezzogiorno posiamo sul maestoso Ponte degli Elefanti davanti al Palace of the Lost City
 
 11
-00:01:03,170 --> 00:01:09,550
-Alla diga di Kubu un ippopotamo spalanca la bocca sbadigliando, subito seguito da un elefante maestoso vicino all'acqua,
+00:01:03,650 --> 00:01:07,150
+e poi facciamo tappa sotto il soffitto stile giungla della food court.
 
 12
-00:01:09,760 --> 00:01:14,990
-mentre l'occhio di falco di Alessandro scova due giraffe nascoste dietro un albero e un rinoceronte.
+00:01:07,790 --> 00:01:11,110
+Nel pomeriggio affrontiamo il celebre Maze of the Lost City.
 
 13
-00:01:15,470 --> 00:01:17,560
-Scendendo dalla collina al crepuscolo,
+00:01:11,510 --> 00:01:20,960
+Superato il cartello d'ingresso, ci avventuriamo tra i muri di pietra del labirinto, festeggiando la vittoria con un meritato gelato Cadbury e una sosta rilassante davanti alla Monkey Fountain.
 
 14
-00:01:17,750 --> 00:01:20,240
-due manguste snelle sfrecciano sulla strada sterrata.
+00:01:21,630 --> 00:01:22,900
+Usciti da Sun City,
 
 15
-00:01:20,920 --> 00:01:27,790
-Chiudiamo con l'ultima ottima cena di calamari alla griglia al Kwa Maritane e 10 minuti di cartoni prima della sveglia alle 5.
+00:01:23,090 --> 00:01:30,980
+mappa del parco alla mano, rientriamo nel Pilanesberg passando dal cartello del Bakubung Gate per un safari serale di un'ora.
+
+16
+00:01:31,810 --> 00:01:38,090
+Alla Kubu Dam ci accoglie lo sbadiglio di un ippopotamo, seguito da altri tre ippopotami immersi nella diga.
+
+17
+00:01:38,930 --> 00:01:45,670
+Poco più avanti incontriamo un maestoso elefante nel sole del tardo pomeriggio che cammina placido vicino all'acqua.
+
+18
+00:01:46,480 --> 00:01:51,400
+Poi l'occhio di falco di Ale avvista un rinoceronte e due splendide giraffe tra gli alberi.
+
+19
+00:01:52,160 --> 00:01:54,240
+Ne ammiriamo una intera nell'erba dorata
+
+20
+00:01:54,540 --> 00:01:57,280
+e poi in primo piano mentre broca le foglie al tramonto,
+
+21
+00:01:57,600 --> 00:02:01,360
+prima che due rapide manguste snelle attraversino la discesa di Noga.
+
+22
+00:02:02,020 --> 00:02:06,630
+La giornata si chiude in bellezza con la nostra ultima cena di famiglia al Kwa Maritane,
+
+23
+00:02:06,820 --> 00:02:14,470
+a base di ottimi calamari alla griglia e 10 minuti di meritato film sul tablet per Ale e Seby prima della sveglia alle 5:00 di domani.
