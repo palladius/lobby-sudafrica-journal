@@ -6,6 +6,7 @@ require "json"
 repo_root = File.expand_path("..", __dir__)
 posts_dir = File.join(repo_root, "jekyll-site", "_posts")
 site_root = File.join(repo_root, "jekyll-site")
+built_root = File.join(site_root, "_site")
 
 filter_day = ENV["TEST_SUDAFRICA_DAY"]
 posts = Dir.glob(File.join(posts_dir, "*.md")).sort
@@ -66,6 +67,11 @@ posts.each do |post_path|
       audio_dirs << File.dirname(full_path)
       if !File.exist?(full_path) || File.size(full_path) == 0
         broken << "#{name} (#{lang.upcase}): #{rel_path} mancante o vuoto"
+      elsif Dir.exist?(built_root)
+        built_path = File.join(built_root, rel_path.sub(%r{^/}, ""))
+        if !File.exist?(built_path) || File.size(built_path) != File.size(full_path)
+          broken << "#{name} (#{lang.upcase}): copia in _site troncata o non aggiornata per #{rel_path} (src=#{File.size(full_path)}B vs _site=#{File.exist?(built_path) ? File.size(built_path) : 'MISSING'}B)"
+        end
       end
     end
   end

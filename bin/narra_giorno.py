@@ -18,20 +18,25 @@ from google.genai import types
 
 
 def save_pcm_as_mp3(pcm_bytes: bytes, mp3_path: str, sample_rate: int = 24000) -> None:
-    os.makedirs(os.path.dirname(mp3_path), exist_ok=True)
-    wav_path = mp3_path + ".tmp.wav"
+    dname = os.path.dirname(mp3_path)
+    bname = os.path.basename(mp3_path)
+    os.makedirs(dname, exist_ok=True)
+    # Hidden dotfiles so `jekyll serve` watcher ignores intermediate writes and only sees atomic os.replace()!
+    wav_path = os.path.join(dname, f".tmp-{bname}.wav")
+    tmp_mp3_path = os.path.join(dname, f".tmp-{bname}")
     with wave.open(wav_path, "wb") as wf:
         wf.setnchannels(1)
         wf.setsampwidth(2)
         wf.setframerate(sample_rate)
         wf.writeframes(pcm_bytes)
     subprocess.run(
-        ["ffmpeg", "-y", "-i", wav_path, "-codec:a", "libmp3lame", "-b:a", "128k", mp3_path],
+        ["ffmpeg", "-y", "-i", wav_path, "-codec:a", "libmp3lame", "-b:a", "128k", "-f", "mp3", tmp_mp3_path],
         check=True,
         stdout=subprocess.DEVNULL,
         stderr=subprocess.DEVNULL,
     )
     os.remove(wav_path)
+    os.replace(tmp_mp3_path, mp3_path)
 
 
 def chunk_paragraphs(text: str, max_chars: int = 380) -> list[str]:

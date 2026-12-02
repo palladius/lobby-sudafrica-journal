@@ -85,9 +85,7 @@ La scelta ci ripaga all'istante! Alle **17:49**, presso la **Kubu Dam**, immorta
 
 {% include captionizer.html original="/assets/images/original/20260209/2026-02-09-2112-hippos-in-dam.jpg" pixar="/assets/images/pixar/20260209/2026-02-09-2112-hippos-in-dam-pixar.png" caption="Gli ippopotami immersi nelle acque tranquille della diga" %}
 
-{% include captionizer.html original="/assets/images/original/20260209/2026-02-09-1750-afternoon-elephant.jpg" pixar="/assets/images/pixar/20260209/2026-02-09-1750-afternoon-elephant-pixar.jpg" caption="Un maestoso elefante compare subito dopo gli ippopotami" %}
-
-{% include captionizer.html original="/assets/images/original/20260209/2026-02-09-2112-elephant-by-water.jpg" pixar="/assets/images/pixar/20260209/2026-02-09-2112-elephant-by-water-enhanced-pixar.png" caption="L'elefante solitario cammina placido vicino all'acqua al tramonto" %}
+{% include captionizer.html original="/assets/images/original/20260209/2026-02-09-1750-afternoon-elephant.jpg" pixar="/assets/images/pixar/20260209/2026-02-09-2112-elephant-by-water-enhanced-pixar.png" caption="Un maestoso elefante cammina placido vicino all'acqua al tramonto" %}
 
 Ma il campione di avvistamenti del pomeriggio è **Alessandro**: col suo occhio di falco individua un **rinoceronte** e ben **due giraffe** nascoste dietro un albero (oltre a tanti babbuini e una dozzina di faraone), regalandoci una luce dorata meravigliosa mentre brucano le cime d'acacia! E scendendo dalla collina di **Noga** proprio al calar del sole, due agili **manguste snelle** (*Slender Mongooses*, *Galerella sanguinea*) sfrecciano attraverso la pista sterrata davanti al cofano: troppo veloci per la fotocamera, ma immortalate da Lobby in versione Pixar!
 
