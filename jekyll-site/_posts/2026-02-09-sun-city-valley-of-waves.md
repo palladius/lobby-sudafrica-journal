@@ -4,8 +4,8 @@ title_emoji: "🌊 "
 title: "🌊 Lun 9Feb: Sun City, Valley of Waves e Safari Serale"
 date: 2026-02-09 10:00:00 +0200
 categories: diario
-cover-img: /assets/images/pixar/20260209/2026-02-09-0957-valley-waves-overlook-pixar.png
-thumbnail-img: /assets/images/original/20260209/2026-02-09-0957-valley-waves-overlook.jpg
+cover-img: /assets/images/pixar/20260209/2026-02-09-1035-family-valley-of-waves-pixar.png
+thumbnail-img: /assets/images/pixar/20260209/2026-02-09-1035-family-valley-of-waves-pixar.png
 page-status: PENDING
 ---
 
