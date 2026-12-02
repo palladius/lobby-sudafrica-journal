@@ -126,17 +126,17 @@ La serata si conclude con una passeggiata digestiva, durante la quale i bambini 
 ---
 
 {% capture sightings %}
-👁️|Galagone (Bushbaby)|1|/assets/images/original/20260210/01-bushbaby-albero.jpg
+👁️|Galagone (Bushbaby)|1|/assets/images/original/20260210/crop-bushbaby.jpg||/assets/images/original/20260210/01-bushbaby-albero.jpg
 🦁|Leoni|8 (branco)|/assets/images/original/20260210/lions_nuzzling.jpg
 🐘|Elefanti|~30 (branco)|/assets/images/original/20260210/04-elefanti-strada.jpg
-🦒|Giraffe|5|/assets/images/original/20260210/giraffes_and_zebras.jpg
-🦓|Zebre (+ puledro)|20+|/assets/images/original/20260210/zebra_and_foal.jpg
-🦤|Struzzo|1|/assets/images/original/20260210/ostrich.jpg
-🐒|Cercopiteco (Vervet)|cucciolo|/assets/images/original/20260210/baby_vervet_monkey.jpg
+🦒|Giraffe|5|/assets/images/original/20260210/crop-giraffe.jpg||/assets/images/original/20260210/giraffes_and_zebras.jpg
+🦓|Zebre (+ puledro)|20+|/assets/images/original/20260210/crop-zebre.jpg||/assets/images/original/20260210/zebra_and_foal.jpg
+🦤|Struzzo|1|/assets/images/original/20260210/crop-struzzo.jpg||/assets/images/original/20260210/ostrich.jpg
+🐒|Cercopiteco (Vervet)|cucciolo|/assets/images/original/20260210/crop-vervet.jpg||/assets/images/original/20260210/baby_vervet_monkey.jpg
 🫏|Asinelli|fattoria|/assets/images/original/20260210/piebald_donkey.jpg
-🐐|Caprette|insaziabili!|/assets/images/original/20260210/ale_cuddling_goat.jpg
-🦙|Lama|pascolo|/assets/images/original/20260210/llamas_in_pasture.jpg
-🦛|Ippopotamo|1|/assets/images/original/20260207/06-ippopotamo-sbadiglio.jpg|Pilanesberg
+🐐|Caprette|insaziabili!|/assets/images/original/20260210/crop-capretta.jpg||/assets/images/original/20260210/kids_and_goat_on_structure.jpg
+🦙|Lama|pascolo|/assets/images/original/20260210/crop-lama.jpg||/assets/images/original/20260210/llamas_in_pasture.jpg
+🦛|Ippopotamo|1|/assets/images/original/20260210/crop-ippopotamo.jpg|Pilanesberg|/assets/images/original/20260209/2026-02-09-1749-yawning-hippo.jpg
 🐢|Tartaruga leopardo|1|/assets/images/original/20260206/tortoise.jpg|Pilanesberg
 🐃|Gnu (Wildebeest)|2|/assets/images/original/20260208/2026-02-09-gnu-wildebeest.jpg|Pilanesberg
 🦏|Rinoceronte nero|2 (rari!)|

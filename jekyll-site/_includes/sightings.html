@@ -145,9 +145,9 @@
     {% assign l = line | strip %}
     {% if l == "" %}{% continue %}{% endif %}
     {% assign f = l | split: "|" %}
-    {% assign emoji = f[0] | strip %}{% assign name = f[1] | strip %}{% assign count = f[2] | strip %}{% assign img = f[3] | strip %}{% assign note = f[4] | strip %}
+    {% assign emoji = f[0] | strip %}{% assign name = f[1] | strip %}{% assign count = f[2] | strip %}{% assign img = f[3] | strip %}{% assign note = f[4] | strip %}{% assign full_img = f[5] | strip %}
     {% if img != "" %}
-    <a class="sighting-card" href="{{ img }}" target="_blank" rel="noopener">
+    <a class="sighting-card" href="{% if full_img != '' %}{{ full_img }}{% else %}{{ img }}{% endif %}" target="_blank" rel="noopener">
       <div class="sighting-thumb-wrap">
         <img class="sighting-thumb" src="{{ img }}" alt="{{ name }}" loading="lazy">
         {% if note != "" %}<span class="sighting-note-badge">📷 {{ note }}</span>{% endif %}
