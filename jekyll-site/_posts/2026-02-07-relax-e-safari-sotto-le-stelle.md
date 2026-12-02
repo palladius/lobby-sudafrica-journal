@@ -99,15 +99,15 @@ La serata si è conclusa alla grande e siamo rientrati a tempo di record, tutti 
 🦛|Ippopotamo|3+|/assets/images/original/20260207/06-ippopotamo-sbadiglio.jpg
 🦓|Zebra|3+|/assets/images/original/20260207/zebras-real.jpg
 🐒|Babbuino|gruppo|/assets/images/original/20260207/baboons.jpg
-🦌|Kudu|1|/assets/images/original/20260208/kudu-real.jpg
+🦌|Kudu|1|/assets/images/original/20260207/08-kudu.jpg
 🦡|Tasso del miele|1|/assets/images/pixar/20260207/honey-badger-enhanced-pixar.png
-🦌|Impala|branco maschi|
+🦌|Impala|branco maschi|/assets/images/original/20260208/male-impala-lake-real.jpg|Pilanesberg
+🐺|Sciacallo|2|/assets/images/original/20260208/05b-sciacallo.jpg|Pilanesberg
+🦌|Tsessebe|1|/assets/images/original/20260208/tsessebe-antelopes-real.jpg|Pilanesberg
+🦤|Kori Bustard|1|/assets/images/pixar/20260208/2026-02-08-kori-birds-pixar-v2.png|Pilanesberg
+🐒|Vervet Monkey|1|/assets/images/original/20260210/baby_vervet_monkey.jpg|Sudafrica
+🐘|Elefante|1 lontano|/assets/images/original/20260208/2026-02-09-elephant-by-water.jpg|Pilanesberg
 🦃|Faraona|6|
-🐺|Sciacallo|2|
 🦌|Red Hartebeest|1|
-🦌|Tsessebe|1|
-🦤|Kori Bustard|1|
-🐒|Vervet Monkey|1|
-🐘|Elefante|1 lontano|
 {% endcapture %}
 {% include sightings.html items=sightings title="🔭 Riepilogo Avvistamenti di Oggi" %}

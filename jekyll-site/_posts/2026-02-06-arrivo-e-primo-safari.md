@@ -6,7 +6,7 @@ date: 2026-02-06 10:30:00 +0200
 categories: diario
 thumbnail-img: /assets/images/pixar/20260206/07-bimbi-rinoceronti-jeep-pixar.png
 cover-img: /assets/images/pixar/20260206/07-bimbi-rinoceronti-jeep-pixar.png
-page-status: PENDING
+page-status: REVIEWED
 ---
 
 {% include audio_story.html it="/assets/audio/2026/02/06/racconto-it.mp3" en="/assets/audio/2026/02/06/story-en.mp3" %}
@@ -74,11 +74,11 @@ E quando ormai scende il buio, prima di rientrare al lodge per una splendida cen
 🦓|Zebra|5|/assets/images/original/20260206/zebra-yesterday.jpg
 🐢|Tartaruga leopardo|2|/assets/images/original/20260206/tortoise.jpg
 🦎|Camaleonte|1|/assets/images/original/20260206/chameleon.jpg
-🐃|Gnu (Wildebeest)|1|
-🦌|Kudu|1|
+🐃|Gnu (Wildebeest)|1|/assets/images/original/20260208/2026-02-09-gnu-wildebeest.jpg|Pilanesberg
+🦌|Kudu|1|/assets/images/original/20260207/08-kudu.jpg|Pilanesberg
+🦌|Impala|branco maschi|/assets/images/original/20260208/male-impala-lake-real.jpg|Pilanesberg
+🦌|Antilopi|3|/assets/images/original/20260208/tsessebe-antelopes-real.jpg|Pilanesberg
 🦌|Steenbok|1|
-🦌|Antilopi|3|
-🦌|Impala|branco maschi|
 🐇|Lepre africana|4|
 🦃|Faraona|1|
 {% endcapture %}

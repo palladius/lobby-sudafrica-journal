@@ -1,7 +1,7 @@
 ---
 layout: post
 title_emoji: "🚙 "
-title: "🚙 Diario di Viaggio - 10Feb: l'ultimo safari e la partenza verso la valle degli asini"
+title: "🚙 Mar 10Feb: L'Ultimo Safari e la Valle degli Asini"
 date: 2026-02-10 05:00:00 +0200
 categories: diario
 cover-img: /assets/images/pixar/20260210/lions_nuzzling_pixar_style_20260210.png
@@ -9,9 +9,11 @@ thumbnail-img: /assets/images/original/20260210/2026-02-25-18-36-57-kids-and-don
 page-status: PENDING
 ---
 
+{% include audio_story.html it="/assets/audio/2026/02/10/racconto-it.mp3" en="/assets/audio/2026/02/10/story-en.mp3" %}
+
 ## 🐾 Incontro Notturno con un Bushbaby
 
-**Ore 05:06, Kapama River Lodge**
+**Ore 05:06, Kwa Maritane Bush Lodge**
 
 Proprio mentre ci stavamo dirigendo verso la reception per l'ultimo safari del nostro viaggio, abbiamo fatto un incontro inaspettato. Arrampicato su un albero, un piccolo esserino con due occhi giganti ci osservava: un **Galagone del Senegal**, meglio conosciuto come **Bushbaby** (_Galago moholi_).
 
@@ -120,3 +122,29 @@ La giornata si conclude in bellezza e in modo molto italiano. Dopo tanti giorni 
 La serata si conclude con una passeggiata digestiva, durante la quale i bambini fanno amicizia con un simpatico asinello, chiudendo in dolcezza una giornata piena di emozioni e avventure.
 
 {% include captionizer.html original="/assets/images/original/20260210/2026-02-25-18-36-57-kids-and-donkey.jpg" pixar="/assets/images/pixar/20260210/2026-02-25-18-37-08-kids-and-donkey-pixar.png" caption="Ale, Sebi e l'Asinello" %}
+
+---
+
+{% capture sightings %}
+👁️|Galagone (Bushbaby)|1|/assets/images/original/20260210/01-bushbaby-albero.jpg
+🦁|Leoni|8 (branco)|/assets/images/original/20260210/lions_nuzzling.jpg
+🐘|Elefanti|~30 (branco)|/assets/images/original/20260210/04-elefanti-strada.jpg
+🦒|Giraffe|5|/assets/images/original/20260210/giraffes_and_zebras.jpg
+🦓|Zebre (+ puledro)|20+|/assets/images/original/20260210/zebra_and_foal.jpg
+🦤|Struzzo|1|/assets/images/original/20260210/ostrich.jpg
+🐒|Cercopiteco (Vervet)|cucciolo|/assets/images/original/20260210/baby_vervet_monkey.jpg
+🫏|Asinelli|fattoria|/assets/images/original/20260210/piebald_donkey.jpg
+🐐|Caprette|insaziabili!|/assets/images/original/20260210/ale_cuddling_goat.jpg
+🦙|Lama|pascolo|/assets/images/original/20260210/llamas_in_pasture.jpg
+🦛|Ippopotamo|1|/assets/images/original/20260207/06-ippopotamo-sbadiglio.jpg|Pilanesberg
+🐢|Tartaruga leopardo|1|/assets/images/original/20260206/tortoise.jpg|Pilanesberg
+🐃|Gnu (Wildebeest)|2|/assets/images/original/20260208/2026-02-09-gnu-wildebeest.jpg|Pilanesberg
+🦏|Rinoceronte nero|2 (rari!)|
+🐍|Cobra dal muso a scudo|1|
+🐊|Coccodrillo|2|
+🐗|Facoceri|gruppo|
+🐂|Bovino Nguni|1|
+🦌|Waterbuck|1|
+🐿️|Scoiattolo di terra|1|
+{% endcapture %}
+{% include sightings.html items=sightings title="🔭 Riepilogo Avvistamenti tra Pilanesberg e Donkey Dairy" %}

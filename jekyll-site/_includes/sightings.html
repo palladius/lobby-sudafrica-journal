@@ -1,62 +1,184 @@
 {% comment %}
-  Compact "sightings" grid: small round thumbnails + emoji + name + count badge.
+  Rich "sightings" showcase:
+  - Items WITH an image render as large 4:3 photo cards (clickable to full photo)
+  - Items WITHOUT an image render in a compact notebook pill strip underneath (no empty giant emoji boxes!)
   Usage:
     {% capture sightings %}
     🐘|Elefante|branco|/assets/images/original/20260208/riccardo-elephant-selfie-real.jpg
+    🦌|Kudu|1|/assets/images/original/20260207/08-kudu.jpg|Pilanesberg
     🦃|Faraona|6|
     {% endcapture %}
     {% include sightings.html items=sightings title="Avvistamenti di oggi" %}
-  Format per line: emoji|name|count|image (image optional).
+  Format per line: emoji|name|count|image|optional_badge
 {% endcomment %}
 <style>
-  .sightings-wrap { margin: 1.5rem 0 2rem 0; }
-  .sightings-title { font-size: 1.1rem; font-weight: 700; margin: 0 0 .8rem 0; }
+  .sightings-wrap { margin: 1.75rem 0 2.25rem 0; }
+  .sightings-title { font-size: 1.2rem; font-weight: 700; margin: 0 0 1rem 0; }
   .sightings-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(118px, 1fr));
-    gap: 10px;
+    grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+    gap: 14px;
   }
   .sighting-card {
-    display: flex; flex-direction: column; align-items: center; text-align: center;
-    padding: 10px 6px 8px; border-radius: 14px;
+    display: flex; flex-direction: column; align-items: stretch; text-align: center;
+    padding: 8px 8px 12px; border-radius: 14px;
     background: linear-gradient(180deg, #fffaf0 0%, #f4efe2 100%);
-    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-    transition: transform .15s ease;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.09);
+    border: 1px solid rgba(107, 142, 35, 0.14);
+    transition: transform .18s ease, box-shadow .18s ease;
     text-decoration: none !important; color: inherit !important;
   }
-  .sighting-card:hover { transform: translateY(-2px) scale(1.03); }
+  .sighting-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+  }
+  .sighting-thumb-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #e9e2d0;
+    margin-bottom: 9px;
+    box-shadow: inset 0 0 0 1px rgba(0,0,0,0.06);
+  }
   .sighting-thumb {
-    width: 64px; height: 64px; border-radius: 50%; object-fit: cover;
-    border: 3px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,0.18); margin-bottom: 6px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .25s ease;
   }
-  .sighting-emoji-big {
-    width: 64px; height: 64px; border-radius: 50%; margin-bottom: 6px;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 2rem; background: #fff; box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+  .sighting-card:hover .sighting-thumb {
+    transform: scale(1.05);
   }
-  .sighting-name { font-size: .85rem; font-weight: 600; line-height: 1.15; }
+  .sighting-note-badge {
+    position: absolute;
+    bottom: 6px;
+    right: 6px;
+    font-size: 0.65rem;
+    font-weight: 600;
+    color: #fff;
+    background: rgba(25, 30, 20, 0.68);
+    backdrop-filter: blur(3px);
+    padding: 2px 7px;
+    border-radius: 999px;
+    line-height: 1.3;
+  }
+  .sighting-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 0 4px;
+  }
+  .sighting-name { font-size: .95rem; font-weight: 700; line-height: 1.2; color: #2d2a24; }
   .sighting-count {
-    margin-top: 4px; font-size: .72rem; font-weight: 700; color: #fff;
-    background: #6b8e23; border-radius: 999px; padding: 1px 8px;
+    font-size: .76rem; font-weight: 700; color: #fff;
+    background: #5c7f1e; border-radius: 999px; padding: 2px 10px;
+  }
+  .sightings-notes-box {
+    margin-top: 14px;
+    padding: 11px 14px;
+    border-radius: 12px;
+    background: #faf6ec;
+    border: 1px dashed #d8ceb8;
+  }
+  .sightings-notes-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #7a6f5a;
+    margin-bottom: 8px;
+  }
+  .sightings-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .sighting-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #fff;
+    border: 1px solid #e5dcc8;
+    border-radius: 999px;
+    padding: 4px 11px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #3a352c;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+  .sighting-pill-count {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #fff;
+    background: #7b9645;
+    border-radius: 999px;
+    padding: 1px 7px;
+  }
+  @media (max-width: 576px) {
+    .sightings-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
   }
 </style>
+{% assign lines = include.items | strip | newline_to_br | split: "<br />" %}
+{% assign has_photos = false %}
+{% assign has_notes = false %}
+{% for line in lines %}
+  {% assign l = line | strip %}
+  {% if l == "" %}{% continue %}{% endif %}
+  {% assign f = l | split: "|" %}
+  {% assign img = f[3] | strip %}
+  {% if img != "" %}{% assign has_photos = true %}{% else %}{% assign has_notes = true %}{% endif %}
+{% endfor %}
+
 <div class="sightings-wrap">
   {% if include.title %}<div class="sightings-title">{{ include.title }}</div>{% endif %}
+
+  {% if has_photos %}
   <div class="sightings-grid">
-  {% assign lines = include.items | strip | newline_to_br | split: "<br />" %}
   {% for line in lines %}
     {% assign l = line | strip %}
     {% if l == "" %}{% continue %}{% endif %}
     {% assign f = l | split: "|" %}
-    {% assign emoji = f[0] | strip %}{% assign name = f[1] | strip %}{% assign count = f[2] | strip %}{% assign img = f[3] | strip %}
-    {% if img != "" %}<a class="sighting-card" href="{{ img }}">
-      <img class="sighting-thumb" src="{{ img }}" alt="{{ name }}" loading="lazy">
-    {% else %}<div class="sighting-card">
-      <div class="sighting-emoji-big">{{ emoji }}</div>
+    {% assign emoji = f[0] | strip %}{% assign name = f[1] | strip %}{% assign count = f[2] | strip %}{% assign img = f[3] | strip %}{% assign note = f[4] | strip %}
+    {% if img != "" %}
+    <a class="sighting-card" href="{{ img }}" target="_blank" rel="noopener">
+      <div class="sighting-thumb-wrap">
+        <img class="sighting-thumb" src="{{ img }}" alt="{{ name }}" loading="lazy">
+        {% if note != "" %}<span class="sighting-note-badge">📷 {{ note }}</span>{% endif %}
+      </div>
+      <div class="sighting-body">
+        <div class="sighting-name">{{ emoji }} {{ name }}</div>
+        {% if count != "" %}<div class="sighting-count">{{ count }}</div>{% endif %}
+      </div>
+    </a>
     {% endif %}
-      <div class="sighting-name">{% if img != "" %}{{ emoji }} {% endif %}{{ name }}</div>
-      {% if count != "" %}<div class="sighting-count">{{ count }}</div>{% endif %}
-    {% if img != "" %}</a>{% else %}</div>{% endif %}
   {% endfor %}
   </div>
+  {% endif %}
+
+  {% if has_notes %}
+  <div class="sightings-notes-box">
+    <div class="sightings-notes-label">📝 Annotati sul taccuino (senza scatto):</div>
+    <div class="sightings-pills">
+    {% for line in lines %}
+      {% assign l = line | strip %}
+      {% if l == "" %}{% continue %}{% endif %}
+      {% assign f = l | split: "|" %}
+      {% assign emoji = f[0] | strip %}{% assign name = f[1] | strip %}{% assign count = f[2] | strip %}{% assign img = f[3] | strip %}
+      {% if img == "" %}
+      <span class="sighting-pill">
+        <span>{{ emoji }} {{ name }}</span>
+        {% if count != "" %}<span class="sighting-pill-count">{{ count }}</span>{% endif %}
+      </span>
+      {% endif %}
+    {% endfor %}
+    </div>
+  </div>
+  {% endif %}
 </div>

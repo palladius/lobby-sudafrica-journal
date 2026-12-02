@@ -34,12 +34,13 @@ layout: base
       <div class="day-navigator">
         <!-- Previous Day Card -->
         {% if page.previous.url %}
-        <div class="nav-card prev-card" {% if page.previous.cover-img %}style="background-image: url('{{ page.previous.cover-img | relative_url }}');"{% endif %}>
+        {% assign prev_img = page.previous.cover-img | default: page.previous.thumbnail-img %}
+        <div class="nav-card prev-card" {% if prev_img %}style="background-image: url('{{ prev_img | relative_url }}');"{% endif %}>
           <a href="{{ page.previous.url | relative_url }}" class="nav-card-link">
             <div class="nav-card-overlay"></div>
             <div class="nav-card-content">
               <div class="nav-icon">&larr; Giorno Precedente</div>
-              <h2>{{ page.previous.title | strip_html | truncatewords: 8 }}</h2>
+              <h2>{{ page.previous.title | strip_html | truncatewords: 12 }}</h2>
             </div>
           </a>
         </div>
@@ -49,12 +50,13 @@ layout: base
 
         <!-- Next Day Card -->
         {% if page.next.url %}
-        <div class="nav-card next-card" {% if page.next.cover-img %}style="background-image: url('{{ page.next.cover-img | relative_url }}');"{% endif %}>
+        {% assign next_img = page.next.cover-img | default: page.next.thumbnail-img %}
+        <div class="nav-card next-card" {% if next_img %}style="background-image: url('{{ next_img | relative_url }}');"{% endif %}>
           <a href="{{ page.next.url | relative_url }}" class="nav-card-link">
             <div class="nav-card-overlay"></div>
             <div class="nav-card-content">
               <div class="nav-icon">Giorno Successivo &rarr;</div>
-              <h2>{{ page.next.title | strip_html | truncatewords: 8 }}</h2>
+              <h2>{{ page.next.title | strip_html | truncatewords: 12 }}</h2>
             </div>
           </a>
         </div>
@@ -181,25 +183,45 @@ layout: base
         {% include social-share.html %}
       {% endif %}
 
+      <!-- 🧭 Bottom Day Navigator (Photo + Title Cards) -->
+      <div class="day-navigator day-navigator-bottom" style="margin-top: 2.2rem;">
+        {% if page.previous.url %}
+        {% assign prev_img = page.previous.cover-img | default: page.previous.thumbnail-img %}
+        <div class="nav-card prev-card" {% if prev_img %}style="background-image: url('{{ prev_img | relative_url }}');"{% endif %}>
+          <a href="{{ page.previous.url | relative_url }}" class="nav-card-link">
+            <div class="nav-card-overlay"></div>
+            <div class="nav-card-content">
+              <div class="nav-icon">&larr; Giorno Precedente</div>
+              <h2>{{ page.previous.title | strip_html | truncatewords: 12 }}</h2>
+            </div>
+          </a>
+        </div>
+        {% else %}
+        <div class="nav-card empty-card"></div>
+        {% endif %}
+
+        {% if page.next.url %}
+        {% assign next_img = page.next.cover-img | default: page.next.thumbnail-img %}
+        <div class="nav-card next-card" {% if next_img %}style="background-image: url('{{ next_img | relative_url }}');"{% endif %}>
+          <a href="{{ page.next.url | relative_url }}" class="nav-card-link">
+            <div class="nav-card-overlay"></div>
+            <div class="nav-card-content">
+              <div class="nav-icon">Giorno Successivo &rarr;</div>
+              <h2>{{ page.next.title | strip_html | truncatewords: 12 }}</h2>
+            </div>
+          </a>
+        </div>
+        {% else %}
+        <div class="nav-card empty-card"></div>
+        {% endif %}
+      </div>
+
       <!-- 🏠 Back to Diary (bottom navigation) -->
       <div class="diary-back-bottom">
         <a href="{{ '/diario/' | relative_url }}" class="btn-back-diary">
           ← 📖 Torna al Diario
         </a>
       </div>
-
-      <ul class="pagination blog-pager">
-        {% if page.previous.url %}
-        <li class="page-item previous">
-          <a class="page-link" href="{{ page.previous.url | relative_url }}" data-toggle="tooltip" data-placement="top" title="{{page.previous.title | strip_html | xml_escape}}">&larr; Previous Post</a>
-        </li>
-        {% endif %}
-        {% if page.next.url %}
-        <li class="page-item next">
-          <a class="page-link" href="{{ page.next.url | relative_url }}" data-toggle="tooltip" data-placement="top" title="{{page.next.title | strip_html | xml_escape}}">Next Post &rarr;</a>
-        </li>
-        {% endif %}
-      </ul>
       {% include comments.html %}
     </div>
   </div>
