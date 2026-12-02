@@ -2,541 +2,576 @@
   "version": 2,
   "date": "2026-02-09",
   "post": "2026-02-09-sun-city-valley-of-waves.md",
-  "slidesCount": 29,
+  "slidesCount": 31,
   "tracks": {
     "it": {
-      "duration": 134.75,
+      "duration": 136.31,
       "srt": "/assets/audio/2026/02/09/racconto-it.srt",
       "slides": [
         {
           "start": 0.0,
           "slide": 0,
-          "note": "Mamma babbuino fuori dall'hotel"
+          "note": "Mamma babbuino con il suo cucciolo fuori dall'hotel"
         },
         {
-          "start": 13.74,
+          "start": 13.33,
           "slide": 1,
-          "note": "Selfie di famiglia a colazione"
+          "note": "Selfie di famiglia a colazione al Kwa Maritane"
         },
         {
-          "start": 17.57,
+          "start": 17.0,
           "slide": 2,
           "note": "Ale inaugura la colazione dei Waffle Brothers"
         },
         {
-          "start": 23.89,
+          "start": 20.3,
           "slide": 3,
-          "note": "Seby addenta felice il suo waffle"
+          "note": "Seby addenta felice il suo waffle con panna e cioccolato"
         },
         {
-          "start": 27.72,
+          "start": 25.74,
           "slide": 4,
           "note": "Seby di corsa nei vialetti del resort"
         },
         {
-          "start": 31.5,
+          "start": 29.5,
           "slide": 5,
-          "note": "Seby esplora il giardino del resort"
+          "note": "Seby esplora il paradiso verde del Kwa Maritane"
         },
         {
-          "start": 36.01,
+          "start": 33.85,
           "slide": 6,
-          "note": "Incontro ravvicinato con lo gnu blu"
+          "note": "Incontro ravvicinato con uno gnu blu"
         },
         {
-          "start": 40.31,
+          "start": 38.44,
           "slide": 7,
           "note": "In attesa della navetta per Sun City"
         },
         {
-          "start": 44.5,
+          "start": 42.0,
           "slide": 8,
-          "note": "Sulle scale mobili verso Valley of Waves"
+          "note": "Sulle scale mobili all'ingresso di Valley of Waves"
         },
         {
-          "start": 48.71,
+          "start": 46.41,
           "slide": 9,
           "note": "Colpo d'occhio sulla laguna artificiale"
         },
         {
-          "start": 52.0,
+          "start": 48.8,
           "slide": 10,
-          "note": "Portali in legno e pietra della Città Perduta"
+          "note": "Gli imponenti portali della Città Perduta"
         },
         {
-          "start": 55.0,
+          "start": 51.41,
           "slide": 11,
           "note": "Selfie di famiglia in acqua a Valley of Waves"
         },
         {
-          "start": 58.39,
+          "start": 55.58,
           "slide": 12,
-          "note": "Ponte degli Elefanti del Palace of the Lost City"
+          "note": "In posa sul grandioso Ponte degli Elefanti"
         },
         {
-          "start": 63.65,
+          "start": 60.51,
           "slide": 13,
-          "note": "Pausa pranzo nella food court stile giungla"
+          "note": "Ale e Seby affacciati sulla prospettiva monumentale"
         },
         {
-          "start": 67.79,
+          "start": 64.61,
           "slide": 14,
-          "note": "Cartello d'ingresso a The Maze"
+          "note": "Pausa pranzo sotto il soffitto stile giungla"
         },
         {
-          "start": 71.51,
+          "start": 68.89,
           "slide": 15,
+          "note": "Ale e Seby attraversano il lungo ponte sospeso"
+        },
+        {
+          "start": 76.51,
+          "slide": 16,
+          "note": "Il cartello ufficiale all'ingresso di The Maze"
+        },
+        {
+          "start": 79.0,
+          "slide": 17,
           "note": "Alla conquista dei corridoi di pietra del labirinto"
         },
         {
-          "start": 75.5,
-          "slide": 16,
+          "start": 81.5,
+          "slide": 18,
           "note": "Gelato Cadbury meritatissimo"
         },
         {
-          "start": 78.5,
-          "slide": 17,
-          "note": "Relax alla Monkey Fountain"
+          "start": 84.0,
+          "slide": 19,
+          "note": "Relax pomeridiano alla Monkey Fountain"
         },
         {
-          "start": 81.63,
-          "slide": 18,
+          "start": 86.88,
+          "slide": 20,
           "note": "Mappa alla mano per il safari serale"
         },
         {
-          "start": 86.0,
-          "slide": 19,
-          "note": "Cartello del Bakubung Gate"
-        },
-        {
-          "start": 91.81,
-          "slide": 20,
-          "note": "Sbadiglio di un ippopotamo alla Kubu Dam"
-        },
-        {
-          "start": 95.0,
+          "start": 89.83,
           "slide": 21,
-          "note": "Ippopotami immersi nelle acque della diga"
+          "note": "Il cartello del Bakubung Gate"
         },
         {
-          "start": 98.93,
+          "start": 95.93,
           "slide": 22,
-          "note": "Maestoso elefante nel pomeriggio"
+          "note": "Sbadiglio spettacolare di un ippopotamo"
         },
         {
-          "start": 102.5,
+          "start": 100.32,
           "slide": 23,
-          "note": "Elefante solitario vicino all'acqua"
+          "note": "Gli ippopotami immersi nelle acque della diga"
         },
         {
-          "start": 106.48,
+          "start": 103.4,
           "slide": 24,
-          "note": "Giraffa nell'erba dorata"
+          "note": "Un maestoso elefante compare subito dopo gli ippopotami"
         },
         {
-          "start": 114.54,
+          "start": 106.3,
           "slide": 25,
-          "note": "Primo piano della giraffa che bruca"
+          "note": "L'elefante solitario cammina placido vicino all'acqua"
         },
         {
-          "start": 117.6,
+          "start": 109.53,
           "slide": 26,
-          "note": "Manguste snelle sfrecciano sulla discesa"
+          "note": "Una delle due giraffe scovate da Ale nell'erba dorata"
         },
         {
-          "start": 122.02,
+          "start": 118.0,
           "slide": 27,
+          "note": "Primo piano della giraffa che bruca le foglie"
+        },
+        {
+          "start": 121.0,
+          "slide": 28,
+          "note": "Due manguste snelle sfrecciano sulla discesa"
+        },
+        {
+          "start": 123.92,
+          "slide": 29,
           "note": "Ultima splendida cena di famiglia al Kwa Maritane"
         },
         {
-          "start": 127.5,
-          "slide": 28,
-          "note": "Relax sul tablet prima della sveglia alle 5:00"
+          "start": 129.97,
+          "slide": 30,
+          "note": "Dieci minuti di meritato relax davanti al tablet"
         }
       ],
       "subtitles": [
         {
           "start": 0.0,
-          "end": 4.47,
+          "end": 2.59,
           "text": "Lunedì 9 febbraio 2026."
         },
         {
-          "start": 4.8,
-          "end": 12.87,
+          "start": 3.71,
+          "end": 12.37,
           "text": "Dopo una notte un po' insonne, la giornata al Kwa Maritane inizia alle 7:30 con un incontro tenerissimo fuori dall'hotel: mamma babbuino col suo piccolo aggrappato."
         },
         {
-          "start": 13.74,
-          "end": 17.36,
-          "text": "Poi tutti a tavola per un allegro selfie di famiglia a colazione,"
+          "start": 13.33,
+          "end": 19.86,
+          "text": "Poi tutti a tavola per un allegro selfie di famiglia a colazione, dove Ale e Seby diventano ufficialmente i fratelli del waffle."
         },
         {
-          "start": 17.57,
-          "end": 23.69,
-          "text": "dove Ale e Seby diventano ufficialmente i \"fratelli del waffle\". Ale sorride davanti al piatto"
+          "start": 20.3,
+          "end": 25.13,
+          "text": "Ale sorride davanti al piatto e Seby addenta felice il suo waffle con panna e cioccolato."
         },
         {
-          "start": 23.89,
-          "end": 27.15,
-          "text": "e Seby addenta felice il suo waffle con panna e cioccolato."
+          "start": 25.74,
+          "end": 33.52,
+          "text": "Dopo colazione, Seby corre a perder fiato nei vialetti per raggiungere Papino ed esplora i giardini tropicali del resort con la piscina sullo sfondo,"
         },
         {
-          "start": 27.72,
-          "end": 35.59,
-          "text": "Dopo colazione, Seby corre a perdifiato nei vialetti per raggiungere Papino ed esplora i giardini tropicali del resort con la piscina sullo sfondo,"
-        },
-        {
-          "start": 36.01,
-          "end": 39.6,
+          "start": 33.85,
+          "end": 37.77,
           "text": "finché uno gnu blu ci attraversa il sentiero a pochi passi."
         },
         {
-          "start": 40.31,
-          "end": 48.25,
+          "start": 38.44,
+          "end": 45.66,
           "text": "Alle 9:30 aspettiamo carichi d'entusiasmo la navetta per Sun City e scendiamo le scale mobili verso l'ingresso di Valley of Waves."
         },
         {
-          "start": 48.71,
-          "end": 57.81,
-          "text": "Dall'alto ammiriamo la grande laguna delle onde e gli imponenti portali della città perduta, prima di tuffarci finalmente tutti insieme nell'acqua turchese."
+          "start": 46.41,
+          "end": 51.15,
+          "text": "Dall'alto ammiriamo la grande laguna delle onde e gli imponenti portali della città perduta,"
         },
         {
-          "start": 58.39,
-          "end": 63.45,
-          "text": "A mezzogiorno posiamo sul maestoso Ponte degli Elefanti davanti al Palace of the Lost City"
+          "start": 51.41,
+          "end": 54.83,
+          "text": "prima di tuffarci finalmente tutti insieme nell'acqua turchese."
         },
         {
-          "start": 63.65,
-          "end": 67.15,
+          "start": 55.58,
+          "end": 60.29,
+          "text": "A mezzogiorno posiamo sul maestoso ponte degli elefanti davanti al Palace of the Lost City,"
+        },
+        {
+          "start": 60.51,
+          "end": 64.36,
+          "text": "con Ale e Seby affacciati sulla lunga prospettiva di statue d'elefante,"
+        },
+        {
+          "start": 64.61,
+          "end": 68.19,
           "text": "e poi facciamo tappa sotto il soffitto stile giungla della food court."
         },
         {
-          "start": 67.79,
-          "end": 71.11,
-          "text": "Nel pomeriggio affrontiamo il celebre Maze of the Lost City."
+          "start": 68.89,
+          "end": 76.23,
+          "text": "Nel pomeriggio attraversiamo il lungo ponte sospeso di bambù e corde sopra la giungla per affrontare il celebre Maze of the Lost City."
         },
         {
-          "start": 71.51,
-          "end": 80.96,
-          "text": "Superato il cartello d'ingresso, ci avventuriamo tra i muri di pietra del labirinto, festeggiando la vittoria con un meritato gelato Cadbury e una sosta rilassante davanti alla Monkey Fountain."
+          "start": 76.51,
+          "end": 86.18,
+          "text": "Superato il cartello d'ingresso ci avventuriamo tra i muri di pietra del labirinto, festeggiando la vittoria con un meritato gelato Cadbury e una sosta rilassante davanti alla Monkey Fountain."
         },
         {
-          "start": 81.63,
-          "end": 82.9,
-          "text": "Usciti da Sun City,"
+          "start": 86.88,
+          "end": 89.64,
+          "text": "Usciti da Sun City, mappa del parco alla mano,"
         },
         {
-          "start": 83.09,
-          "end": 90.98,
-          "text": "mappa del parco alla mano, rientriamo nel Pilanesberg passando dal cartello del Bakubung Gate per un safari serale di un'ora."
+          "start": 89.83,
+          "end": 95.66,
+          "text": "rientriamo nel Pilanesberg passando dal cartello del Bakubung Gate per un safari serale di un'ora."
         },
         {
-          "start": 91.81,
-          "end": 98.09,
-          "text": "Alla Kubu Dam ci accoglie lo sbadiglio di un ippopotamo, seguito da altri tre ippopotami immersi nella diga."
+          "start": 95.93,
+          "end": 100.11,
+          "text": "Alla Kubu Dam ci accoglie lo sbadiglio colossale di un ippopotamo,"
         },
         {
-          "start": 98.93,
-          "end": 105.67,
+          "start": 100.32,
+          "end": 102.77,
+          "text": "seguito da altri tre ippopotami immersi nella diga."
+        },
+        {
+          "start": 103.4,
+          "end": 109.32,
           "text": "Poco più avanti incontriamo un maestoso elefante nel sole del tardo pomeriggio che cammina placido vicino all'acqua."
         },
         {
-          "start": 106.48,
-          "end": 111.4,
+          "start": 109.53,
+          "end": 114.35,
           "text": "Poi l'occhio di falco di Ale avvista un rinoceronte e due splendide giraffe tra gli alberi."
         },
         {
-          "start": 112.16,
-          "end": 114.24,
-          "text": "Ne ammiriamo una intera nell'erba dorata"
+          "start": 114.59,
+          "end": 123.21,
+          "text": "Ne ammiriamo una intera nell'erba dorata e poi in primo piano mentre bruca le foglie al tramonto, prima che due rapide manguste snelle attraversino la discesa di Noga."
         },
         {
-          "start": 114.54,
-          "end": 117.28,
-          "text": "e poi in primo piano mentre broca le foglie al tramonto,"
+          "start": 123.92,
+          "end": 129.97,
+          "text": "La giornata si chiude in bellezza con la nostra ultima cena di famiglia al Kwa Maritane a base di ottimi calamari alla griglia"
         },
         {
-          "start": 117.6,
-          "end": 121.36,
-          "text": "prima che due rapide manguste snelle attraversino la discesa di Noga."
-        },
-        {
-          "start": 122.02,
-          "end": 126.63,
-          "text": "La giornata si chiude in bellezza con la nostra ultima cena di famiglia al Kwa Maritane,"
-        },
-        {
-          "start": 126.82,
-          "end": 134.47,
-          "text": "a base di ottimi calamari alla griglia e 10 minuti di meritato film sul tablet per Ale e Seby prima della sveglia alle 5:00 di domani."
+          "start": 129.97,
+          "end": 136.02,
+          "text": "e 10 minuti di meritato film sul tablet per Ale e Seby prima della sveglia alle 5:00 di domani."
         }
       ]
     },
     "en": {
-      "duration": 124.84,
+      "duration": 130.66,
       "srt": "/assets/audio/2026/02/09/story-en.srt",
       "slides": [
         {
           "start": 0.0,
           "slide": 0,
-          "note": "Mother baboon and baby outside Kwa Maritane."
+          "note": "Mother baboon with baby outside hotel"
         },
         {
-          "start": 11.14,
+          "start": 11.1,
           "slide": 1,
-          "note": "Family breakfast selfie at Kwa Maritane."
+          "note": "Family breakfast selfie"
         },
         {
-          "start": 15.0,
+          "start": 16.64,
           "slide": 2,
-          "note": "Ale grinning over his plate as Waffle Brother."
+          "note": "Ale grinning over his waffle plate"
         },
         {
-          "start": 21.0,
+          "start": 20.28,
           "slide": 3,
-          "note": "Seby taking a bite of whipped cream waffle."
+          "note": "Seby biting into waffle with whipped cream"
         },
         {
-          "start": 25.66,
+          "start": 25.75,
           "slide": 4,
-          "note": "Seby sprinting down resort path."
+          "note": "Seby sprinting down resort path"
         },
         {
-          "start": 28.5,
+          "start": 32.14,
           "slide": 5,
-          "note": "Seby exploring lush resort gardens."
+          "note": "Seby exploring lush resort gardens"
         },
         {
-          "start": 31.45,
+          "start": 36.87,
           "slide": 6,
-          "note": "Blue wildebeest crossing the walkway."
+          "note": "Blue wildebeest crossing path"
         },
         {
-          "start": 36.1,
+          "start": 40.57,
           "slide": 7,
-          "note": "Waiting at shuttle stop for Sun City."
+          "note": "Waiting at shuttle stop for Sun City"
         },
         {
-          "start": 39.5,
+          "start": 43.89,
           "slide": 8,
-          "note": "Riding escalators at Valley of Waves entrance."
+          "note": "Riding escalators at Valley of Waves"
         },
         {
-          "start": 43.47,
+          "start": 47.0,
           "slide": 9,
-          "note": "Overlook of turquoise Wave Lagoon."
+          "note": "Overlook of turquoise wave lagoon"
         },
         {
-          "start": 46.5,
+          "start": 49.5,
           "slide": 10,
-          "note": "Giant Lost City gates."
+          "note": "Giant Lost City gates"
         },
         {
-          "start": 49.0,
+          "start": 52.38,
           "slide": 11,
-          "note": "Family selfie in the water at Valley of Waves."
+          "note": "Family selfie in Valley of Waves pool"
         },
         {
-          "start": 53.16,
+          "start": 61.36,
           "slide": 12,
-          "note": "Posing on Elephant Bridge."
+          "note": "Posing on Elephant Bridge"
         },
         {
-          "start": 57.5,
+          "start": 64.57,
           "slide": 13,
-          "note": "Lunch pause beneath jungle ceiling food court."
+          "note": "Ale and Seby on Elephant Bridge"
         },
         {
-          "start": 61.72,
+          "start": 68.5,
           "slide": 14,
-          "note": "Official sign of Maze of the Lost City."
+          "note": "Lunch pause under jungle ceiling food court"
         },
         {
-          "start": 65.49,
+          "start": 72.61,
           "slide": 15,
-          "note": "Navigating stone walls of the maze."
+          "note": "Crossing bamboo suspension bridge"
         },
         {
-          "start": 69.5,
+          "start": 77.0,
           "slide": 16,
-          "note": "Cadbury ice cream reward after the maze."
+          "note": "The Maze official entrance sign"
         },
         {
-          "start": 72.0,
+          "start": 80.0,
           "slide": 17,
-          "note": "Break by the Monkey Fountain."
+          "note": "Exploring stone corridors of the Maze"
         },
         {
-          "start": 74.59,
+          "start": 83.5,
           "slide": 18,
-          "note": "Park map in hand heading back."
+          "note": "Cadbury ice cream reward"
         },
         {
-          "start": 78.0,
+          "start": 87.0,
           "slide": 19,
-          "note": "Bakubung Gate sign at sunset safari."
+          "note": "Relaxing at Monkey Fountain"
         },
         {
-          "start": 83.13,
+          "start": 90.41,
           "slide": 20,
-          "note": "Yawning hippo at Kubu Dam."
+          "note": "Park map in hand"
         },
         {
-          "start": 87.08,
+          "start": 94.0,
           "slide": 21,
-          "note": "Hippos soaking in dam water."
+          "note": "Bakubung Gate sign"
         },
         {
-          "start": 89.99,
+          "start": 97.11,
           "slide": 22,
-          "note": "Afternoon elephant appearing near water."
+          "note": "Yawning hippo at Kubu Dam"
         },
         {
-          "start": 92.5,
+          "start": 100.0,
           "slide": 23,
-          "note": "Elephant walking along shoreline."
+          "note": "Hippos soaking in dam"
         },
         {
-          "start": 95.34,
+          "start": 102.6,
           "slide": 24,
-          "note": "Giraffe wide shot in golden grass."
+          "note": "Afternoon elephant appears"
         },
         {
-          "start": 101.5,
+          "start": 105.0,
           "slide": 25,
-          "note": "Close up of giraffe nibbling acacia leaves."
+          "note": "Elephant strolling along shoreline"
         },
         {
-          "start": 105.64,
+          "start": 109.17,
           "slide": 26,
-          "note": "Slender mongooses crossing road at Noga Hill."
+          "note": "Giraffe in golden grass"
         },
         {
-          "start": 109.47,
+          "start": 115.51,
           "slide": 27,
-          "note": "Final family dinner at Kwa Maritane."
+          "note": "Close-up of giraffe eating acacia leaves"
         },
         {
-          "start": 117.5,
+          "start": 118.5,
           "slide": 28,
-          "note": "Kids watching pirate movie on tablet."
+          "note": "Slender mongooses crossing Noga Hill"
+        },
+        {
+          "start": 123.05,
+          "slide": 29,
+          "note": "Final family dinner at Kwa Maritane"
+        },
+        {
+          "start": 128.22,
+          "slide": 30,
+          "note": "Tablet movie time before bedtime"
         }
       ],
       "subtitles": [
         {
           "start": 0.0,
-          "end": 0.56,
-          "text": "Monday,"
+          "end": 5.14,
+          "text": "Monday, February 9th, 2026."
         },
         {
-          "start": 0.87,
-          "end": 2.91,
-          "text": "February 9th, 2026."
-        },
-        {
-          "start": 3.65,
-          "end": 10.86,
+          "start": 5.52,
+          "end": 10.67,
           "text": "After a slightly sleepless night, morning at Kwa Maritane begins at 7:30 with a sweet surprise outside the hotel: a mother baboon carrying her baby."
         },
         {
-          "start": 11.14,
-          "end": 13.22,
+          "start": 11.1,
+          "end": 13.02,
           "text": "Next comes a cheerful family breakfast selfie,"
         },
         {
-          "start": 13.87,
-          "end": 19.81,
+          "start": 13.77,
+          "end": 16.44,
           "text": "where Ale and Seby officially become the Waffle Brothers."
         },
         {
-          "start": 20.02,
-          "end": 24.9,
-          "text": "Ale grinning over his plate while Seby takes a huge bite of whipped cream and chocolate waffle."
+          "start": 16.64,
+          "end": 19.85,
+          "text": "Ale grinning over his plate,"
         },
         {
-          "start": 25.66,
-          "end": 31.25,
-          "text": "After breakfast, Seby sprints down the path to catch up with Daddy, and explores the lush resort gardens by the pool,"
+          "start": 20.28,
+          "end": 25.04,
+          "text": "while Seby takes a huge bite of whipped cream and chocolate waffle."
         },
         {
-          "start": 31.45,
-          "end": 35.54,
+          "start": 25.75,
+          "end": 31.87,
+          "text": "After breakfast, Seby sprints down the path to catch up with Daddy,"
+        },
+        {
+          "start": 32.14,
+          "end": 36.23,
+          "text": "and explores the lush resort gardens by the pool,"
+        },
+        {
+          "start": 36.87,
+          "end": 40.31,
           "text": "right before a blue wildebeest crosses the walkway just steps ahead of us."
         },
         {
-          "start": 36.1,
-          "end": 43.15,
-          "text": "By 9:30, we wait excitedly at the shuttle stop for Sun City, and ride the escalators down to the Valley of Waves entrance."
+          "start": 40.57,
+          "end": 43.67,
+          "text": "By 9:30, we wait excitedly at the shuttle stop for Sun City,"
         },
         {
-          "start": 43.47,
-          "end": 52.28,
-          "text": "From the overlook, we take in the turquoise Wave Lagoon and the giant Lost City gates, before jumping into the water together for a sunny family selfie."
+          "start": 43.89,
+          "end": 51.82,
+          "text": "and ride the escalators down to the Valley of Waves entrance."
         },
         {
-          "start": 53.16,
-          "end": 61.1,
-          "text": "At noon, we pose on the iconic Elephant Bridge leading to the Palace of the Lost City, then pause beneath the jungle ceiling of the food court."
+          "start": 52.38,
+          "end": 61.11,
+          "text": "From the overlook, we take in the turquoise wave lagoon and the giant Lost City gates before jumping into the water together for a sunny family selfie."
         },
         {
-          "start": 61.72,
-          "end": 65.19,
-          "text": "After lunch, we take on the famous Maze of the Lost City."
+          "start": 61.36,
+          "end": 63.85,
+          "text": "At noon, we pose on the iconic Elephant Bridge leading to the Palace of the Lost City,"
         },
         {
-          "start": 65.49,
-          "end": 74.0,
-          "text": "Passing the official sign, we wind our way through the stone walls, and celebrate our escape with well-earned Cadbury ice creams and a break by the Monkey Fountain."
+          "start": 64.57,
+          "end": 72.31,
+          "text": "with Ale and Seby framed against the grand avenue of stone elephants, then pause beneath the jungle ceiling of the food court."
         },
         {
-          "start": 74.59,
-          "end": 80.42,
-          "text": "Heading back at quarter to six, park map in hand, we re-enter Pilanesberg through the Bakubung Gate sign"
+          "start": 72.61,
+          "end": 81.44,
+          "text": "After lunch, we cross the long bamboo and rope suspension bridge high above the trees to take on the famous Maze of the Lost City."
         },
         {
-          "start": 80.69,
-          "end": 82.76,
-          "text": "for a golden hour safari drive."
+          "start": 82.16,
+          "end": 90.0,
+          "text": "Passing the official sign, we wind our way through the stone walls and celebrate our escape with well-earned Cadbury ice creams and a break by the Monkey Fountain."
         },
         {
-          "start": 83.13,
-          "end": 86.87,
-          "text": "At Kubu Dam, a massive hippo greets us with a giant yawn,"
+          "start": 90.41,
+          "end": 96.77,
+          "text": "Heading back at quarter to six, park map in hand, we re-enter Pilanesberg through the Bakubung Gate sign for a golden hour safari drive."
         },
         {
-          "start": 87.08,
-          "end": 89.44,
-          "text": "joined by three more hippos soaking in the water."
+          "start": 97.11,
+          "end": 102.24,
+          "text": "At Kubu Dam, a massive hippo greets us with a giant yawn, joined by three more hippos soaking in the water."
         },
         {
-          "start": 89.99,
-          "end": 95.05,
+          "start": 102.6,
+          "end": 106.71,
           "text": "Moments later, a majestic afternoon elephant appears and strolls calmly along the shoreline."
         },
         {
-          "start": 95.34,
-          "end": 99.53,
-          "text": "Then, sharp-eyed Ale spots a rhino, plus two giraffes behind the trees,"
+          "start": 106.97,
+          "end": 108.97,
+          "text": "Then, sharp-eyed Ale spots a rhino"
         },
         {
-          "start": 99.88,
-          "end": 105.19,
-          "text": "first framed wide in the golden grass, and then up close, nibbling acacia leaves at sunset,"
+          "start": 109.17,
+          "end": 111.83,
+          "text": "plus two giraffes behind the trees."
         },
         {
-          "start": 105.64,
-          "end": 108.72,
-          "text": "right before two slender mongooses dart across Noga Hill."
+          "start": 112.09,
+          "end": 114.91,
+          "text": "First framed wide in the golden grass,"
         },
         {
-          "start": 109.47,
-          "end": 114.43,
-          "text": "We wrap up an unforgettable day with our final family dinner at Kwa Maritane,"
+          "start": 115.51,
+          "end": 120.52,
+          "text": "and then up close, nibbling acacia leaves at sunset, right before two slender mongooses dart across Noga Hill."
         },
         {
-          "start": 114.65,
-          "end": 124.46,
-          "text": "featuring delicious grilled calamari, followed by 10 well-deserved minutes of pirate movie time on the tablet for Ale and Seby before tomorrow's 5:00 AM alarm."
+          "start": 120.71,
+          "end": 122.82,
+          "text": "We wrap up an unforgettable day"
+        },
+        {
+          "start": 123.05,
+          "end": 128.04,
+          "text": "with our final family dinner at Kwa Maritane, featuring delicious grilled calamari,"
+        },
+        {
+          "start": 128.22,
+          "end": 130.2,
+          "text": "followed by 10 well-deserved minutes of pirate movie time on the tablet for Ale and Seby before tomorrow's 5:00 AM alarm."
         }
       ]
     }

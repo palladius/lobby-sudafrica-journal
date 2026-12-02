@@ -53,11 +53,15 @@ Verso le **12:30** risaliamo per scattare una foto sull'iconico **Elephant Bridg
 
 {% include captionizer.html original="/assets/images/original/20260209/2026-02-09-1230-elephant-bridge.jpg" pixar="/assets/images/pixar/20260209/2026-02-09-1230-elephant-bridge-pixar.png" caption="In posa sul grandioso Ponte degli Elefanti del Palace of the Lost City" %}
 
+{% include captionizer.html original="/assets/images/original/20260209/2026-02-09-1235-bimbi-ponte-elefanti.jpg" pixar="/assets/images/pixar/20260209/2026-02-09-1235-bimbi-ponte-elefanti-pixar.png" caption="Ale e Seby affacciati sulla prospettiva monumentale del Ponte degli Elefanti" %}
+
 {% include captionizer.html original="/assets/images/original/20260209/2026-02-09-1302-sun-city-mall.jpg" pixar="/assets/images/pixar/20260209/2026-02-09-1302-sun-city-mall-pixar.png" caption="Pausa pranzo sotto il soffitto stile giungla di Sun City" %}
 
-## 🧩 Il Labirinto della Città Perduta & Gelato Premio (14:15 - 17:10)
+## 🧩 Il Ponte Sospeso, il Labirinto & Gelato Premio (14:15 - 17:10)
 
-Dopo pranzo ci aspetta la sfida del **Maze of the Lost City** (**14:17**), uno dei più grandi labirinti permanenti dell'emisfero australe, costruito in pietra e legno come un'antica rovina. Una volta conquistata l'uscita, alle **14:35** scatta la ricompensa più dolce: un freschissimo **gelato Cadbury** per tutti! Prima di lasciare Sun City (**17:07**), ci godiamo ancora qualche minuto di relax davanti alla **Monkey Fountain** con le rovine scenografiche sullo sfondo.
+Dopo pranzo attraversiamo lo spettacolare **ponte sospeso** in bambù e corde sospeso sopra il verde per raggiungere la sfida del **Maze of the Lost City** (**14:17**), uno dei più grandi labirinti permanenti dell'emisfero australe, costruito in pietra e legno come un'antica rovina. Una volta conquistata l'uscita, alle **14:35** scatta la ricompensa più dolce: un freschissimo **gelato Cadbury** per tutti! Prima di lasciare Sun City (**17:07**), ci godiamo ancora qualche minuto di relax davanti alla **Monkey Fountain** con le rovine scenografiche sullo sfondo.
+
+{% include captionizer.html original="/assets/images/original/20260209/2026-02-09-1415-ponte-sospeso-maze.jpg" pixar="/assets/images/pixar/20260209/2026-02-09-1415-ponte-sospeso-maze-pixar.png" caption="Ale e Seby attraversano il lungo ponte sospeso di bambù e corde verso il labirinto!" %}
 
 {% include captionizer.html original="/assets/images/original/20260209/2026-02-09-2112-the-maze-sign.jpg" pixar="/assets/images/pixar/20260209/2026-02-09-2112-the-maze-sign-pixar.png" caption="Il cartello ufficiale all'ingresso di The Maze at Sun City" %}
 

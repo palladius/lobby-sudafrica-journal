@@ -1,91 +1,103 @@
 1
-00:00:00,000 --> 00:00:00,560
-Monday,
+00:00:00,000 --> 00:00:05,140
+Monday, February 9th, 2026.
 
 2
-00:00:00,870 --> 00:00:02,910
-February 9th, 2026.
-
-3
-00:00:03,650 --> 00:00:10,860
+00:00:05,520 --> 00:00:10,670
 After a slightly sleepless night, morning at Kwa Maritane begins at 7:30 with a sweet surprise outside the hotel: a mother baboon carrying her baby.
 
-4
-00:00:11,140 --> 00:00:13,220
+3
+00:00:11,100 --> 00:00:13,020
 Next comes a cheerful family breakfast selfie,
 
-5
-00:00:13,870 --> 00:00:19,810
+4
+00:00:13,770 --> 00:00:16,440
 where Ale and Seby officially become the Waffle Brothers.
 
+5
+00:00:16,640 --> 00:00:19,850
+Ale grinning over his plate,
+
 6
-00:00:20,020 --> 00:00:24,900
-Ale grinning over his plate while Seby takes a huge bite of whipped cream and chocolate waffle.
+00:00:20,280 --> 00:00:25,040
+while Seby takes a huge bite of whipped cream and chocolate waffle.
 
 7
-00:00:25,660 --> 00:00:31,250
-After breakfast, Seby sprints down the path to catch up with Daddy, and explores the lush resort gardens by the pool,
+00:00:25,750 --> 00:00:31,870
+After breakfast, Seby sprints down the path to catch up with Daddy,
 
 8
-00:00:31,450 --> 00:00:35,540
-right before a blue wildebeest crosses the walkway just steps ahead of us.
+00:00:32,140 --> 00:00:36,230
+and explores the lush resort gardens by the pool,
 
 9
-00:00:36,100 --> 00:00:43,150
-By 9:30, we wait excitedly at the shuttle stop for Sun City, and ride the escalators down to the Valley of Waves entrance.
+00:00:36,870 --> 00:00:40,310
+right before a blue wildebeest crosses the walkway just steps ahead of us.
 
 10
-00:00:43,470 --> 00:00:52,280
-From the overlook, we take in the turquoise Wave Lagoon and the giant Lost City gates, before jumping into the water together for a sunny family selfie.
+00:00:40,570 --> 00:00:43,670
+By 9:30, we wait excitedly at the shuttle stop for Sun City,
 
 11
-00:00:53,160 --> 00:01:01,100
-At noon, we pose on the iconic Elephant Bridge leading to the Palace of the Lost City, then pause beneath the jungle ceiling of the food court.
+00:00:43,890 --> 00:00:51,820
+and ride the escalators down to the Valley of Waves entrance.
 
 12
-00:01:01,720 --> 00:01:05,190
-After lunch, we take on the famous Maze of the Lost City.
+00:00:52,380 --> 00:01:01,110
+From the overlook, we take in the turquoise wave lagoon and the giant Lost City gates before jumping into the water together for a sunny family selfie.
 
 13
-00:01:05,490 --> 00:01:14,000
-Passing the official sign, we wind our way through the stone walls, and celebrate our escape with well-earned Cadbury ice creams and a break by the Monkey Fountain.
+00:01:01,360 --> 00:01:03,850
+At noon, we pose on the iconic Elephant Bridge leading to the Palace of the Lost City,
 
 14
-00:01:14,590 --> 00:01:20,420
-Heading back at quarter to six, park map in hand, we re-enter Pilanesberg through the Bakubung Gate sign
+00:01:04,570 --> 00:01:12,310
+with Ale and Seby framed against the grand avenue of stone elephants, then pause beneath the jungle ceiling of the food court.
 
 15
-00:01:20,690 --> 00:01:22,760
-for a golden hour safari drive.
+00:01:12,610 --> 00:01:21,440
+After lunch, we cross the long bamboo and rope suspension bridge high above the trees to take on the famous Maze of the Lost City.
 
 16
-00:01:23,130 --> 00:01:26,870
-At Kubu Dam, a massive hippo greets us with a giant yawn,
+00:01:22,160 --> 00:01:30,000
+Passing the official sign, we wind our way through the stone walls and celebrate our escape with well-earned Cadbury ice creams and a break by the Monkey Fountain.
 
 17
-00:01:27,080 --> 00:01:29,440
-joined by three more hippos soaking in the water.
+00:01:30,410 --> 00:01:36,770
+Heading back at quarter to six, park map in hand, we re-enter Pilanesberg through the Bakubung Gate sign for a golden hour safari drive.
 
 18
-00:01:29,990 --> 00:01:35,050
-Moments later, a majestic afternoon elephant appears and strolls calmly along the shoreline.
+00:01:37,110 --> 00:01:42,240
+At Kubu Dam, a massive hippo greets us with a giant yawn, joined by three more hippos soaking in the water.
 
 19
-00:01:35,340 --> 00:01:39,530
-Then, sharp-eyed Ale spots a rhino, plus two giraffes behind the trees,
+00:01:42,600 --> 00:01:46,710
+Moments later, a majestic afternoon elephant appears and strolls calmly along the shoreline.
 
 20
-00:01:39,880 --> 00:01:45,190
-first framed wide in the golden grass, and then up close, nibbling acacia leaves at sunset,
+00:01:46,970 --> 00:01:48,970
+Then, sharp-eyed Ale spots a rhino
 
 21
-00:01:45,640 --> 00:01:48,720
-right before two slender mongooses dart across Noga Hill.
+00:01:49,170 --> 00:01:51,830
+plus two giraffes behind the trees.
 
 22
-00:01:49,470 --> 00:01:54,430
-We wrap up an unforgettable day with our final family dinner at Kwa Maritane,
+00:01:52,090 --> 00:01:54,910
+First framed wide in the golden grass,
 
 23
-00:01:54,650 --> 00:02:04,460
-featuring delicious grilled calamari, followed by 10 well-deserved minutes of pirate movie time on the tablet for Ale and Seby before tomorrow's 5:00 AM alarm.
+00:01:55,510 --> 00:02:00,520
+and then up close, nibbling acacia leaves at sunset, right before two slender mongooses dart across Noga Hill.
+
+24
+00:02:00,710 --> 00:02:02,820
+We wrap up an unforgettable day
+
+25
+00:02:03,050 --> 00:02:08,040
+with our final family dinner at Kwa Maritane, featuring delicious grilled calamari,
+
+26
+00:02:08,220 --> 00:02:10,200
+followed by 10 well-deserved minutes of pirate movie time on the tablet for Ale and Seby before tomorrow's 5:00 AM alarm.
