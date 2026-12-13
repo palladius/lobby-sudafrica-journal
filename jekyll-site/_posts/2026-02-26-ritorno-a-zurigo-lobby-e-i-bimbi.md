@@ -9,6 +9,9 @@ reviewed: true
 cover-img: /assets/images/pixar/2026/02/26/02-zurigo-ritorno-con-ale-e-seby-pixar.png
 thumbnail-img: /assets/images/pixar/2026/02/26/01-zurigo-google-camion-bianchi-lobster-pixar.png
 card-img: /assets/images/cards/2026-02-26.webp
+unlisted: true
+sitemap: false
+clean-title: "Ritorno a Zurigo, l'Aragosta da Google e il Riabbraccio con Ale e Seby"
 ---
 
 # 26 Febbraio 2026: Ritorno a Zurigo, "Lobby" da Google e il Riabbraccio con Ale e Seby

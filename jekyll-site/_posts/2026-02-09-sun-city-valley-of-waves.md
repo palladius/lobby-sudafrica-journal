@@ -9,6 +9,7 @@ reviewed: true
 cover-img: /assets/images/pixar/20260209/2026-02-09-1035-family-valley-of-waves-pixar.png
 thumbnail-img: /assets/images/pixar/20260209/2026-02-09-1035-family-valley-of-waves-pixar.png
 card-img: /assets/images/cards/2026-02-09.webp
+clean-title: "Sun City, Valley of Waves e Safari Serale"
 ---
 
 {% include audio_story.html it="/assets/audio/2026/02/09/racconto-it.mp3" en="/assets/audio/2026/02/09/story-en.mp3" %}

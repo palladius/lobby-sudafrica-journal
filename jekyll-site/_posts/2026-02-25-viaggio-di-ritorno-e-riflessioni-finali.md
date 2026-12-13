@@ -7,8 +7,9 @@ categories: diario
 page-status: REVIEWED
 reviewed: true
 cover-img: /assets/images/2026-02-25/2026-02-25-23-00-55-kids-sleeping-pixar.png
-thumbnail-img: /assets/images/2026-02-25/2026-02-25-05-48-00-gate-a3-selfie.jpg
+thumbnail-img: /assets/images/2026-02-25/2026-02-25-23-00-55-kids-sleeping-pixar.png
 card-img: /assets/images/cards/2026-02-25.webp
+clean-title: "Viaggio di Ritorno e Riflessioni Finali"
 ---
 
 

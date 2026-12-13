@@ -9,6 +9,7 @@ reviewed: true
 cover-img: /assets/images/pixar/2026/02/18/10-waterfront-veliero-pirata-tramonto-pixar.png
 thumbnail-img: /assets/images/pixar/2026/02/18/01b-hout-bay-bimbi-insieme-foca-pixar.png
 card-img: /assets/images/cards/2026-02-18.webp
+clean-title: "Hout Bay, l'Isola delle Otarie e il V&A Waterfront"
 ---
 
 # 18 Febbraio 2026: Hout Bay, l'Isola delle Otarie e il V&A Waterfront

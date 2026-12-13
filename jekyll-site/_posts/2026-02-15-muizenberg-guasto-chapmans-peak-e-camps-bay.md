@@ -9,6 +9,7 @@ reviewed: true
 cover-img: /assets/images/pixar/2026/02/15/09-chapmans-peak-cornice-pixar.png
 thumbnail-img: /assets/images/pixar/2026/02/15/04-muizenberg-casette-famiglia-pixar.png
 card-img: /assets/images/cards/2026-02-15.webp
+clean-title: "Casette di Muizenberg, Guasto in Salita, Chapman's Peak e Tramonto a Camps Bay"
 ---
 
 

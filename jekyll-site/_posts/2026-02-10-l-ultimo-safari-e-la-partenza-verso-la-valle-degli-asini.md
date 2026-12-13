@@ -9,6 +9,7 @@ reviewed: true
 cover-img: /assets/images/pixar/20260210/lions_nuzzling_pixar_style_20260210.png
 thumbnail-img: /assets/images/original/20260210/2026-02-25-18-36-57-kids-and-donkey.jpg
 card-img: /assets/images/cards/2026-02-10.webp
+clean-title: "L'Ultimo Safari e la Valle degli Asini"
 ---
 
 {% include audio_story.html it="/assets/audio/2026/02/10/racconto-it.mp3" en="/assets/audio/2026/02/10/story-en.mp3" %}

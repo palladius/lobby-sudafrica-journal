@@ -2,51 +2,102 @@
 layout: page
 ---
 
-<div class="home-wide-wrap">
+<div class="home-wide-wrap" id="homeNetflixRoot">
   {{ content }}
 
-  {% assign posts = paginator.posts | default: site.posts %}
+  {% assign all_posts = site.posts | sort: "date" %}
 
-  <div class="home-posts-grid">
-    {% for post in posts %}
-      {% if post.page-status != "REVIEWED" %}{% continue %}{% endif %}
+  <!-- 🎬 Tappa Tabs + Order Toggle -->
+  <div class="home-tabs-bar">
+    <div class="home-stage-tabs" role="tablist" aria-label="Tappe del viaggio">
+      <button type="button" class="stage-tab active" data-stage="all" onclick="filterHomeStage('all', this)">Tutte le Tappe</button>
+      <button type="button" class="stage-tab" data-stage="tappa1" onclick="filterHomeStage('tappa1', this)">🦁 1. Pilanesberg</button>
+      <button type="button" class="stage-tab" data-stage="tappa2" onclick="filterHomeStage('tappa2', this)">🦒 2. Johannesburg</button>
+      <button type="button" class="stage-tab" data-stage="tappa3" onclick="filterHomeStage('tappa3', this)">🍷 3. Cape Town &amp; Simon's Beach</button>
+      <button type="button" class="stage-tab" data-stage="tappa4" onclick="filterHomeStage('tappa4', this)">🍷 4. Franschhoek Solo</button>
+      <button type="button" class="stage-tab" data-stage="ritorno" onclick="filterHomeStage('ritorno', this)">✈️ Ritorno</button>
+    </div>
+
+    <button type="button" class="sort-order-btn" id="btnHomeOrder" onclick="toggleHomeOrder()" title="Inverti ordine cronologico">
+      📅 5 → 25 Feb
+    </button>
+  </div>
+
+  <div class="home-posts-grid" id="homePostsGrid">
+    {% for post in all_posts %}
+      {% if post.page-status != "REVIEWED" or post.unlisted %}{% continue %}{% endif %}
+      {% assign post_day = post.date | date: "%-d" | plus: 0 %}
+      {% if post_day >= 5 and post_day <= 10 %}
+        {% assign stage_id = "tappa1" %}
+        {% assign stage_label = "Pilanesberg" %}
+      {% elsif post_day >= 11 and post_day <= 12 %}
+        {% assign stage_id = "tappa2" %}
+        {% assign stage_label = "Johannesburg" %}
+      {% elsif post_day >= 13 and post_day <= 21 %}
+        {% assign stage_id = "tappa3" %}
+        {% assign stage_label = "Cape Town" %}
+      {% elsif post_day >= 22 and post_day <= 24 %}
+        {% assign stage_id = "tappa4" %}
+        {% assign stage_label = "Franschhoek" %}
+      {% else %}
+        {% assign stage_id = "ritorno" %}
+        {% assign stage_label = "Ritorno" %}
+      {% endif %}
+
       {% assign card_src = post.card-img | default: post.cover-img | default: post.thumbnail-img %}
+      {% assign display_title = post.clean-title | default: post.title | strip_html %}
 
-      <a href="{{ post.url | relative_url }}" class="home-post-card">
+      <a href="{{ post.url | relative_url }}" class="home-post-card" data-stage="{{ stage_id }}" data-day="{{ post_day }}">
         <div class="card-image-wrap">
           {% if card_src %}
-            <img class="card-image-el" src="{{ card_src | relative_url }}" alt="{{ post.title | strip_html | escape }}" width="640" height="400" loading="lazy" decoding="async">
+            <img class="card-image-el" src="{{ card_src | relative_url }}" alt="{{ display_title | escape }}" width="640" height="400" loading="lazy" decoding="async">
           {% else %}
             <div class="card-image no-image"><span>Diario</span></div>
           {% endif %}
-          <span class="card-date-badge">
-            {% assign date_format = site.date_format | default: "%d %b %Y" %}
-            {{ post.date | date: date_format }}
-          </span>
+          <span class="card-stage-pill">{{ stage_label }}</span>
+          <span class="card-date-badge">{{ post.date | date: "%-d Feb" }}</span>
         </div>
 
         <div class="card-content">
-          <h2 class="card-title">{{ post.title | strip_html }}</h2>
+          <h2 class="card-title">{{ display_title }}</h2>
         </div>
       </a>
     {% endfor %}
   </div>
-
-  {% if paginator.total_pages > 1 %}
-  <ul class="pagination main-pager">
-    {% if paginator.previous_page %}
-    <li class="page-item previous">
-      <a class="page-link" href="{{ paginator.previous_page_path | relative_url }}">&larr; Newer Posts</a>
-    </li>
-    {% endif %}
-    {% if paginator.next_page %}
-    <li class="page-item next">
-      <a class="page-link" href="{{ paginator.next_page_path | relative_url }}">Older Posts &rarr;</a>
-    </li>
-    {% endif %}
-  </ul>
-  {% endif %}
 </div>
+
+<script>
+function filterHomeStage(stage, btn) {
+  var tabs = document.querySelectorAll('.home-stage-tabs .stage-tab');
+  tabs.forEach(function(t) { t.classList.remove('active'); });
+  if (btn) btn.classList.add('active');
+
+  var cards = document.querySelectorAll('#homePostsGrid .home-post-card');
+  cards.forEach(function(c) {
+    if (stage === 'all' || c.getAttribute('data-stage') === stage) {
+      c.style.display = '';
+    } else {
+      c.style.display = 'none';
+    }
+  });
+}
+
+var homeOrderAsc = true;
+function toggleHomeOrder() {
+  var grid = document.getElementById('homePostsGrid');
+  var btn = document.getElementById('btnHomeOrder');
+  if (!grid) return;
+  var items = Array.prototype.slice.call(grid.children);
+  homeOrderAsc = !homeOrderAsc;
+  items.sort(function(a, b) {
+    var da = parseInt(a.getAttribute('data-day') || '0', 10);
+    var db = parseInt(b.getAttribute('data-day') || '0', 10);
+    return homeOrderAsc ? (da - db) : (db - da);
+  });
+  items.forEach(function(el) { grid.appendChild(el); });
+  if (btn) btn.textContent = homeOrderAsc ? '📅 5 → 25 Feb' : '🔄 25 → 5 Feb';
+}
+</script>
 
 <style>
 .home-wide-wrap {
@@ -55,12 +106,70 @@ layout: page
   padding: 0 1.25rem;
 }
 
-/* Wide Photo-First Grid (2-3 large 16:10 cards per row) */
+.home-tabs-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin: 0.75rem 0 1.5rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 2px solid rgba(44, 122, 75, 0.18);
+}
+
+.home-stage-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.stage-tab {
+  border: 1px solid rgba(44, 122, 75, 0.25);
+  background: #f8faf9;
+  color: #2d3748;
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 0.48rem 0.95rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.stage-tab:hover {
+  background: #e6f4ea;
+  border-color: #2c7a4b;
+}
+
+.stage-tab.active {
+  background: #2c7a4b;
+  color: #ffffff;
+  border-color: #2c7a4b;
+  box-shadow: 0 3px 10px rgba(44, 122, 75, 0.28);
+}
+
+.sort-order-btn {
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-size: 0.84rem;
+  font-weight: 700;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.sort-order-btn:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+
+/* Wide Photo-First Netflix Grid (2-3 large 16:10 cards per row) */
 .home-posts-grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1.5rem;
-  margin-top: 1.25rem;
+  margin-top: 0.5rem;
   margin-bottom: 3rem;
 }
 
@@ -80,20 +189,20 @@ layout: page
 .home-post-card {
   display: flex !important;
   flex-direction: column !important;
-  background: #ffffff !important;
+  background: #14181c !important;
   border-radius: 14px !important;
   overflow: hidden !important;
   text-decoration: none !important;
-  color: inherit !important;
-  border: 1px solid rgba(0,0,0,0.08) !important;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.07) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14) !important;
   transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.25s ease !important;
   height: 100% !important;
 }
 
 .home-post-card:hover {
-  transform: translateY(-6px) !important;
-  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.14) !important;
+  transform: translateY(-6px) scale(1.015) !important;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.24) !important;
 }
 
 .card-image-wrap {
@@ -101,7 +210,20 @@ layout: page
   width: 100% !important;
   aspect-ratio: 16 / 10 !important;
   overflow: hidden !important;
-  background: #e8f5e9 !important;
+  background: #1e262c !important;
+}
+
+.card-image-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.24) 0%,
+    rgba(0, 0, 0, 0.0) 35%,
+    rgba(20, 24, 28, 0.9) 100%
+  );
+  pointer-events: none;
 }
 
 .card-image-el {
@@ -114,56 +236,48 @@ layout: page
 }
 
 .home-post-card:hover .card-image-el {
-  transform: scale(1.06) !important;
+  transform: scale(1.07) !important;
+}
+
+.card-stage-pill {
+  position: absolute !important;
+  top: 12px !important;
+  left: 12px !important;
+  z-index: 2 !important;
+  background: rgba(44, 122, 75, 0.88) !important;
+  backdrop-filter: blur(6px) !important;
+  color: #ffffff !important;
+  font-size: 0.72rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+  padding: 3px 10px !important;
+  border-radius: 999px !important;
 }
 
 .card-date-badge {
   position: absolute !important;
   top: 12px !important;
   right: 12px !important;
-  background: rgba(20, 24, 28, 0.76) !important;
+  z-index: 2 !important;
+  background: rgba(20, 24, 28, 0.78) !important;
   backdrop-filter: blur(6px) !important;
   color: #ffffff !important;
-  font-size: 0.75rem !important;
+  font-size: 0.76rem !important;
   font-weight: 800 !important;
   letter-spacing: 0.05em !important;
   text-transform: uppercase !important;
   padding: 4px 10px !important;
   border-radius: 999px !important;
-}
-
-.card-image.no-image {
-  width: 100% !important;
-  height: 100% !important;
-  background: linear-gradient(135deg, #e8f5e9, #c8e6c9) !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
 }
 
 .card-content {
-  padding: 0.85rem 1.15rem 1.05rem !important;
+  padding: 0.75rem 1.15rem 1.05rem !important;
   display: flex !important;
   flex-direction: column !important;
   flex-grow: 1 !important;
-  background: #fff !important;
-}
-
-.card-content::before {
-  content: '';
-  display: block;
-  width: 42px;
-  height: 3px;
-  background: #2e7d32;
-  margin-bottom: 0.55rem;
-  opacity: 0.7;
-  border-radius: 2px;
-  transition: width 0.3s ease, opacity 0.3s ease;
-}
-
-.home-post-card:hover .card-content::before {
-  width: 72px;
-  opacity: 1;
+  background: #14181c !important;
 }
 
 .card-title {
@@ -171,15 +285,11 @@ layout: page
   font-weight: 700 !important;
   line-height: 1.35 !important;
   margin: 0 !important;
-  color: #1e293b !important;
+  color: #f7fafc !important;
   transition: color 0.2s ease !important;
 }
 
 .home-post-card:hover .card-title {
-  color: #2e7d32 !important;
-}
-
-.main-pager {
-  margin-top: 3rem !important;
+  color: #68d391 !important;
 }
 </style>

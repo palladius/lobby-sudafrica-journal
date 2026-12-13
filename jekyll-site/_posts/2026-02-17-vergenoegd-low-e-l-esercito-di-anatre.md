@@ -9,6 +9,7 @@ reviewed: true
 cover-img: /assets/images/pixar/2026/02/17/05-duck-parade-prato-bimbi-pixar.png
 thumbnail-img: /assets/images/pixar/2026/02/17/04-duck-parade-ale-seby-pixar.png
 card-img: /assets/images/cards/2026-02-17.webp
+clean-title: "Vergenoegd Löw, l'Esercito di Anatre, Delaire Graff e One Piece!"
 ---
 
 

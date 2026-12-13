@@ -9,6 +9,7 @@ reviewed: true
 cover-img: /assets/images/pixar/2026/02/16/07-vista-camps-bay-dalla-vetta-pixar.png
 thumbnail-img: /assets/images/pixar/2026/02/16/03-kirstenbosch-boomslang-canopy-pixar.png
 card-img: /assets/images/cards/2026-02-16.webp
+clean-title: "Kirstenbosch, Scalata Eroica della Table Mountain e Discesa in Funivia"
 ---
 
 # 16 Febbraio 2026: Kirstenbosch, Scalata Eroica della Table Mountain e Funivia

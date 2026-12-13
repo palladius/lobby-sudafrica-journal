@@ -9,6 +9,7 @@ reviewed: true
 cover-img: /assets/images/pixar/2026-02-05/alessandro-pixar.jpg
 thumbnail-img: /assets/images/pixar/2026-02-05/sebastian-pixar.jpg
 card-img: /assets/images/cards/2026-02-05.webp
+clean-title: "Partenza da Zurigo"
 ---
 
 Oggi abbiamo lasciato Zurigo per iniziare il nostro avventuroso viaggio in Sudafrica. Dopo gli ultimi preparativi, ci siamo diretti in aeroporto carichi di emozione. Il volo è serale, passeremo la notte in aereo per arrivare a Johannesburg domani mattina.

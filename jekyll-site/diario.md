@@ -310,7 +310,7 @@ cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.
               <span class="diary-card-star" title="Confermato da Riccardo">{% if post.reviewed or post.page-status == "REVIEWED" %}⭐{% else %}🚧{% endif %}</span>
             </div>
             <div class="diary-card-body">
-              <h3 class="diary-card-title">{{ post.title | strip_html }}</h3>
+              <h3 class="diary-card-title">{{ post.clean-title | default: post.title | strip_html }}</h3>
             </div>
           </a>
         {% endif %}
@@ -336,7 +336,7 @@ cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.
               <span class="diary-card-star" title="Confermato da Riccardo">{% if post.reviewed or post.page-status == "REVIEWED" %}⭐{% else %}🚧{% endif %}</span>
             </div>
             <div class="diary-card-body">
-              <h3 class="diary-card-title">{{ post.title | strip_html }}</h3>
+              <h3 class="diary-card-title">{{ post.clean-title | default: post.title | strip_html }}</h3>
             </div>
           </a>
         {% endif %}
@@ -362,7 +362,7 @@ cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.
               <span class="diary-card-star" title="Confermato da Riccardo">{% if post.reviewed or post.page-status == "REVIEWED" %}⭐{% else %}🚧{% endif %}</span>
             </div>
             <div class="diary-card-body">
-              <h3 class="diary-card-title">{{ post.title | strip_html }}</h3>
+              <h3 class="diary-card-title">{{ post.clean-title | default: post.title | strip_html }}</h3>
             </div>
           </a>
         {% endif %}
@@ -388,7 +388,7 @@ cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.
               <span class="diary-card-star" title="Confermato da Riccardo">{% if post.reviewed or post.page-status == "REVIEWED" %}⭐{% else %}🚧{% endif %}</span>
             </div>
             <div class="diary-card-body">
-              <h3 class="diary-card-title">{{ post.title | strip_html }}</h3>
+              <h3 class="diary-card-title">{{ post.clean-title | default: post.title | strip_html }}</h3>
             </div>
           </a>
         {% endif %}
@@ -396,25 +396,26 @@ cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.
     </div>
   </div>
 
-  <!-- 5. Ritorno (25-26 Feb) -->
+  <!-- 5. Ritorno (25 Feb) -->
   <div class="diary-phase">
     <h2>
       <span>✈️ Ritorno</span>
-      <span class="phase-range">25 – 26 Feb</span>
+      <span class="phase-range">25 Feb</span>
     </h2>
     <div class="diary-cards-grid">
       {% for post in sorted_posts %}
+        {% if post.unlisted %}{% continue %}{% endif %}
         {% assign post_day = post.date | date: "%-d" | plus: 0 %}
-        {% if post_day >= 25 %}
+        {% if post_day == 25 %}
           {% assign card_src = post.card-img | default: post.cover-img | default: post.thumbnail-img %}
           <a href="{{ post.url | relative_url }}" class="diary-netflix-card">
             <div class="diary-card-thumb-wrap">
-              <img class="diary-card-thumb" src="{{ card_src | relative_url }}" alt="{{ post.title | strip_html | escape }}" width="640" height="400" loading="lazy" decoding="async">
+              <img class="diary-card-thumb" src="{{ card_src | relative_url }}" alt="{{ post.clean-title | default: post.title | strip_html | escape }}" width="640" height="400" loading="lazy" decoding="async">
               <span class="diary-card-date-pill">{{ post.date | date: "%d/%m" }}</span>
               <span class="diary-card-star" title="Confermato da Riccardo">{% if post.reviewed or post.page-status == "REVIEWED" %}⭐{% else %}🚧{% endif %}</span>
             </div>
             <div class="diary-card-body">
-              <h3 class="diary-card-title">{{ post.title | strip_html }}</h3>
+              <h3 class="diary-card-title">{{ post.clean-title | default: post.title | strip_html }}</h3>
             </div>
           </a>
         {% endif %}

@@ -9,6 +9,7 @@ reviewed: true
 thumbnail-img: /assets/images/pixar/20260207/boma-ale-marimba-pixar.jpg
 cover-img: /assets/images/pixar/20260207/boma-dinner-pixar.jpg
 card-img: /assets/images/cards/2026-02-07.webp
+clean-title: "Relax, Safari e una Cena Sotto le Stelle"
 ---
 
 {% include audio_story.html it="/assets/audio/2026/02/07/racconto-it.mp3" en="/assets/audio/2026/02/07/story-en.mp3" %}

@@ -9,6 +9,7 @@ reviewed: true
 thumbnail-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.png
 cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.png
 card-img: /assets/images/cards/2026-02-08.webp
+clean-title: "Safari all'Alba e Leoni!"
 ---
 
 

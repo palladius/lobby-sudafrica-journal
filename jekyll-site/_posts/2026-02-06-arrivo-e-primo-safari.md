@@ -9,6 +9,7 @@ reviewed: true
 thumbnail-img: /assets/images/pixar/20260206/07-bimbi-rinoceronti-jeep-pixar.png
 cover-img: /assets/images/pixar/20260206/07-bimbi-rinoceronti-jeep-pixar.png
 card-img: /assets/images/cards/2026-02-06.webp
+clean-title: "Atterraggio, Cazzabubbole e Primo Safari!"
 ---
 
 {% include audio_story.html it="/assets/audio/2026/02/06/racconto-it.mp3" en="/assets/audio/2026/02/06/story-en.mp3" %}

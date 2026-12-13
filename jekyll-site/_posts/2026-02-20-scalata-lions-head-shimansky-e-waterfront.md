@@ -9,6 +9,7 @@ reviewed: true
 cover-img: /assets/images/pixar/2026/02/20/05-lions-head-vetta-riccardo-ale-pixar.png
 thumbnail-img: /assets/images/pixar/2026/02/20/04-lions-head-ale-scale-ferro-pixar.png
 card-img: /assets/images/cards/2026-02-20.webp
+clean-title: "Scalata all'Alba di Lion's Head, Diamanti Shimansky e LEGO al Waterfront"
 ---
 
 # 20 Febbraio 2026: Scalata all'Alba di Lion's Head, Shimansky e Waterfront

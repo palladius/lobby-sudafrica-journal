@@ -9,6 +9,7 @@ reviewed: true
 cover-img: /assets/images/pixar/2026/02/24/1800-airport-route-map.png
 thumbnail-img: /assets/images/pixar/2026/02/24/1013-jordan-vineyards.png
 card-img: /assets/images/cards/2026-02-24.webp
+clean-title: "Franschhoek, Day Three (The Grand Finale)"
 ---
 
 

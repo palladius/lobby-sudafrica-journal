@@ -9,6 +9,7 @@ reviewed: true
 cover-img: /assets/images/pixar/2026/02/23/1218-bttf-tram.png
 thumbnail-img: /assets/images/pixar/2026/02/23/01-wine-tram-entrance.png
 card-img: /assets/images/cards/2026-02-23.webp
+clean-title: "Franschhoek, Day Two (Solo Adventure)"
 ---
 
 

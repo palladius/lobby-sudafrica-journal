@@ -9,6 +9,7 @@ reviewed: true
 cover-img: /assets/images/pixar/2026/02/13/09-boulders-beach-baia-pixar.png
 thumbnail-img: /assets/images/pixar/2026/02/13/06-boulders-primo-pinguino-pixar.png
 card-img: /assets/images/cards/2026-02-13.webp
+clean-title: "Volo per Cape Town, Pinguini e Invasione di Dassie"
 ---
 
 

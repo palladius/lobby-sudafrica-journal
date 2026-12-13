@@ -3,6 +3,9 @@ layout: base
 ---
 
 {% include header.html type="post" %}
+{% if page.unlisted %}
+<meta name="robots" content="noindex, nofollow">
+{% endif %}
 
 <div class="{% if page.full-width %} container-fluid {% else %} container-md {% endif %}">
   <div class="row">
@@ -49,7 +52,7 @@ layout: base
         {% endif %}
 
         <!-- Next Day Card -->
-        {% if page.next.url %}
+        {% if page.next.url and page.next.unlisted != true %}
         {% assign next_img = page.next.cover-img | default: page.next.thumbnail-img %}
         <div class="nav-card next-card" {% if next_img %}style="background-image: url('{{ next_img | relative_url }}');"{% endif %}>
           <a href="{{ page.next.url | relative_url }}" class="nav-card-link">

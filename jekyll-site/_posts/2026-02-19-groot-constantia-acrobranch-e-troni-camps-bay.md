@@ -9,6 +9,7 @@ reviewed: true
 cover-img: /assets/images/pixar/2026/02/19/09-camps-bay-nuvole-twelve-apostles-pixar.png
 thumbnail-img: /assets/images/pixar/2026/02/19/07b-camps-bay-troni-faccia-buffa-pixar.png
 card-img: /assets/images/cards/2026-02-19.webp
+clean-title: "Groot Constantia, Parco Avventura sugli Alberi e Troni a Camps Bay"
 ---
 
 # 19 Febbraio 2026: Groot Constantia, Acrobranch sugli Alberi e Tramonto sui Troni di Camps Bay

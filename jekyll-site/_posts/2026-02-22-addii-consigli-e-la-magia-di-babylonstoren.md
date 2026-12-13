@@ -10,6 +10,7 @@ cover-img: /assets/images/2026-02-22/2026-02-25-10-41-23-babylonstoren-serra-pix
 thumbnail-img: /assets/images/2026-02-22/2026-02-25-10-41-18-babylonstoren-serra.jpg
 gphotos: https://photos.google.com/search/2026-02-22
 card-img: /assets/images/cards/2026-02-22.webp
+clean-title: "Addii, Babylonstoren, Fairview and the Wine Tram!"
 ---
 
 
