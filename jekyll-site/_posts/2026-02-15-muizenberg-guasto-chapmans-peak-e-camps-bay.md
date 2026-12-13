@@ -51,6 +51,10 @@ Con la **macchina nuova** finalmente sotto le ruote, nel pomeriggio ne approfitt
 
 {% include captionizer.html original="/assets/images/original/2026/02/15/08-chapmans-peak-hout-bay.jpg" pixar="/assets/images/pixar/2026/02/15/08-chapmans-peak-hout-bay-pixar.png" caption="Riccardo abbraccia Ale e Seby con tutta la baia di Hout Bay alle spalle" %}
 
+{% include captionizer.html original="/assets/images/original/2026/02/15/08b-chapmans-peak-papino-bimbi-muretto.jpg" pixar="/assets/images/pixar/2026/02/15/08b-chapmans-peak-papino-bimbi-muretto-pixar.png" caption="Papino Riccardo tra Seby e Ale sul muretto panoramico di Chapman's Peak (con l'auto bianca parcheggiata sotto!)" %}
+
+{% include captionizer.html original="/assets/images/original/2026/02/15/08c-chapmans-peak-abbraccio-fratelli.jpg" pixar="/assets/images/pixar/2026/02/15/08c-chapmans-peak-abbraccio-fratelli-pixar.png" caption="Abbraccio tra fratelli a picco sull'oceano turchese di Hout Bay" %}
+
 E per chiudere in bellezza Chapman's Peak Drive, la foto da copertina: **Ale e Seby dentro la cornice ufficiale** coi colori della bandiera sudafricana!
 
 {% include captionizer.html original="/assets/images/original/2026/02/15/09-chapmans-peak-cornice.jpg" pixar="/assets/images/pixar/2026/02/15/09-chapmans-peak-cornice-pixar.png" caption="Ale e Seby incorniciati a Chapman's Peak Drive" %}
