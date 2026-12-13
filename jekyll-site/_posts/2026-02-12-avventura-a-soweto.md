@@ -4,10 +4,11 @@ title_emoji: "🛺 "
 title: "🛺 Gio 12Feb: Avventura a Soweto, Hop-On Bus e Carnazza"
 date: 2026-02-12 09:00:00 +0200
 categories: diario
-cover-img: /assets/images/2026-02-12/2026-02-25-19-11-03-kate-and-ale-tuktuk-pixar.png
-thumbnail-img: /assets/images/2026-02-12/2026-02-25-19-07-40-sebi-and-tuktuk.jpg
 page-status: REVIEWED
 reviewed: true
+cover-img: /assets/images/2026-02-12/2026-02-25-19-11-03-kate-and-ale-tuktuk-pixar.png
+thumbnail-img: /assets/images/2026-02-12/2026-02-25-19-07-40-sebi-and-tuktuk.jpg
+card-img: /assets/images/cards/2026-02-12.webp
 ---
 
 # 12 Febbraio 2026: Avventura a Soweto, Hop-On Bus e Carnazza

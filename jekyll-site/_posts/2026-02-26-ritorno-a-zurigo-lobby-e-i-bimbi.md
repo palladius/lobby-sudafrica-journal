@@ -4,10 +4,11 @@ title_emoji: "🏠 "
 title: "🏠 Gio 26Feb: Ritorno a Zurigo, l'Aragosta da Google e il Riabbraccio con Ale e Seby"
 date: 2026-02-26 10:15:00 +0100
 categories: diario
-cover-img: /assets/images/pixar/2026/02/26/02-zurigo-ritorno-con-ale-e-seby-pixar.png
-thumbnail-img: /assets/images/pixar/2026/02/26/01-zurigo-google-camion-bianchi-lobster-pixar.png
 page-status: REVIEWED
 reviewed: true
+cover-img: /assets/images/pixar/2026/02/26/02-zurigo-ritorno-con-ale-e-seby-pixar.png
+thumbnail-img: /assets/images/pixar/2026/02/26/01-zurigo-google-camion-bianchi-lobster-pixar.png
+card-img: /assets/images/cards/2026-02-26.webp
 ---
 
 # 26 Febbraio 2026: Ritorno a Zurigo, "Lobby" da Google e il Riabbraccio con Ale e Seby

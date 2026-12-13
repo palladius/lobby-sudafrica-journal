@@ -4,9 +4,11 @@ title_emoji: "🚙 "
 title: "🚙 Mar 10Feb: L'Ultimo Safari e la Valle degli Asini"
 date: 2026-02-10 05:00:00 +0200
 categories: diario
+page-status: REVIEWED
+reviewed: true
 cover-img: /assets/images/pixar/20260210/lions_nuzzling_pixar_style_20260210.png
 thumbnail-img: /assets/images/original/20260210/2026-02-25-18-36-57-kids-and-donkey.jpg
-page-status: PENDING
+card-img: /assets/images/cards/2026-02-10.webp
 ---
 
 {% include audio_story.html it="/assets/audio/2026/02/10/racconto-it.mp3" en="/assets/audio/2026/02/10/story-en.mp3" %}

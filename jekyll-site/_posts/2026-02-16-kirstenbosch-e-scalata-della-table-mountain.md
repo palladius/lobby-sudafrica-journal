@@ -4,10 +4,11 @@ title_emoji: "🏔️ "
 title: "🏔️ Lun 16Feb: Kirstenbosch, Scalata Eroica della Table Mountain e Discesa in Funivia"
 date: 2026-02-16 09:00:00 +0200
 categories: diario
-cover-img: /assets/images/pixar/2026/02/16/07-vista-camps-bay-dalla-vetta-pixar.png
-thumbnail-img: /assets/images/pixar/2026/02/16/03-kirstenbosch-boomslang-canopy-pixar.png
 page-status: REVIEWED
 reviewed: true
+cover-img: /assets/images/pixar/2026/02/16/07-vista-camps-bay-dalla-vetta-pixar.png
+thumbnail-img: /assets/images/pixar/2026/02/16/03-kirstenbosch-boomslang-canopy-pixar.png
+card-img: /assets/images/cards/2026-02-16.webp
 ---
 
 # 16 Febbraio 2026: Kirstenbosch, Scalata Eroica della Table Mountain e Funivia
@@ -68,8 +69,6 @@ Dopo un meritatissimo pranzo in famiglia al ristorante in vetta (14:33), ci godi
 ### Capitolo 4: Pomeriggio di Relax — Starbucks a Cavendish Square, Piscina e Pizza a Camps Bay
 
 Nel pomeriggio, dopo la discesa in funivia, tappa al centro commerciale **Cavendish Square** (Claremont) per una meritatissima pausa caffè da **Starbucks** — con l'immancabile errore di rito sul bicchiere: *"Ricardo"* con una sola C accanto a *"Kate"* — e poi in gioielleria: Papino offre una gemma ad Ale e a Seby, ma **Ale dice "no grazie, ci voglio pensare!"**, travolto da un'epica crisi di indecisione (*"mi piace questa, mi piace quella, non so quale comprare!"*) — alla fine finiamo per fotografarne tantissime, prima di fare un po' di spesa per la sera!
-
-{% include captionizer.html original="/assets/images/original/2026/02/16/10-starbucks-riccardo-kate.jpg" pixar="/assets/images/pixar/2026/02/16/10-starbucks-riccardo-kate-pixar.png" caption="Pausa caffè da Starbucks a Cavendish Square: 'Ricardo' (con una C sola!) & Kate" %}
 
 {% include captionizer.html original="/assets/images/original/2026/02/16/10b-ale-gemma-cavendish-square.jpg" pixar="/assets/images/pixar/2026/02/16/10b-ale-gemma-cavendish-square-pixar.png" caption="Alessandro prova una gemma blu in gioielleria a Cavendish Square (ma 'ci voglio pensare!')" %}
 

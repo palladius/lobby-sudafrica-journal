@@ -2,202 +2,183 @@
 layout: page
 ---
 
-{{ content }}
+<div class="home-wide-wrap">
+  {{ content }}
 
-{% assign posts = paginator.posts | default: site.posts %}
+  {% assign posts = paginator.posts | default: site.posts %}
 
-<div class="home-posts-grid">
-  {% for post in posts %}
-    {% if post.page-status != "REVIEWED" %}{% continue %}{% endif %}
-    {%- capture thumbnail -%}
-      {% if post.thumbnail-img %}
-        {{ post.thumbnail-img }}
-      {% elsif post.cover-img %}
-        {% if post.cover-img.first %}
-          {{ post.cover-img[0].first.first }}
-        {% else %}
-          {{ post.cover-img }}
-        {% endif %}
-      {% endif %}
-    {% endcapture %}
-    {% assign thumbnail=thumbnail | strip %}
+  <div class="home-posts-grid">
+    {% for post in posts %}
+      {% if post.page-status != "REVIEWED" %}{% continue %}{% endif %}
+      {% assign card_src = post.card-img | default: post.cover-img | default: post.thumbnail-img %}
 
-    <a href="{{ post.url | absolute_url }}" class="home-post-card">
-      {% if thumbnail != "" %}
-      <div class="card-image" style="background-image: url('{{ thumbnail | absolute_url }}');"></div>
-      {% else %}
-      <div class="card-image no-image">
-        <span>Diario</span>
-      </div>
-      {% endif %}
-      
-      <div class="card-content">
-        <p class="card-date">
-          {% assign date_format = site.date_format | default: "%d %b %Y" %}
-          {{ post.date | date: date_format }} 📅
-        </p>
-        <h2 class="card-title">{{ post.title | strip_html }}</h2>
-      </div>
-    </a>
-  {% endfor %}
+      <a href="{{ post.url | relative_url }}" class="home-post-card">
+        <div class="card-image-wrap">
+          {% if card_src %}
+            <img class="card-image-el" src="{{ card_src | relative_url }}" alt="{{ post.title | strip_html | escape }}" width="640" height="400" loading="lazy" decoding="async">
+          {% else %}
+            <div class="card-image no-image"><span>Diario</span></div>
+          {% endif %}
+          <span class="card-date-badge">
+            {% assign date_format = site.date_format | default: "%d %b %Y" %}
+            {{ post.date | date: date_format }}
+          </span>
+        </div>
+
+        <div class="card-content">
+          <h2 class="card-title">{{ post.title | strip_html }}</h2>
+        </div>
+      </a>
+    {% endfor %}
+  </div>
+
+  {% if paginator.total_pages > 1 %}
+  <ul class="pagination main-pager">
+    {% if paginator.previous_page %}
+    <li class="page-item previous">
+      <a class="page-link" href="{{ paginator.previous_page_path | relative_url }}">&larr; Newer Posts</a>
+    </li>
+    {% endif %}
+    {% if paginator.next_page %}
+    <li class="page-item next">
+      <a class="page-link" href="{{ paginator.next_page_path | relative_url }}">Older Posts &rarr;</a>
+    </li>
+    {% endif %}
+  </ul>
+  {% endif %}
 </div>
 
-{% if paginator.total_pages > 1 %}
-<ul class="pagination main-pager">
-  {% if paginator.previous_page %}
-  <li class="page-item previous">
-    <a class="page-link" href="{{ paginator.previous_page_path | absolute_url }}">&larr; Newer Posts</a>
-  </li>
-  {% endif %}
-  {% if paginator.next_page %}
-  <li class="page-item next">
-    <a class="page-link" href="{{ paginator.next_page_path | absolute_url }}">Older Posts &rarr;</a>
-  </li>
-  {% endif %}
-</ul>
-{% endif %}
-
 <style>
-/* Homepage Grid Layout */
+.home-wide-wrap {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* Wide Photo-First Grid (2-3 large 16:10 cards per row) */
 .home-posts-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.25rem;
-  margin-top: 1rem;
+  gap: 1.5rem;
+  margin-top: 1.25rem;
   margin-bottom: 3rem;
 }
 
-/* Medium devices (tablets, 768px and up) */
-@media (min-width: 768px) {
+@media (min-width: 640px) {
   .home-posts-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-/* Large devices (desktops, 992px and up) */
-@media (min-width: 992px) {
+@media (min-width: 1024px) {
   .home-posts-grid {
     grid-template-columns: repeat(3, 1fr);
-    gap: 1.5rem;
+    gap: 1.85rem;
   }
 }
 
-/* Extra large monitors (1400px and up) */
-@media (min-width: 1400px) {
-  .home-posts-grid {
-    grid-template-columns: repeat(4, 1fr);
-    gap: 1.5rem;
-  }
-}
-
-/* Compact Card Design */
 .home-post-card {
   display: flex !important;
   flex-direction: column !important;
   background: #ffffff !important;
-  border-radius: 8px !important;
+  border-radius: 14px !important;
   overflow: hidden !important;
   text-decoration: none !important;
   color: inherit !important;
   border: 1px solid rgba(0,0,0,0.08) !important;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04) !important;
-  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.07) !important;
+  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.25s ease !important;
   height: 100% !important;
 }
 
 .home-post-card:hover {
-  transform: translateY(-4px) !important;
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1) !important;
+  transform: translateY(-6px) !important;
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.14) !important;
 }
 
-.card-image {
-  height: 180px !important;
-  background-size: cover !important;
-  background-position: center !important;
+.card-image-wrap {
   position: relative !important;
+  width: 100% !important;
+  aspect-ratio: 16 / 10 !important;
+  overflow: hidden !important;
+  background: #e8f5e9 !important;
+}
+
+.card-image-el {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center 35% !important;
+  display: block !important;
+  transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) !important;
+}
+
+.home-post-card:hover .card-image-el {
+  transform: scale(1.06) !important;
+}
+
+.card-date-badge {
+  position: absolute !important;
+  top: 12px !important;
+  right: 12px !important;
+  background: rgba(20, 24, 28, 0.76) !important;
+  backdrop-filter: blur(6px) !important;
+  color: #ffffff !important;
+  font-size: 0.75rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+  padding: 4px 10px !important;
+  border-radius: 999px !important;
 }
 
 .card-image.no-image {
+  width: 100% !important;
+  height: 100% !important;
   background: linear-gradient(135deg, #e8f5e9, #c8e6c9) !important;
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
 }
 
-.card-image.no-image span {
-  color: #2e7d32 !important;
-  font-weight: 700 !important;
-  font-size: 1.25rem !important;
-  opacity: 0.5 !important;
-  text-transform: uppercase !important;
-  letter-spacing: 0.1em !important;
-}
-
-.home-post-card:hover .card-image::after {
-  content: "" !important;
-  position: absolute !important;
-  top: 0; left: 0; right: 0; bottom: 0 !important;
-  background: rgba(0, 0, 0, 0.05) !important;
-}
-
 .card-content {
-  padding: 0.4rem 1rem 0.8rem 1rem !important; /* Extremely small top padding */
+  padding: 0.85rem 1.15rem 1.05rem !important;
   display: flex !important;
   flex-direction: column !important;
   flex-grow: 1 !important;
   background: #fff !important;
 }
 
-/* Beautiful custom divider */
 .card-content::before {
   content: '';
   display: block;
-  width: 40px;
+  width: 42px;
   height: 3px;
   background: #2e7d32;
-  margin-top: 0.2rem;
-  margin-bottom: 0.4rem;
-  opacity: 0.6;
+  margin-bottom: 0.55rem;
+  opacity: 0.7;
   border-radius: 2px;
   transition: width 0.3s ease, opacity 0.3s ease;
 }
 
 .home-post-card:hover .card-content::before {
-  width: 60px;
+  width: 72px;
   opacity: 1;
 }
 
-.card-date {
-  font-size: 0.72rem !important;
-  color: #888 !important;
-  margin-top: 0 !important;
-  margin-bottom: 0.2rem !important;
-  text-transform: uppercase !important;
-  letter-spacing: 0.05em !important;
-  font-weight: 700 !important;
-  text-align: right !important;
-}
-
 .card-title {
-  font-size: 1.15rem !important;
+  font-size: 1.08rem !important;
   font-weight: 700 !important;
-  line-height: 1.25 !important;
+  line-height: 1.35 !important;
   margin: 0 !important;
-  color: #2c3e50 !important;
+  color: #1e293b !important;
   transition: color 0.2s ease !important;
-  /* Max 3 lines for title to keep height consistent but short */
-  display: -webkit-box !important;
-  -webkit-line-clamp: 3 !important;
-  line-clamp: 3 !important;
-  -webkit-box-orient: vertical !important;
-  overflow: hidden !important;
 }
 
 .home-post-card:hover .card-title {
   color: #2e7d32 !important;
 }
 
-/* Pagination Fix */
 .main-pager {
   margin-top: 3rem !important;
 }

@@ -4,9 +4,11 @@ title_emoji: "🍷 "
 title: "🍷 Lun 23Feb: Franschhoek, Day Two (Solo Adventure)"
 date: 2026-02-23 08:00:00 +0200
 categories: diario
+page-status: REVIEWED
+reviewed: true
 cover-img: /assets/images/pixar/2026/02/23/1218-bttf-tram.png
 thumbnail-img: /assets/images/pixar/2026/02/23/01-wine-tram-entrance.png
-page-status: REVIEWED
+card-img: /assets/images/cards/2026-02-23.webp
 ---
 
 

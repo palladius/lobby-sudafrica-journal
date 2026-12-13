@@ -4,10 +4,11 @@ title_emoji: "🦆 "
 title: "🦆 Mar 17Feb: Vergenoegd Löw, l'Esercito di Anatre, Delaire Graff e One Piece!"
 date: 2026-02-17 11:30:00 +0200
 categories: diario
-cover-img: /assets/images/pixar/2026/02/17/05-duck-parade-prato-bimbi-pixar.png
-thumbnail-img: /assets/images/pixar/2026/02/17/04-duck-parade-ale-seby-pixar.png
 page-status: REVIEWED
 reviewed: true
+cover-img: /assets/images/pixar/2026/02/17/05-duck-parade-prato-bimbi-pixar.png
+thumbnail-img: /assets/images/pixar/2026/02/17/04-duck-parade-ale-seby-pixar.png
+card-img: /assets/images/cards/2026-02-17.webp
 ---
 
 

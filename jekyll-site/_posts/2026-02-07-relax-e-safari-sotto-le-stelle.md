@@ -4,10 +4,11 @@ title_emoji: "🚙 "
 title: "🚙 Sab 7Feb: Relax, Safari e una Cena Sotto le Stelle"
 date: 2026-02-07 10:30:00 +0200
 categories: diario
-thumbnail-img: /assets/images/pixar/20260207/boma-ale-marimba-pixar.jpg
-cover-img: /assets/images/pixar/20260207/boma-dinner-pixar.jpg
 page-status: REVIEWED
 reviewed: true
+thumbnail-img: /assets/images/pixar/20260207/boma-ale-marimba-pixar.jpg
+cover-img: /assets/images/pixar/20260207/boma-dinner-pixar.jpg
+card-img: /assets/images/cards/2026-02-07.webp
 ---
 
 {% include audio_story.html it="/assets/audio/2026/02/07/racconto-it.mp3" en="/assets/audio/2026/02/07/story-en.mp3" %}

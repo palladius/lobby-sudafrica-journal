@@ -4,10 +4,11 @@ title_emoji: "🍷 "
 title: "🍷 Gio 19Feb: Groot Constantia, Parco Avventura sugli Alberi e Troni a Camps Bay"
 date: 2026-02-19 10:30:00 +0200
 categories: diario
-cover-img: /assets/images/pixar/2026/02/19/09-camps-bay-nuvole-twelve-apostles-pixar.png
-thumbnail-img: /assets/images/pixar/2026/02/19/07b-camps-bay-troni-faccia-buffa-pixar.png
 page-status: REVIEWED
 reviewed: true
+cover-img: /assets/images/pixar/2026/02/19/09-camps-bay-nuvole-twelve-apostles-pixar.png
+thumbnail-img: /assets/images/pixar/2026/02/19/07b-camps-bay-troni-faccia-buffa-pixar.png
+card-img: /assets/images/cards/2026-02-19.webp
 ---
 
 # 19 Febbraio 2026: Groot Constantia, Acrobranch sugli Alberi e Tramonto sui Troni di Camps Bay

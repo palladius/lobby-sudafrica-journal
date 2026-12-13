@@ -4,9 +4,11 @@ title_emoji: "🚙 "
 title: "🚙 Ven 6Feb: Atterraggio, Cazzabubbole e Primo Safari!"
 date: 2026-02-06 10:30:00 +0200
 categories: diario
+page-status: REVIEWED
+reviewed: true
 thumbnail-img: /assets/images/pixar/20260206/07-bimbi-rinoceronti-jeep-pixar.png
 cover-img: /assets/images/pixar/20260206/07-bimbi-rinoceronti-jeep-pixar.png
-page-status: REVIEWED
+card-img: /assets/images/cards/2026-02-06.webp
 ---
 
 {% include audio_story.html it="/assets/audio/2026/02/06/racconto-it.mp3" en="/assets/audio/2026/02/06/story-en.mp3" %}

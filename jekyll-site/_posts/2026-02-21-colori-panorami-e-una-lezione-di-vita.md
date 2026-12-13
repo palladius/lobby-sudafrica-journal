@@ -4,9 +4,11 @@ title_emoji: "🌈 "
 title: "🌈 Sab 21Feb: Bo-Kaap, Musei, Panorami: ultimo giorno a Cape Town"
 date: 2026-02-21 09:00:00 +0200
 categories: diario
+page-status: REVIEWED
+reviewed: true
 cover-img: /assets/images/2026-02-21/2026-02-25-11-36-36-bo-kaap-mural-pixar.png
 thumbnail-img: /assets/images/2026-02-21/2026-02-25-11-48-00-belvedere-selfie.jpg
-page-status: REVIEWED
+card-img: /assets/images/cards/2026-02-21.webp
 ---
 
 

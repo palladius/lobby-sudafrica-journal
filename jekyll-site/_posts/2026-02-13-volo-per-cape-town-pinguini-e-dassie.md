@@ -4,10 +4,11 @@ title_emoji: "✈️ "
 title: "✈️ Ven 13Feb: Volo per Cape Town, Pinguini e Invasione di Dassie"
 date: 2026-02-13 09:00:00 +0200
 categories: diario
-cover-img: /assets/images/pixar/2026/02/13/09-boulders-beach-baia-pixar.png
-thumbnail-img: /assets/images/pixar/2026/02/13/06-boulders-primo-pinguino-pixar.png
 page-status: REVIEWED
 reviewed: true
+cover-img: /assets/images/pixar/2026/02/13/09-boulders-beach-baia-pixar.png
+thumbnail-img: /assets/images/pixar/2026/02/13/06-boulders-primo-pinguino-pixar.png
+card-img: /assets/images/cards/2026-02-13.webp
 ---
 
 

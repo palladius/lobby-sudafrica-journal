@@ -4,10 +4,11 @@ title_emoji: "✈️ "
 title: "✈️  Mer 25Feb: Viaggio di Ritorno e Riflessioni Finali"
 date: 2026-02-25 04:00:00 +0200
 categories: diario
-cover-img: /assets/images/2026-02-25/2026-02-25-23-00-55-kids-sleeping-pixar.png
-thumbnail-img: /assets/images/2026-02-25/2026-02-25-05-48-00-gate-a3-selfie.jpg
 page-status: REVIEWED
 reviewed: true
+cover-img: /assets/images/2026-02-25/2026-02-25-23-00-55-kids-sleeping-pixar.png
+thumbnail-img: /assets/images/2026-02-25/2026-02-25-05-48-00-gate-a3-selfie.jpg
+card-img: /assets/images/cards/2026-02-25.webp
 ---
 
 

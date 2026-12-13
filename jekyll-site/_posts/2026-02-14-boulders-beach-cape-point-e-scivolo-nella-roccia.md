@@ -4,10 +4,11 @@ title_emoji: "🐧 "
 title: "🐧 Sab 14Feb: Boulders Beach, Cape Point e lo Scivolo nella Roccia"
 date: 2026-02-14 08:00:00 +0200
 categories: diario
-cover-img: /assets/images/pixar/2026/02/14/03a-boulders-beach-bimbi-abbracciati-pinguini-pixar.png
-thumbnail-img: /assets/images/pixar/2026/02/14/03-boulders-beach-ale-seby-pinguini-pixar.png
 page-status: REVIEWED
 reviewed: true
+cover-img: /assets/images/pixar/2026/02/14/03a-boulders-beach-bimbi-abbracciati-pinguini-pixar.png
+thumbnail-img: /assets/images/pixar/2026/02/14/03-boulders-beach-ale-seby-pinguini-pixar.png
+card-img: /assets/images/cards/2026-02-14.webp
 ---
 
 # 14 Febbraio 2026: Boulders Beach, Cape Point e lo Scivolo nella Roccia

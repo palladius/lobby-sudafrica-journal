@@ -4,10 +4,11 @@ title_emoji: "🦁 "
 title: "🦁 Ven 20Feb: Scalata all'Alba di Lion's Head, Diamanti Shimansky e LEGO al Waterfront"
 date: 2026-02-20 07:15:00 +0200
 categories: diario
-cover-img: /assets/images/pixar/2026/02/20/05-lions-head-vetta-riccardo-ale-pixar.png
-thumbnail-img: /assets/images/pixar/2026/02/20/04-lions-head-ale-scale-ferro-pixar.png
 page-status: REVIEWED
 reviewed: true
+cover-img: /assets/images/pixar/2026/02/20/05-lions-head-vetta-riccardo-ale-pixar.png
+thumbnail-img: /assets/images/pixar/2026/02/20/04-lions-head-ale-scale-ferro-pixar.png
+card-img: /assets/images/cards/2026-02-20.webp
 ---
 
 # 20 Febbraio 2026: Scalata all'Alba di Lion's Head, Shimansky e Waterfront

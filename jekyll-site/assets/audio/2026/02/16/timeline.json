@@ -2,7 +2,7 @@
   "version": 2,
   "date": "2026-02-16",
   "post": "2026-02-16-kirstenbosch-e-scalata-della-table-mountain.md",
-  "slidesCount": 14,
+  "slidesCount": 13,
   "tracks": {
     "it": {
       "duration": 118.22,
@@ -11,72 +11,87 @@
         {
           "start": 0.0,
           "slide": 0,
-          "note": "Colazione a Camps Bay prima della partenza"
+          "note": "Titolo del giorno e introduzione a Camps Bay"
+        },
+        {
+          "start": 4.64,
+          "slide": 3,
+          "note": "Anteprima visiva della scalata della Table Mountain citata nel titolo"
+        },
+        {
+          "start": 9.64,
+          "slide": 0,
+          "note": "Colazione rilassata in casa a Camps Bay prima della partenza"
         },
         {
           "start": 20.32,
           "slide": 1,
-          "note": "Ingresso ai giardini di Kirstenbosch e scultura"
+          "note": "Ingresso al giardino botanico di Kirstenbosch tra sculture e felci"
         },
         {
           "start": 28.57,
           "slide": 2,
-          "note": "Passerella sospesa Boomslang Canopy Walkway"
+          "note": "Passerella sospesa Boomslang Canopy Walkway tra le cime degli alberi"
         },
         {
           "start": 34.24,
           "slide": 3,
-          "note": "Inizio salita ripida tra le rocce verso la Table Mountain"
+          "note": "Sentiero ripidissimo verso il tetto della Table Mountain"
         },
         {
-          "start": 41.5,
+          "start": 39.62,
           "slide": 4,
-          "note": "Scalinata di legno nel bosco"
+          "note": "Ale e Seby si arrampicano sui gradini di legno nel bosco"
         },
         {
-          "start": 47.0,
+          "start": 46.5,
           "slide": 5,
-          "note": "Seby stanco si riposa sulla roccia"
+          "note": "Seby stanco si ferma sulla roccia ad aspettare mamma Kate"
         },
         {
-          "start": 57.3,
+          "start": 52.06,
           "slide": 6,
-          "note": "Meritata pausa di Ale e Seby durante il sentiero"
+          "note": "Pausa di Ale e Seby lungo la salita e racconto dell'imprevisto acqua"
+        },
+        {
+          "start": 61.04,
+          "slide": 3,
+          "note": "Missione lampo di Papino e Ale per recuperare l'acqua tra le rocce"
         },
         {
           "start": 69.92,
           "slide": 7,
-          "note": "Tutta la famiglia in vetta sul plateau"
+          "note": "Arrivo in vetta di tutta la famiglia sul plateau della Table Mountain"
         },
         {
           "start": 75.35,
           "slide": 8,
-          "note": "Panorama spettacolare su Camps Bay dalla vetta"
+          "note": "Vista vertiginosa sulla spiaggia di Camps Bay dalla cima"
         },
         {
           "start": 79.92,
           "slide": 9,
-          "note": "Pranzo di famiglia al ristorante in vetta"
+          "note": "Meritato pranzo di famiglia al ristorante in vetta"
         },
         {
           "start": 82.8,
           "slide": 10,
-          "note": "Discesa in funivia con vista su Lion's Head"
+          "note": "Discesa in funivia con Lion's Head sullo sfondo"
         },
         {
           "start": 91.75,
-          "slide": 11,
-          "note": "Pausa caffè Starbucks a Cavendish Square"
+          "slide": 9,
+          "note": "Pausa caffè al tavolo da Starbucks a Cavendish Square"
         },
         {
-          "start": 99.32,
-          "slide": 12,
-          "note": "Ale in gioielleria valuta le gemme blu"
+          "start": 97.5,
+          "slide": 11,
+          "note": "Ale in gioielleria indeciso davanti alle pietre blu"
         },
         {
           "start": 109.11,
-          "slide": 13,
-          "note": "Relax e tuffo in piscina a Camps Bay"
+          "slide": 12,
+          "note": "Rientro a Camps Bay per il tuffo rigenerante in piscina e cena"
         }
       ],
       "subtitles": [
@@ -93,7 +108,7 @@
         {
           "start": 9.64,
           "end": 14.71,
-          "text": "La giornata comincia presto a Camps Bay con una colazione rilassata in casa."
+          "text": "La giornata comincia presto a Camps Bay, con una colazione rilassata in casa."
         },
         {
           "start": 15.0,
@@ -103,37 +118,37 @@
         {
           "start": 20.32,
           "end": 28.35,
-          "text": "Alle 9:00 entriamo nello spettacolare Giardino Botanico di Kirstenbosch ai piedi della Table Mountain, tra sculture, felci rigogliose"
+          "text": "Alle 9 entriamo nello spettacolare giardino botanico di Kirstenbosch, ai piedi della Table Mountain, tra sculture, felci rigogliose"
         },
         {
           "start": 28.57,
           "end": 33.33,
-          "text": "e la celebre passerella sospesa Boomslang Canopy Walkway in mezzo alle cime degli alberi."
+          "text": "e la celebre passerella sospesa Boomslang Canopy Walkway, in mezzo alle cime degli alberi."
         },
         {
           "start": 34.24,
           "end": 39.42,
-          "text": "Da lì imbocchiamo il sentiero che sale ripidissimo verso il tetto della Table Mountain,"
+          "text": "Da lì imbocchiamo il sentiero che sale ripidissimo verso il tetto della Table Mountain."
         },
         {
           "start": 39.62,
           "end": 45.41,
-          "text": "un'impresa da veri eroi, con Ale e Seby che si arrampicano tra gradini di legno, rocce e canyon boscosi,"
+          "text": "Un'impresa da veri eroi, con Ale e Seby che si arrampicano tra gradini di legno, rocce e canyon boscosi"
         },
         {
           "start": 45.41,
           "end": 51.2,
-          "text": "senza mai mollare, anche quando Seby è stanco e si ferma su una roccia ad aspettare mamma Kate."
+          "text": "senza mai mollare, anche quando Seby, stanco, si ferma su una roccia ad aspettare mamma Kate."
         },
         {
           "start": 52.06,
           "end": 57.08,
-          "text": "Unico piccolo imprevisto degno di nota, al mattino avevamo lasciato buona parte dell'acqua in macchina,"
+          "text": "Unico piccolo imprevisto degno di nota: al mattino avevamo lasciato buona parte dell'acqua in macchina."
         },
         {
           "start": 57.3,
           "end": 60.75,
-          "text": "e così a metà camminata ci siamo ritrovati completamente a secco."
+          "text": "E così a metà camminata ci siamo ritrovati completamente a secco."
         },
         {
           "start": 61.04,
@@ -143,7 +158,7 @@
         {
           "start": 69.92,
           "end": 72.62,
-          "text": "E alla fine ce l'abbiamo fatta!"
+          "text": "E alla fine ce l'abbiamo fatta."
         },
         {
           "start": 72.81,
@@ -158,37 +173,37 @@
         {
           "start": 79.92,
           "end": 82.55,
-          "text": "Un meritatissimo pranzo di famiglia al ristorante in cima,"
+          "text": "Un meritatissimo pranzo di famiglia al ristorante in cima"
         },
         {
           "start": 82.8,
           "end": 87.65,
-          "text": "e la spettacolare discesa in funivia con Lion's Head stagliato contro il cielo azzurro."
+          "text": "e la spettacolare discesa in funivia, con Lion's Head stagliato contro il cielo azzurro."
         },
         {
           "start": 88.39,
           "end": 91.4,
-          "text": "Nel pomeriggio, tappa a Cavendish Square a Claremont:"
+          "text": "Nel pomeriggio, tappa a Cavendish Square a Claremont."
         },
         {
           "start": 91.75,
           "end": 99.11,
-          "text": "pausa caffè da Starbucks con l'immancabile errore sul bicchiere, Riccardo con una sola C accanto a Kate,"
+          "text": "Pausa caffè da Starbucks con l'immancabile errore sul bicchiere, Ricardo con una sola C accanto a Kate, e poi in gioielleria,"
         },
         {
           "start": 99.32,
           "end": 102.03,
-          "text": "e poi in gioielleria dove Papino offre una gemma ad Ale e Seby,"
+          "text": "dove Papino offre una gemma ad Ale e Seby."
         },
         {
           "start": 102.23,
           "end": 104.75,
-          "text": "ma Ale risponde: \"No grazie, ci voglio pensare!\","
+          "text": "Ma Ale risponde: \"No, grazie, ci voglio pensare\"."
         },
         {
           "start": 105.09,
           "end": 108.25,
-          "text": "travolto da un'epica crisi d'indecisione tra tutte le pietre blu."
+          "text": "Travolto da un'epica crisi di indecisione tra tutte le pietre blu."
         },
         {
           "start": 109.11,
@@ -209,72 +224,87 @@
         {
           "start": 0.0,
           "slide": 0,
-          "note": "Breakfast at home in Camps Bay before starting the trip"
+          "note": "Opening title and Camps Bay morning start"
+        },
+        {
+          "start": 4.0,
+          "slide": 7,
+          "note": "Brief Table Mountain preview during episode subtitle"
+        },
+        {
+          "start": 8.31,
+          "slide": 0,
+          "note": "Relaxed breakfast at home in Camps Bay"
         },
         {
           "start": 18.51,
           "slide": 1,
-          "note": "Entering Kirstenbosch Botanical Garden next to giant sculptures"
+          "note": "Entering Kirstenbosch Botanical Garden past giant sculptures"
         },
         {
-          "start": 30.5,
+          "start": 30.0,
           "slide": 2,
-          "note": "On the Boomslang canopy walkway overlooking Table Mountain"
+          "note": "Boomslang Canopy Walkway among the treetops"
         },
         {
           "start": 36.18,
           "slide": 3,
-          "note": "Beginning the steep rocky climb up Table Mountain"
+          "note": "Climbing the steep rocky trail up Table Mountain"
         },
         {
           "start": 43.83,
           "slide": 4,
-          "note": "Ale and Seby climbing wooden steps through the forested canyon"
+          "note": "Ale and Seby scrambling up wooden steps in the forest"
         },
         {
-          "start": 55.61,
+          "start": 50.89,
           "slide": 5,
-          "note": "Seby resting on a boulder waiting for Mom Kate"
+          "note": "Tired little Seby resting on a boulder waiting for Mom Kate"
+        },
+        {
+          "start": 58.15,
+          "slide": 6,
+          "note": "Ale and Seby pausing on the climb during the water twist"
+        },
+        {
+          "start": 66.32,
+          "slide": 3,
+          "note": "Dad and Ale hiking back up the steep rocks with water"
         },
         {
           "start": 74.17,
-          "slide": 6,
-          "note": "A well-deserved hug and break during the hike"
+          "slide": 7,
+          "note": "Whole family reaching the summit plateau of Table Mountain"
+        },
+        {
+          "start": 80.34,
+          "slide": 8,
+          "note": "Jaw-dropping views down onto Camps Bay Beach"
+        },
+        {
+          "start": 84.99,
+          "slide": 9,
+          "note": "Well-earned family lunch at the summit restaurant"
         },
         {
           "start": 88.98,
-          "slide": 7,
-          "note": "Reaching the summit plateau of Table Mountain together"
+          "slide": 10,
+          "note": "Gliding down on the rotating aerial cableway past Lion's Head"
         },
         {
           "start": 95.68,
-          "slide": 8,
-          "note": "Panoramic view straight down to Camps Bay beach"
-        },
-        {
-          "start": 100.03,
           "slide": 9,
-          "note": "Family lunch at the summit restaurant"
+          "note": "Afternoon café break at Cavendish Square"
         },
         {
-          "start": 104.83,
-          "slide": 10,
-          "note": "Riding the cableway down with views of Lion's Head"
-        },
-        {
-          "start": 112.84,
+          "start": 105.3,
           "slide": 11,
-          "note": "Starbucks break at Cavendish Square with misspelled cup"
+          "note": "Ale trying to choose a blue gemstone at the jewelry shop"
         },
         {
-          "start": 118.0,
+          "start": 117.17,
           "slide": 12,
-          "note": "Ale looking at gemstones in the jewellery shop"
-        },
-        {
-          "start": 122.0,
-          "slide": 13,
-          "note": "Refreshing dip in the pool back home in Camps Bay"
+          "note": "Back home in Camps Bay for a refreshing dip in the pool"
         }
       ],
       "subtitles": [
@@ -286,17 +316,17 @@
         {
           "start": 3.32,
           "end": 7.27,
-          "text": "Kirstenbosch: the heroic hike up Table Mountain and the cableway ride down."
+          "text": "Kirstenbosch, the heroic hike up Table Mountain, and the cableway ride down."
         },
         {
           "start": 8.31,
           "end": 11.74,
-          "text": "The day starts early in Camps Bay with a relaxed breakfast at home,"
+          "text": "The day starts early in Camps Bay with a relaxed breakfast at home."
         },
         {
           "start": 12.28,
           "end": 14.7,
-          "text": "Dad, Ricardo, Ale, and Seby"
+          "text": "Dad, Riccardo, Ale, and Seby,"
         },
         {
           "start": 15.01,
@@ -311,7 +341,7 @@
         {
           "start": 26.45,
           "end": 33.09,
-          "text": "strolling past giant sculptures and lush ferns all the way up to the famous Boomslang canopy walkway,"
+          "text": "strolling past giant sculptures and lush ferns all the way up to the famous Boomslang Canopy Walkway,"
         },
         {
           "start": 33.39,
@@ -321,92 +351,92 @@
         {
           "start": 36.18,
           "end": 43.58,
-          "text": "From there, we take on the steep trail, climbing all the way to the top of Table Mountain."
+          "text": "From there, we take on the steep trail climbing all the way to the top of Table Mountain, a truly heroic feat,"
         },
         {
           "start": 43.83,
           "end": 50.21,
-          "text": "A truly heroic feat with Ale and Seby scrambling up wooden steps, rocks, and forested canyons"
+          "text": "with Ale and Seby scrambling up wooden steps, rocks, and forested canyons without ever giving up,"
         },
         {
           "start": 50.89,
           "end": 54.63,
-          "text": "without ever giving up."
+          "text": "even when a tired little Seby pauses on a boulder to wait for Mom Kate."
         },
         {
           "start": 55.61,
           "end": 57.93,
-          "text": "Even when a tired little Seby"
+          "text": "One unforgettable twist along the way."
         },
         {
           "start": 58.15,
           "end": 60.98,
-          "text": "pauses on a boulder to wait for Mom Kate."
+          "text": "We accidentally left most of our water back in the car,"
         },
         {
           "start": 61.39,
           "end": 66.11,
-          "text": "One unforgettable twist along the way: we accidentally left most of our water back in the car,"
+          "text": "and halfway up the mountain, we ran completely dry. With legs of steel,"
         },
         {
           "start": 66.32,
           "end": 73.14,
-          "text": "and halfway up the mountain, we ran completely dry."
+          "text": "Dad and Ale went on a rescue mission all the way down to buy five liters of water and hiked right back to save the expedition."
         },
         {
           "start": 74.17,
           "end": 76.45,
-          "text": "With legs of steel,"
+          "text": "And in the end, we made it."
         },
         {
           "start": 76.85,
           "end": 80.0,
-          "text": "Dad and Ale went on a rescue mission all the way down"
+          "text": "All four of us reached the summit plateau of Table Mountain,"
         },
         {
           "start": 80.34,
           "end": 84.71,
-          "text": "to buy 5 liters of water and hiked right back to save the expedition!"
+          "text": "soaking in the jaw-dropping views straight down onto Camps Bay Beach,"
         },
         {
           "start": 84.99,
           "end": 88.74,
-          "text": "And in the end, we made it!"
+          "text": "celebrating with a well-earned family lunch at the summit restaurant,"
         },
         {
           "start": 88.98,
           "end": 94.73,
-          "text": "All four of us reached the summit plateau of Table Mountain,"
+          "text": "and gliding back down on the rotating aerial cableway with Lion's Head shining against the blue sky."
         },
         {
           "start": 95.68,
           "end": 99.79,
-          "text": "soaking in the jaw-dropping views straight down onto Camps Bay beach,"
+          "text": "In the afternoon, we stopped by Cavendish Square in Claremont for a Starbucks break,"
         },
         {
           "start": 100.03,
           "end": 101.95,
-          "text": "celebrating with a well-earned family lunch"
+          "text": "complete with the classic misspelling,"
         },
         {
           "start": 102.19,
           "end": 104.62,
-          "text": "at the summit restaurant,"
+          "text": "Riccardo with one C, next to Kate,"
         },
         {
           "start": 104.83,
           "end": 112.44,
-          "text": "and gliding back down on the rotating aerial cableway with Lion's Head shining against the blue sky."
+          "text": "followed by a visit to a jewelry shop where Dad offered Ale and Seby a gemstone. Ale politely replied, No thanks, I want to think about it,"
         },
         {
           "start": 112.84,
           "end": 116.25,
-          "text": "In the afternoon, we stopped by Cavendish Square in Claremont for a Starbucks break,"
+          "text": "hilariously unable to decide which sparkling blue stone he liked best."
         },
         {
           "start": 117.17,
           "end": 125.63,
-          "text": "complete with the classic misspelling: Ricardo with one C next to Kate. Followed by a visit to a jewellery shop where Dad offered Ale and Seby a gemstone. Ale politely replied, 'No thanks, I want to think about it,' hilariously unable to decide which sparkly blue stone he liked best. Finally, back home in Camps Bay for a refreshing dip in the pool, homemade pizza, and a crisp glass of white wine. A truly legendary day!"
+          "text": "Finally, back home in Camps Bay for a refreshing dip in the pool, homemade pizza, and a crisp glass of white wine. A truly legendary day."
         }
       ]
     }
