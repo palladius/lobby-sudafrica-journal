@@ -10,12 +10,12 @@ layout: page
   <!-- 🎬 Tappa Tabs + Order Toggle -->
   <div class="home-tabs-bar">
     <div class="home-stage-tabs" role="tablist" aria-label="Tappe del viaggio">
-      <button type="button" class="stage-tab active" data-stage="all" onclick="filterHomeStage('all', this)">Tutte le Tappe</button>
-      <button type="button" class="stage-tab" data-stage="tappa1" onclick="filterHomeStage('tappa1', this)">🦁 1. Pilanesberg</button>
-      <button type="button" class="stage-tab" data-stage="tappa2" onclick="filterHomeStage('tappa2', this)">🦒 2. Johannesburg</button>
-      <button type="button" class="stage-tab" data-stage="tappa3" onclick="filterHomeStage('tappa3', this)">🍷 3. Cape Town &amp; Simon's Beach</button>
-      <button type="button" class="stage-tab" data-stage="tappa4" onclick="filterHomeStage('tappa4', this)">🍷 4. Franschhoek Solo</button>
-      <button type="button" class="stage-tab" data-stage="ritorno" onclick="filterHomeStage('ritorno', this)">✈️ Ritorno</button>
+      <button type="button" class="stage-tab active" data-stage="all" onclick="filterHomeStage('all', this)">Tutte le Tappe (21)</button>
+      <button type="button" class="stage-tab" data-stage="tappa1" onclick="filterHomeStage('tappa1', this)">🦁 1. Pilanesberg (6)</button>
+      <button type="button" class="stage-tab" data-stage="tappa2" onclick="filterHomeStage('tappa2', this)">🦒 2. Johannesburg (2)</button>
+      <button type="button" class="stage-tab" data-stage="tappa3" onclick="filterHomeStage('tappa3', this)">🍷 3. Cape Town &amp; Simon's Beach (9)</button>
+      <button type="button" class="stage-tab" data-stage="tappa4" onclick="filterHomeStage('tappa4', this)">🍷 4. Franschhoek Solo (3)</button>
+      <button type="button" class="stage-tab" data-stage="ritorno" onclick="filterHomeStage('ritorno', this)">✈️ Ritorno (1)</button>
     </div>
 
     <button type="button" class="sort-order-btn" id="btnHomeOrder" onclick="toggleHomeOrder()" title="Inverti ordine cronologico">
@@ -70,15 +70,17 @@ layout: page
 function filterHomeStage(stage, btn) {
   var tabs = document.querySelectorAll('.home-stage-tabs .stage-tab');
   tabs.forEach(function(t) { t.classList.remove('active'); });
-  if (btn) btn.classList.add('active');
+  if (btn) {
+    btn.classList.add('active');
+  } else {
+    var matchBtn = document.querySelector('.home-stage-tabs .stage-tab[data-stage="' + stage + '"]');
+    if (matchBtn) matchBtn.classList.add('active');
+  }
 
   var cards = document.querySelectorAll('#homePostsGrid .home-post-card');
   cards.forEach(function(c) {
-    if (stage === 'all' || c.getAttribute('data-stage') === stage) {
-      c.style.display = '';
-    } else {
-      c.style.display = 'none';
-    }
+    var keep = (stage === 'all' || c.getAttribute('data-stage') === stage);
+    c.classList.toggle('is-hidden-stage', !keep);
   });
 }
 
@@ -187,7 +189,7 @@ function toggleHomeOrder() {
 }
 
 .home-post-card {
-  display: flex !important;
+  display: flex;
   flex-direction: column !important;
   background: #14181c !important;
   border-radius: 14px !important;
@@ -198,6 +200,10 @@ function toggleHomeOrder() {
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14) !important;
   transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.25s ease !important;
   height: 100% !important;
+}
+
+.home-post-card.is-hidden-stage {
+  display: none !important;
 }
 
 .home-post-card:hover {
