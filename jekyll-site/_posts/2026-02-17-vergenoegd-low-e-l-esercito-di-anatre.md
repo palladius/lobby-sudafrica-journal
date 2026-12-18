@@ -17,8 +17,6 @@ clean-title: "Vergenoegd Löw, l'Esercito di Anatre, Delaire Graff e One Piece!"
 
 # 17 Febbraio 2026: Galeoni Pirata, l'Esercito di Anatre, Delaire Graff e Camps Bay
 
-*(Nota: post arricchito dalle 129 foto su Immich mantenendo il racconto originale di Riccardo — pronto per la revisione!)*
-
 ### Capitolo 1: Avvistamento Pirata ai Cape Town Film Studios
 
 Lungo la strada verso le Winelands (10:20), sorpresa inaspettata passando davanti ai **Cape Town Film Studios**: spunta un gigantesco **galeone dei pirati** sul set cinematografico (proprio dove girano *One Piece*!). Non sapevamo ancora che avrebbe chiuso il cerchio della giornata davanti alla TV la sera!

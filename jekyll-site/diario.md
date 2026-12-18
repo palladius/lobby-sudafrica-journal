@@ -307,7 +307,6 @@ cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.
             <div class="diary-card-thumb-wrap">
               <img class="diary-card-thumb" src="{{ card_src | relative_url }}" alt="{{ post.title | strip_html | escape }}" width="640" height="400" loading="lazy" decoding="async">
               <span class="diary-card-date-pill">{{ post.date | date: "%d/%m" }}</span>
-              <span class="diary-card-star" title="Confermato da Riccardo">{% if post.reviewed or post.page-status == "REVIEWED" %}⭐{% else %}🚧{% endif %}</span>
             </div>
             <div class="diary-card-body">
               <h3 class="diary-card-title">{{ post.clean-title | default: post.title | strip_html }}</h3>
@@ -333,7 +332,6 @@ cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.
             <div class="diary-card-thumb-wrap">
               <img class="diary-card-thumb" src="{{ card_src | relative_url }}" alt="{{ post.title | strip_html | escape }}" width="640" height="400" loading="lazy" decoding="async">
               <span class="diary-card-date-pill">{{ post.date | date: "%d/%m" }}</span>
-              <span class="diary-card-star" title="Confermato da Riccardo">{% if post.reviewed or post.page-status == "REVIEWED" %}⭐{% else %}🚧{% endif %}</span>
             </div>
             <div class="diary-card-body">
               <h3 class="diary-card-title">{{ post.clean-title | default: post.title | strip_html }}</h3>
@@ -359,7 +357,6 @@ cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.
             <div class="diary-card-thumb-wrap">
               <img class="diary-card-thumb" src="{{ card_src | relative_url }}" alt="{{ post.title | strip_html | escape }}" width="640" height="400" loading="lazy" decoding="async">
               <span class="diary-card-date-pill">{{ post.date | date: "%d/%m" }}</span>
-              <span class="diary-card-star" title="Confermato da Riccardo">{% if post.reviewed or post.page-status == "REVIEWED" %}⭐{% else %}🚧{% endif %}</span>
             </div>
             <div class="diary-card-body">
               <h3 class="diary-card-title">{{ post.clean-title | default: post.title | strip_html }}</h3>
@@ -385,7 +382,6 @@ cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.
             <div class="diary-card-thumb-wrap">
               <img class="diary-card-thumb" src="{{ card_src | relative_url }}" alt="{{ post.title | strip_html | escape }}" width="640" height="400" loading="lazy" decoding="async">
               <span class="diary-card-date-pill">{{ post.date | date: "%d/%m" }}</span>
-              <span class="diary-card-star" title="Confermato da Riccardo">{% if post.reviewed or post.page-status == "REVIEWED" %}⭐{% else %}🚧{% endif %}</span>
             </div>
             <div class="diary-card-body">
               <h3 class="diary-card-title">{{ post.clean-title | default: post.title | strip_html }}</h3>
@@ -412,7 +408,6 @@ cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.
             <div class="diary-card-thumb-wrap">
               <img class="diary-card-thumb" src="{{ card_src | relative_url }}" alt="{{ post.clean-title | default: post.title | strip_html | escape }}" width="640" height="400" loading="lazy" decoding="async">
               <span class="diary-card-date-pill">{{ post.date | date: "%d/%m" }}</span>
-              <span class="diary-card-star" title="Confermato da Riccardo">{% if post.reviewed or post.page-status == "REVIEWED" %}⭐{% else %}🚧{% endif %}</span>
             </div>
             <div class="diary-card-body">
               <h3 class="diary-card-title">{{ post.clean-title | default: post.title | strip_html }}</h3>

@@ -16,8 +16,6 @@ clean-title: "Kirstenbosch, Scalata Eroica della Table Mountain e Discesa in Fun
 
 {% include audio_story.html it="/assets/audio/2026/02/16/racconto-it.mp3" en="/assets/audio/2026/02/16/story-en.mp3" %}
 
-*(Bozza notturna ricostruita dalle 64 foto su Immich — pronta per la revisione e gli aneddoti di Riccardo!)*
-
 ### Capitolo 1: Colazione a Camps Bay e Giardini Botanici di Kirstenbosch
 
 La giornata comincia presto a Camps Bay con una colazione rilassata in casa — Papino Riccardo, Ale e Seby pronti per una delle imprese più epiche di tutto il viaggio.

@@ -18,8 +18,6 @@ clean-title: "Ritorno a Zurigo, l'Aragosta da Google e il Riabbraccio con Ale e 
 
 {% include audio_story.html it="/assets/audio/2026/02/26/racconto-it.mp3" en="/assets/audio/2026/02/26/story-en.mp3" %}
 
-*(Epilogo del diario di viaggio a Zurigo — ricostruito dagli scatti del rientro, pronto per la revisione di Riccardo!)*
-
 ### Capitolo 1: In Ufficio a Zurigo… con un Saluto da "Lobby"!
 
 Dopo l'atterraggio notturno da Città del Capo via Parigi, la mattina del 26 febbraio si torna alla realtà di **Zurigo**: giacca invernale e rientro davanti agli uffici di **Google**. L'assenza della famiglia per gli ultimi tre giorni di avventura in solitaria si era fatta sentire, e proprio lì davanti ai mattoni dell'ufficio spunta un camioncino **Bianchi** con una gigantesca **aragosta rossa** stampata sulla fiancata! Impossibile non sorridere e non pensare subito al fedele **"Lobby" the Lobster**, il compagno di viaggio digitale che ha trascritto e custodito questo diario fin dal primo giorno in Sudafrica, in un momento quasi romantico e nostalgico!
