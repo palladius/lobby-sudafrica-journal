@@ -1,0 +1,323 @@
+{
+  "day": "2026-02-08",
+  "title": {
+    "it": "🚙 Dom 8Feb: Safari all'Alba e Leoni! 🦁",
+    "en": "🚙 Sun 8Feb: Dawn Safari and Lions! 🦁",
+    "de": "🚙 So 8. Feb: Safari bei Sonnenaufgang und Löwen! 🦁"
+  },
+  "clean_title": {
+    "it": "Safari all'Alba e Leoni!",
+    "en": "Dawn Safari and Lions!",
+    "de": "Safari bei Sonnenaufgang und Löwen!"
+  },
+  "blocks": {
+    "alba sul pilanesberg con le mongolfiere all orizzonte": {
+      "en": "Sunrise over Pilanesberg with hot air balloons on the horizon",
+      "de": "Sonnenaufgang über dem Pilanesberg mit Heißluftballons am Horizont"
+    },
+    "tre gnu all alba": {
+      "en": "Three wildebeests at dawn",
+      "de": "Drei Gnus im Morgengrauen"
+    },
+    "mamma impala che allatta il suo piccolo": {
+      "en": "Mother impala nursing her calf",
+      "de": "Impala-Mutter säugt ihr Junges"
+    },
+    "seby e il rinoceronte bianco": {
+      "en": "Seby and the white rhino",
+      "de": "Seby und das Breitmaulnashorn"
+    },
+    "foto di famiglia sul fuoristrada con i rinoceronti alle spalle": {
+      "en": "Family photo in the safari vehicle, with rhinos behind us",
+      "de": "Familienfoto im Geländewagen mit den Nashörnern im Hintergrund"
+    },
+    "il branco di leoni": {
+      "en": "The pride of Lions",
+      "de": "Das Löwenrudel"
+    },
+    "zebra e gnu": {
+      "en": "Zebra and Wildebeest",
+      "de": "Zebra und Gnu"
+    },
+    "lo sciacallo dalla gualdrappa tra l erba alta": {
+      "en": "Black-backed jackal in the tall grass",
+      "de": "Schabrackenschakal im hohen Gras"
+    },
+    "un impala immortalata a mezz aria mentre salta la strada": {
+      "en": "An impala caught mid-air leaping across the road",
+      "de": "Ein Impala, mitten in der Luft beim Sprung über die Straße eingefangen"
+    },
+    "grey go away bird": {
+      "en": "Grey go-away-bird",
+      "de": "Graulärmvogel"
+    },
+    "kori bustards": {
+      "en": "Kori Bustards",
+      "de": "Riesentrappen"
+    },
+    "le antilopi tsessebe nella savana": {
+      "en": "Tsessebe antelopes in the savanna",
+      "de": "Tsessebe-Antilopen in der Savanne"
+    },
+    "selfie con gli elefanti": {
+      "en": "Selfie with the Elephants",
+      "de": "Selfie mit den Elefanten"
+    },
+    "ale e seby felici sul fuoristrada": {
+      "en": "Ale and Seby happy in the safari vehicle",
+      "de": "Ale und Seby glücklich im Geländewagen"
+    },
+    "il branco di elefanti in cammino verso la pozza": {
+      "en": "The herd of elephants walking toward the waterhole",
+      "de": "Die Elefantenherde auf dem Weg zum Wasserloch"
+    },
+    "un cucciolo di elefante sguazza felice nel fiume": {
+      "en": "A baby elephant splashing happily in the river",
+      "de": "Ein Elefantenjunges planscht vergnügt im Fluss"
+    },
+    "mamma e figlio sorridenti con gli elefanti alle spalle": {
+      "en": "Smiling mother and son, with elephants behind them",
+      "de": "Lächelnde Mutter mit Sohn, die Elefanten im Hintergrund"
+    },
+    "i bambini in piscina": {
+      "en": "The kids in the pool",
+      "de": "Die Kinder im Pool"
+    },
+    "riposo in camera": {
+      "en": "Resting in the room",
+      "de": "Ausruhen im Zimmer"
+    },
+    "la mappa del pilanesberg": {
+      "en": "The map of Pilanesberg",
+      "de": "Die Karte des Pilanesberg"
+    },
+    "famiglia in auto": {
+      "en": "Family in the car",
+      "de": "Familie im Auto"
+    },
+    "elefante che beve": {
+      "en": "Elephant drinking",
+      "de": "Trinkender Elefant"
+    },
+    "seby nell hide": {
+      "en": "Seby in the Hide",
+      "de": "Seby im Beobachtungsversteck (Hide)"
+    },
+    "impala maschio al lago": {
+      "en": "Male impala by the lake",
+      "de": "Männlicher Impala am See"
+    },
+    "selfie con sebi e la zebra": {
+      "en": "Selfie with Seby and the Zebra",
+      "de": "Selfie mit Seby und dem Zebra"
+    },
+    "primo piano della zebra": {
+      "en": "Close-up of the Zebra",
+      "de": "Nahaufnahme des Zebras"
+    },
+    "zebra di profilo": {
+      "en": "Zebra in profile",
+      "de": "Zebra im Profil"
+    },
+    "ippopotami in acqua": {
+      "en": "Hippos in the water",
+      "de": "Flusspferde im Wasser"
+    },
+    "kate e la giraffa": {
+      "en": "Kate and the Giraffe",
+      "de": "Kate und die Giraffe"
+    },
+    "giraffa al tramonto": {
+      "en": "Giraffe at sunset",
+      "de": "Giraffe bei Sonnenuntergang"
+    },
+    "leoni": {
+      "en": "Lions",
+      "de": "Löwen"
+    },
+    "5 branco": {
+      "en": "5 (pride)",
+      "de": "5 (Rudel)"
+    },
+    "elefanti": {
+      "en": "Elephants",
+      "de": "Elefanten"
+    },
+    "branco cuccioli": {
+      "en": "herd + calves",
+      "de": "Herde + Jungtiere"
+    },
+    "rinoceronte bianco": {
+      "en": "White rhino",
+      "de": "Breitmaulnashorn"
+    },
+    "giraffa": {
+      "en": "Giraffe",
+      "de": "Giraffe"
+    },
+    "ippopotami": {
+      "en": "Hippos",
+      "de": "Flusspferde"
+    },
+    "zebre": {
+      "en": "Zebras",
+      "de": "Zebras"
+    },
+    "gnu": {
+      "en": "Wildebeests",
+      "de": "Gnus"
+    },
+    "branco enorme": {
+      "en": "huge herd",
+      "de": "riesige Herde"
+    },
+    "impala": {
+      "en": "Impala",
+      "de": "Impalas"
+    },
+    "20": {
+      "en": "20+",
+      "de": "20+"
+    },
+    "tsessebe": {
+      "en": "Tsessebe",
+      "de": "Tsessebe"
+    },
+    "1": {
+      "en": "1+",
+      "de": "1+"
+    },
+    "sciacallo": {
+      "en": "Jackal",
+      "de": "Schakal"
+    },
+    "kori bustard": {
+      "en": "Kori Bustard",
+      "de": "Riesentrappe"
+    },
+    "faraona": {
+      "en": "Guineafowl",
+      "de": "Perlhuhn"
+    },
+    "gheppio": {
+      "en": "Kestrel",
+      "de": "Turmfalke"
+    },
+    "riepilogo avvistamenti di oggi": {
+      "en": "🔭 Today’s Sightings Summary",
+      "de": "🔭 Übersicht der heutigen Sichtungen"
+    },
+    "la sveglia suona alle 4 30 del mattino un orario che sarebbe brutale in qualsiasi altra circostanza ma non qui l aria è fresca e frizzante e la promessa di vedere la savana risvegliarsi ci dà la carica": {
+      "en": "The alarm goes off at 4:30 AM—a time that would feel brutal in any other situation, but not here. The air is crisp and fresh, and the promise of watching the savannah wake up gets us completely energized.",
+      "de": "Der Wecker klingelt um 4:30 Uhr morgens – eine Uhrzeit, die unter allen anderen Umständen brutal wäre, aber nicht hier. Die Luft ist kühl und frisch, und die Aussicht darauf, die Savanne erwachen zu sehen, gibt uns sofort Energie."
+    },
+    "safari del mattino dalle 5 30": {
+      "en": "Morning Safari (from 5:30 AM)",
+      "de": "Morgensafari (ab 5:30 Uhr)"
+    },
+    "all alba la valle del pilanesberg si accende di rosa con le mongolfiere che salgono lente all orizzonte": {
+      "en": "At dawn, the Pilanesberg valley glows pink as hot air balloons rise slowly on the horizon.",
+      "de": "Bei Sonnenaufgang erstrahlt das Tal von Pilanesberg in Rosa, während am Horizont langsam Heißluftballons aufsteigen."
+    },
+    "la giornata è iniziata alla grande con una serie di avvistamenti incredibili uno dopo l altro": {
+      "en": "The day kicked off in grand style with a string of incredible sightings, one right after another.",
+      "de": "Der Tag begann großartig mit einer Reihe unglaublicher Sichtungen, eine nach der anderen."
+    },
+    "abbiamo iniziato con tre gnu": {
+      "en": "We started with three <strong>Wildebeest</strong>.",
+      "de": "Den Anfang machten drei <strong>Gnus</strong>."
+    },
+    "subito dopo un branco di circa 20 impala tra cui una mamma che allattava il suo piccolo": {
+      "en": "Right after that, a herd of about 20 <strong>Impalas</strong>, including a mother nursing her baby.",
+      "de": "Gleich danach eine Herde von etwa 20 <strong>Impalas</strong>, darunter eine Mutter, die ihr Junges säugte."
+    },
+    "poi è stata la volta di un rinoceronte bianco con seby in primo piano pieno di stupore": {
+      "en": "Next up was a <strong>White Rhino</strong>, with Seby in the foreground full of awe.",
+      "de": "Dann war ein <strong>Breitmaulnashorn</strong> an der Reihe, mit Seby voller Staunen im Vordergrund."
+    },
+    "poco dopo l avvistamento clou un branco di leoni due adulti e tre cuccioli che riposavano con una leonessa in perlustrazione": {
+      "en": "Shortly after, the highlight sighting: a <strong>pride of Lions!</strong> Two adults and three cubs resting, with a lioness out on patrol.",
+      "de": "Kurz darauf das absolute Highlight: ein <strong>Löwenrudel!</strong> Zwei erwachsene Tiere und drei Junge beim Ausruhen, während eine Löwin auf Patrouille war."
+    },
+    "e ancora un enorme branco di gnu questa volta con una zebra solitaria in mezzo a loro": {
+      "en": "And then, a huge herd of <strong>Wildebeest</strong>, this time with a lone <strong>Zebra</strong> right in the middle of them.",
+      "de": "Und noch mehr: eine riesige Herde <strong>Gnus</strong>, diesmal mit einem einsamen <strong>Zebra</strong> mitten unter ihnen."
+    },
+    "tra l erba alta spunta anche uno sciacallo dalla gualdrappa e un impala ci attraversa la strada con un salto spettacolare": {
+      "en": "From the tall grass a <strong>black-backed jackal</strong> also popped out, and an impala crossed the road right in front of us with a spectacular leap!",
+      "de": "Zwischen dem hohen Gras tauchte auch ein <strong>Schabrackenschakal</strong> auf, und ein Impala überquerte direkt vor uns mit einem spektakulären Sprung die Straße!"
+    },
+    "abbiamo anche visto un grey go away bird due kori bustards sei faraone un gheppio e delle antilopi tsessebe": {
+      "en": "We also spotted a <strong>“Grey go-away-bird”</strong>, two <strong>Kori Bustards</strong>, six <strong>Guineafowl</strong>, a <strong>Kestrel</strong>, and some <strong>Tsessebe antelopes</strong>.",
+      "de": "Außerdem haben wir einen <strong>„Grey go-away-bird“</strong> (Graulärmvogel), zwei <strong>Riesentrappen</strong>, sechs <strong>Perlhühner</strong>, einen <strong>Turmfalken</strong> und einige <strong>Tsessebe-Antilopen</strong> gesehen."
+    },
+    "infine un incontro ravvicinato con un enorme branco di elefanti con tanto di cuccioli che ha regalato a riccardo l occasione per un selfie epico": {
+      "en": "Finally, a close encounter with a massive herd of <strong>Elephants</strong>, complete with calves, giving Riccardo the chance for an epic selfie!",
+      "de": "Zum krönenden Abschluss eine hautnahe Begegnung mit einer riesigen <strong>Elefantenherde</strong> samt Jungtieren – was Riccardo die Gelegenheit für ein episches Selfie bescherte!"
+    },
+    "i bambini sono al settimo cielo il branco scende verso l acqua e un cucciolo si mette a sguazzare nel fiume a pochi metri da noi": {
+      "en": "The kids are over the moon: the herd heads down to the water, and a little calf starts splashing around in the river just a few meters away from us.",
+      "de": "Die Kinder sind völlig aus dem Häuschen: Die Herde trottet hinunter zum Wasser, und ein kleines Kalb fängt an, nur wenige Meter von uns entfernt im Fluss zu planschen."
+    },
+    "relax post safari": {
+      "en": "Post-Safari Chill",
+      "de": "Entspannung nach der Safari"
+    },
+    "dopo le emozioni del safari e un ottima colazione siamo passati dalla piscina prima di un meritato riposo in camera": {
+      "en": "After all the safari excitement and a great breakfast, we swung by the pool before taking a well-deserved nap back in the room.",
+      "de": "Nach all der Aufregung der Safari und einem tollen Frühstück schauten wir noch am Pool vorbei, bevor wir uns eine wohlverdiente Pause im Zimmer gönnten."
+    },
+    "pomeriggio in viaggio e safari partenza 15 45": {
+      "en": "Afternoon Drive and Self-Drive Safari (Departure 3:45 PM)",
+      "de": "Nachmittagsfahrt und Safari auf eigene Faust (Abfahrt 15:45 Uhr)"
+    },
+    "dopo il riposo di nuovo in macchina pronti per la nostra avventura in solitaria kate al volante io e i bambini terrorizzati e felicissimi prossima fermata manyane gate ecco la mappa del parco": {
+      "en": "After resting up, back into the car, ready for our solo adventure! Kate behind the wheel, me and the kids “terrified and thrilled.” Next stop: Manyane Gate. Here is the map of the park.",
+      "de": "Nach der Erholung ging es wieder ins Auto, bereit für unser Abenteuer auf eigene Faust! Kate am Steuer, ich und die Kinder „zu Tode erschrocken und überglücklich“. Nächster Halt: Manyane Gate. Hier ist die Karte des Parks."
+    },
+    "abbiamo visto questo magnifico elefante che si abbeverava": {
+      "en": "We saw this magnificent elephant having a drink.",
+      "de": "Wir haben diesen prächtigen Elefanten beim Trinken beobachtet."
+    },
+    "subito dopo ci siamo fermati in un hide un capanno di avvistamento da cui abbiamo potuto osservare gli elefanti in lontananza seby era entusiasta": {
+      "en": "Right after, we stopped at a “hide” (a wildlife observation shelter) where we could watch the elephants in the distance. Seby was thrilled!",
+      "de": "Gleich danach hielten wir an einem „Hide“ (einem Beobachtungsunterstand), von dem aus wir die Elefanten in der Ferne beobachten konnten. Seby war begeistert!"
+    },
+    "abbiamo anche incontrato questo magnifico esemplare di impala maschio vicino al lago": {
+      "en": "We also came across this stunning male Impala near the lake.",
+      "de": "Nahe dem See begegneten wir außerdem diesem prächtigen männlichen Impala."
+    },
+    "la nostra prima conquista non si è fatta attendere una magnifica zebra a bordo strada che ci ha regalato un selfie memorabile con sebi": {
+      "en": "Our first “catch” didn’t keep us waiting long: a gorgeous zebra right by the roadside, which treated us to an unforgettable selfie with Seby.",
+      "de": "Unsere erste „Eroberung“ ließ nicht lange auf sich warten: ein wunderschönes Zebra direkt am Straßenrand, das uns ein unvergessliches Selfie mit Seby bescherte."
+    },
+    "ed ecco un primo piano della nostra amica a strisce": {
+      "en": "And here is a close-up of our striped friend.",
+      "de": "Und hier ist eine Nahaufnahme unseres gestreiften Freundes."
+    },
+    "poco dopo abbiamo avvistato quattro ippopotami che si godevano il fresco anche se un po timidi": {
+      "en": "Shortly after, we spotted four hippos cooling off in the water, even if they were a bit shy.",
+      "de": "Kurz darauf entdeckten wir vier Flusspferde, die sich im Wasser abkühlten, auch wenn sie etwas schüchtern waren."
+    },
+    "e proprio al tramonto l avvistamento che aspettavamo una giraffa anche kate è riuscita a farsi un selfie con lei": {
+      "en": "And right at sunset, the sighting we’d been waiting for: a giraffe! Kate even managed to snap a selfie with her.",
+      "de": "Und genau bei Sonnenuntergang die Sichtung, auf die wir gewartet hatten: eine Giraffe! Sogar Kate hat es geschafft, ein Selfie mit ihr zu machen."
+    },
+    "meta la nascita della foto genio": {
+      "en": "Meta: The Birth of the “#genio” Photo",
+      "de": "Meta: Die Geburt des „#genio“-Fotos"
+    },
+    "dopo una serie di casini e refactoring abbiamo messo a punto un nuovo workflow per evitare errori per celebrare questa illuminazione abbiamo creato un immagine che racchiude il nostro spirito un mix di safari genialità alla einstein e un tocco di caos": {
+      "en": "After a series of mishaps and refactorings, we put together a brand-new workflow to avoid mistakes. To celebrate this epiphany, we created an image that captures our spirit: a mix of safari, Einstein-level genius, and a touch of chaos.",
+      "de": "Nach einer Reihe von Pannen und Refactorings haben wir einen brandneuen Workflow entwickelt, um Fehler zu vermeiden. Um diese Erleuchtung zu feiern, haben wir ein Bild erstellt, das unseren Geist perfekt einfängt: eine Mischung aus Safari, Einstein-Genialität und einer Prise Chaos."
+    },
+    "prossima tappa sun city": {
+      "en": "Next Stop: Sun City!",
+      "de": "Nächster Halt: Sun City!"
+    },
+    "domani ci aspetta il parco acquatico di sun city i bambini sono carichissimi": {
+      "en": "Tomorrow the Sun City water park awaits! The kids are super pumped.",
+      "de": "Morgen erwartet uns der Wasserpark von Sun City! Die Kinder sind schon total aufgedreht."
+    }
+  }
+}

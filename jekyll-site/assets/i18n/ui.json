@@ -1,0 +1,445 @@
+{
+  "ui": {
+    "site_title": {
+      "it": "🇿🇦 Sudafrica 2026: Diario di Famiglia",
+      "en": "🇿🇦 South Africa 2026: Family Journal",
+      "de": "🇿🇦 Südafrika 2026: Familientagebuch"
+    },
+    "nav_diario": {
+      "it": "📖 Diario",
+      "en": "📖 Journal",
+      "de": "📖 Tagebuch"
+    },
+    "nav_about": {
+      "it": "About",
+      "en": "About",
+      "de": "Über uns"
+    },
+    "tab_all": {
+      "it": "Tutte le Tappe (21)",
+      "en": "All Stages (21)",
+      "de": "Alle Etappen (21)"
+    },
+    "tab_1": {
+      "it": "🦁 1. Pilanesberg (6)",
+      "en": "🦁 1. Pilanesberg (6)",
+      "de": "🦁 1. Pilanesberg (6)"
+    },
+    "tab_2": {
+      "it": "🦒 2. Johannesburg (2)",
+      "en": "🦒 2. Johannesburg (2)",
+      "de": "🦒 2. Johannesburg (2)"
+    },
+    "tab_3": {
+      "it": "🍷 3. Cape Town & Simon's Beach (9)",
+      "en": "🍷 3. Cape Town & Simon's Beach (9)",
+      "de": "🍷 3. Kapstadt & Simon's Beach (9)"
+    },
+    "tab_4": {
+      "it": "🍷 4. Franschhoek Solo (3)",
+      "en": "🍷 4. Franschhoek Solo (3)",
+      "de": "🍷 4. Franschhoek Solo (3)"
+    },
+    "tab_5": {
+      "it": "✈️ Ritorno (1)",
+      "en": "✈️ Return (1)",
+      "de": "✈️ Rückreise (1)"
+    },
+    "pill_tappa1": {
+      "it": "Pilanesberg",
+      "en": "Pilanesberg",
+      "de": "Pilanesberg"
+    },
+    "pill_tappa2": {
+      "it": "Johannesburg",
+      "en": "Johannesburg",
+      "de": "Johannesburg"
+    },
+    "pill_tappa3": {
+      "it": "Cape Town",
+      "en": "Cape Town",
+      "de": "Kapstadt"
+    },
+    "pill_tappa4": {
+      "it": "Franschhoek",
+      "en": "Franschhoek",
+      "de": "Franschhoek"
+    },
+    "pill_ritorno": {
+      "it": "Ritorno",
+      "en": "Return",
+      "de": "Rückreise"
+    },
+    "sort_asc": {
+      "it": "📅 5 → 25 Feb",
+      "en": "📅 Feb 5 → 25",
+      "de": "📅 5. → 25. Feb"
+    },
+    "sort_desc": {
+      "it": "🔄 25 → 5 Feb",
+      "en": "🔄 Feb 25 → 5",
+      "de": "🔄 25. → 5. Feb"
+    },
+    "diario_h1": {
+      "it": "📖 Diario di Viaggio",
+      "en": "📖 Travel Journal",
+      "de": "📖 Reisetagebuch"
+    },
+    "diario_sub": {
+      "it": "🇿🇦 Sudafrica, Febbraio 2026",
+      "en": "🇿🇦 South Africa, February 2026",
+      "de": "🇿🇦 Südafrika, Februar 2026"
+    },
+    "diario_intro": {
+      "it": "Il diario del nostro incredibile viaggio in famiglia in Sudafrica 🇿🇦<br><em>Tre settimane tra safari, oceano, vigneti e avventure indimenticabili.</em>",
+      "en": "The journal of our incredible family adventure in South Africa 🇿🇦<br><em>Three weeks of safaris, ocean coastlines, vineyards, and unforgettable memories.</em>",
+      "de": "Das Tagebuch unserer unglaublichen Familienreise nach Südafrika 🇿🇦<br><em>Drei Wochen voller Safaris, Ozeanküsten, Weingüter und unvergesslicher Abenteuer.</em>"
+    },
+    "view_cards": {
+      "it": "🎬 Card Netflix",
+      "en": "🎬 Netflix Cards",
+      "de": "🎬 Netflix-Karten"
+    },
+    "view_list": {
+      "it": "📋 Lista",
+      "en": "📋 List",
+      "de": "📋 Liste"
+    },
+    "phase_1": {
+      "it": "🦁 Prima Tappa: Pilanesberg National Park",
+      "en": "🦁 Stage 1: Pilanesberg National Park",
+      "de": "🦁 1. Etappe: Pilanesberg National Park"
+    },
+    "phase_2": {
+      "it": "🦒 Seconda Tappa: Johannesburg & Dintorni",
+      "en": "🦒 Stage 2: Johannesburg & Surroundings",
+      "de": "🦒 2. Etappe: Johannesburg & Umgebung"
+    },
+    "phase_3": {
+      "it": "🍷 Terza Tappa: Cape Town, Simon's Beach e dintorni",
+      "en": "🍷 Stage 3: Cape Town, Simon's Beach & Surroundings",
+      "de": "🍷 3. Etappe: Kapstadt, Simon's Beach & Umgebung"
+    },
+    "phase_4": {
+      "it": "🍷 4a Tappa: Papino da solo in Franschhoek & Winelands",
+      "en": "🍷 Stage 4: Papino Solo in Franschhoek & Winelands",
+      "de": "🍷 4. Etappe: Papino solo in Franschhoek & Winelands"
+    },
+    "phase_5": {
+      "it": "✈️ Ritorno",
+      "en": "✈️ Return Journey",
+      "de": "✈️ Rückreise"
+    },
+    "prev_day": {
+      "it": "← Giorno Precedente",
+      "en": "← Previous Day",
+      "de": "← Vorheriger Tag"
+    },
+    "next_day": {
+      "it": "Giorno Successivo →",
+      "en": "Next Day →",
+      "de": "Nächster Tag →"
+    },
+    "back_diary": {
+      "it": "← 📖 Torna al Diario",
+      "en": "← 📖 Back to Journal",
+      "de": "← 📖 Zurück zum Tagebuch"
+    },
+    "breadcrumb_diary": {
+      "it": "📖 Diario di Viaggio",
+      "en": "📖 Travel Journal",
+      "de": "📖 Reisetagebuch"
+    },
+    "click_toggle": {
+      "it": "🔄 Clicca per cambiare",
+      "en": "🔄 Click to switch",
+      "de": "🔄 Klicken zum Wechseln"
+    },
+    "mosaic_open": {
+      "it": "🔍 Apri",
+      "en": "🔍 Open",
+      "de": "🔍 Öffnen"
+    },
+    "sightings_notebook": {
+      "it": "📝 Annotati sul taccuino (senza scatto):",
+      "en": "📝 Noted in our safari notebook (no photo):",
+      "de": "📝 Im Safari-Notizbuch vermerkt (ohne Foto):"
+    },
+    "about_p1": {
+      "it": "Questo è il diario di viaggio del Sudafrica della famiglia Carlesso.",
+      "en": "This is the Carlesso family's South Africa travel journal.",
+      "de": "Dies ist das Südafrika-Reisetagebuch der Familie Carlesso."
+    },
+    "about_p2": {
+      "it": "It was vibecoded with openclaw (Lobby) during the trip and then cleaned up with <a href=\"https://antigravity.google/\">Antigravity</a> afterwards.",
+      "en": "It was vibecoded with OpenClaw (Lobby) live during the trip and polished afterwards with <a href=\"https://antigravity.google/\">Antigravity</a>.",
+      "de": "Es wurde während der Reise live mit OpenClaw (Lobby) per Vibecoding erstellt und anschließend mit <a href=\"https://antigravity.google/\">Antigravity</a> verfeinert."
+    }
+  },
+  "posts": {
+    "2026-02-05": {
+      "title": {
+        "it": "✈️  Gio 5Feb: Partenza da Zurigo",
+        "en": "✈️ Thu 5Feb: Departure from Zurich",
+        "de": "✈️ Do 5. Feb: Abreise aus Zürich"
+      },
+      "clean_title": {
+        "it": "Partenza da Zurigo",
+        "en": "Departure from Zurich",
+        "de": "Abreise aus Zürich"
+      }
+    },
+    "2026-02-06": {
+      "title": {
+        "it": "🚙 Ven 6Feb: Atterraggio, Cazzabubbole e Primo Safari!",
+        "en": "🚙 Fri 6Feb: Landing, \"Cazzabubbole\" & First Safari!",
+        "de": "🚙 Fr 6. Feb: Landung, „Cazzabubbole“ & erste Safari!"
+      },
+      "clean_title": {
+        "it": "Atterraggio, Cazzabubbole e Primo Safari!",
+        "en": "Landing, \"Cazzabubbole\" & First Safari!",
+        "de": "Landung, „Cazzabubbole“ & erste Safari!"
+      }
+    },
+    "2026-02-07": {
+      "title": {
+        "it": "🚙 Sab 7Feb: Relax, Safari e una Cena Sotto le Stelle",
+        "en": "🚙 Sat 7Feb: Relaxation, Safari and Dinner Under the Stars",
+        "de": "🚙 Sa 7. Feb: Entspannung, Safari und ein Abendessen unter den Sternen"
+      },
+      "clean_title": {
+        "it": "Relax, Safari e una Cena Sotto le Stelle",
+        "en": "Relaxation, Safari and Dinner Under the Stars",
+        "de": "Entspannung, Safari und ein Abendessen unter den Sternen"
+      }
+    },
+    "2026-02-08": {
+      "title": {
+        "it": "🚙 Dom 8Feb: Safari all'Alba e Leoni! 🦁",
+        "en": "🚙 Sun 8Feb: Dawn Safari and Lions! 🦁",
+        "de": "🚙 So 8. Feb: Safari bei Sonnenaufgang und Löwen! 🦁"
+      },
+      "clean_title": {
+        "it": "Safari all'Alba e Leoni!",
+        "en": "Dawn Safari and Lions!",
+        "de": "Safari bei Sonnenaufgang und Löwen!"
+      }
+    },
+    "2026-02-09": {
+      "title": {
+        "it": "🌊 Lun 9Feb: Sun City, Valley of Waves e Safari Serale",
+        "en": "🌊 Mon 9Feb: Sun City, Valley of Waves & Evening Safari",
+        "de": "🌊 Mo 9. Feb: Sun City, Valley of Waves & Abendsafari"
+      },
+      "clean_title": {
+        "it": "Sun City, Valley of Waves e Safari Serale",
+        "en": "Sun City, Valley of Waves & Evening Safari",
+        "de": "Sun City, Valley of Waves & Abendsafari"
+      }
+    },
+    "2026-02-10": {
+      "title": {
+        "it": "🚙 Mar 10Feb: L'Ultimo Safari e la Valle degli Asini",
+        "en": "🚙 Tue 10Feb: The Last Safari and the Valley of the Donkeys",
+        "de": "🚙 Di 10. Feb: Die letzte Safari und das Tal der Esel"
+      },
+      "clean_title": {
+        "it": "L'Ultimo Safari e la Valle degli Asini",
+        "en": "The Last Safari and the Valley of the Donkeys",
+        "de": "Die letzte Safari und das Tal der Esel"
+      }
+    },
+    "2026-02-11": {
+      "title": {
+        "it": "🦒 Lun 11Feb: Dalle Origini dell'Uomo alle Giraffe",
+        "en": "🦒 Mon 11Feb: From the Origins of Humankind to Giraffes",
+        "de": "🦒 Mo 11. Feb: Von den Ursprüngen der Menschheit bis zu den Giraffen"
+      },
+      "clean_title": {
+        "it": "Dalle Origini dell'Uomo alle Giraffe",
+        "en": "From the Origins of Humankind to Giraffes",
+        "de": "Von den Ursprüngen der Menschheit bis zu den Giraffen"
+      }
+    },
+    "2026-02-12": {
+      "title": {
+        "it": "🛺 Gio 12Feb: Avventura a Soweto, Hop-On Bus e Carnazza",
+        "en": "🛺 Thu 12Feb: Soweto Adventure, Hop-On Bus & Meat Feast",
+        "de": "🛺 Do 12. Feb: Soweto-Abenteuer, Hop-On-Bus & Fleischschmaus"
+      },
+      "clean_title": {
+        "it": "Avventura a Soweto, Hop-On Bus e Carnazza",
+        "en": "Soweto Adventure, Hop-On Bus & Meat Feast",
+        "de": "Soweto-Abenteuer, Hop-On-Bus & Fleischschmaus"
+      }
+    },
+    "2026-02-13": {
+      "title": {
+        "it": "✈️ Ven 13Feb: Volo per Cape Town, Pinguini e Invasione di Dassie",
+        "en": "✈️ Fri 13Feb: Flight to Cape Town, Penguins and Dassie Invasion",
+        "de": "✈️ Fr 13. Feb: Flug nach Kapstadt, Pinguine und eine Dassie-Invasion"
+      },
+      "clean_title": {
+        "it": "Volo per Cape Town, Pinguini e Invasione di Dassie",
+        "en": "Flight to Cape Town, Penguins and Dassie Invasion",
+        "de": "Flug nach Kapstadt, Pinguine und eine Dassie-Invasion"
+      }
+    },
+    "2026-02-14": {
+      "title": {
+        "it": "🐧 Sab 14Feb: Boulders Beach, Cape Point e lo Scivolo nella Roccia",
+        "en": "🐧 Sat 14Feb: Boulders Beach, Cape Point and the Rock Slide",
+        "de": "🐧 Sa 14. Feb: Boulders Beach, Cape Point und die Felsrutsche"
+      },
+      "clean_title": {
+        "it": "Boulders Beach, Cape Point e lo Scivolo nella Roccia",
+        "en": "Boulders Beach, Cape Point and the Rock Slide",
+        "de": "Boulders Beach, Cape Point und die Felsrutsche"
+      }
+    },
+    "2026-02-15": {
+      "title": {
+        "it": "🏖️ Dom 15Feb: Casette di Muizenberg, Guasto in Salita, Chapman's Peak e Tramonto a Camps Bay",
+        "en": "🏖️ Sun 15Feb: Muizenberg Beach Huts, Uphill Breakdown, Chapman's Peak & Camps Bay Sunset",
+        "de": "🏖️ So 15. Feb: Bunte Häuschen in Muizenberg, Panne am Berg, Chapman's Peak & Sonnenuntergang in Camps Bay"
+      },
+      "clean_title": {
+        "it": "Casette di Muizenberg, Guasto in Salita, Chapman's Peak e Tramonto a Camps Bay",
+        "en": "Muizenberg Beach Huts, Uphill Breakdown, Chapman's Peak & Camps Bay Sunset",
+        "de": "Bunte Häuschen in Muizenberg, Panne am Berg, Chapman's Peak & Sonnenuntergang in Camps Bay"
+      }
+    },
+    "2026-02-16": {
+      "title": {
+        "it": "🏔️ Lun 16Feb: Kirstenbosch, Scalata Eroica della Table Mountain e Discesa in Funivia",
+        "en": "🏔️ Mon 16Feb: Kirstenbosch, Heroic Table Mountain Climb and Cableway Descent",
+        "de": "🏔️ Mo 16. Feb: Kirstenbosch, heldenhafte Besteigung des Tafelbergs und Seilbahn-Abfahrt"
+      },
+      "clean_title": {
+        "it": "Kirstenbosch, Scalata Eroica della Table Mountain e Discesa in Funivia",
+        "en": "Kirstenbosch, Heroic Table Mountain Climb and Cableway Descent",
+        "de": "Kirstenbosch, heldenhafte Besteigung des Tafelbergs und Seilbahn-Abfahrt"
+      }
+    },
+    "2026-02-17": {
+      "title": {
+        "it": "🦆 Mar 17Feb: Vergenoegd Löw, l'Esercito di Anatre, Delaire Graff e One Piece!",
+        "en": "🦆 Tue 17Feb: Vergenoegd Löw, the Duck Army, Delaire Graff and One Piece!",
+        "de": "🦆 Di 17. Feb: Vergenoegd Löw, die Enten-Armee, Delaire Graff und One Piece!"
+      },
+      "clean_title": {
+        "it": "Vergenoegd Löw, l'Esercito di Anatre, Delaire Graff e One Piece!",
+        "en": "Vergenoegd Löw, the Duck Army, Delaire Graff and One Piece!",
+        "de": "Vergenoegd Löw, die Enten-Armee, Delaire Graff und One Piece!"
+      }
+    },
+    "2026-02-18": {
+      "title": {
+        "it": "🦭 Mer 18Feb: Hout Bay, l'Isola delle Otarie e il V&A Waterfront",
+        "en": "🦭 Wed 18Feb: Hout Bay, Seal Island and the V&A Waterfront",
+        "de": "🦭 Mi 18. Feb: Hout Bay, die Robbeninsel und die V&A Waterfront"
+      },
+      "clean_title": {
+        "it": "Hout Bay, l'Isola delle Otarie e il V&A Waterfront",
+        "en": "Hout Bay, Seal Island and the V&A Waterfront",
+        "de": "Hout Bay, die Robbeninsel und die V&A Waterfront"
+      }
+    },
+    "2026-02-19": {
+      "title": {
+        "it": "🍷 Gio 19Feb: Groot Constantia, Parco Avventura sugli Alberi e Troni a Camps Bay",
+        "en": "🍷 Thu 19Feb: Groot Constantia, Treetop Adventure Park & Thrones in Camps Bay",
+        "de": "🍷 Do 19. Feb: Groot Constantia, Baumwipfel-Kletterpark & Throne in Camps Bay"
+      },
+      "clean_title": {
+        "it": "Groot Constantia, Parco Avventura sugli Alberi e Troni a Camps Bay",
+        "en": "Groot Constantia, Treetop Adventure Park & Thrones in Camps Bay",
+        "de": "Groot Constantia, Baumwipfel-Kletterpark & Throne in Camps Bay"
+      }
+    },
+    "2026-02-20": {
+      "title": {
+        "it": "🦁 Ven 20Feb: Scalata all'Alba di Lion's Head, Diamanti Shimansky e LEGO al Waterfront",
+        "en": "🦁 Fri 20Feb: Dawn Climb of Lion's Head, Shimansky Diamonds & LEGO at the Waterfront",
+        "de": "🦁 Fr 20. Feb: Aufstieg bei Sonnenaufgang auf den Lion's Head, Shimansky-Diamanten & LEGO an der Waterfront"
+      },
+      "clean_title": {
+        "it": "Scalata all'Alba di Lion's Head, Diamanti Shimansky e LEGO al Waterfront",
+        "en": "Dawn Climb of Lion's Head, Shimansky Diamonds & LEGO at the Waterfront",
+        "de": "Aufstieg bei Sonnenaufgang auf den Lion's Head, Shimansky-Diamanten & LEGO an der Waterfront"
+      }
+    },
+    "2026-02-21": {
+      "title": {
+        "it": "🌈 Sab 21Feb: Bo-Kaap, Musei, Panorami: ultimo giorno a Cape Town",
+        "en": "🌈 Sat 21Feb: Bo-Kaap, Museums, Views: Last Day in Cape Town",
+        "de": "🌈 Sa 21. Feb: Bo-Kaap, Museen, Panoramen: Letzter Tag in Kapstadt"
+      },
+      "clean_title": {
+        "it": "Bo-Kaap, Musei, Panorami: ultimo giorno a Cape Town",
+        "en": "Bo-Kaap, Museums, Views: Last Day in Cape Town",
+        "de": "Bo-Kaap, Museen, Panoramen: Letzter Tag in Kapstadt"
+      }
+    },
+    "2026-02-22": {
+      "title": {
+        "it": "🍷 Dom 22Feb: Addii, Babylonstoren, Fairview and the Wine Tram!",
+        "en": "🍷 Sun 22Feb: Goodbyes, Babylonstoren, Fairview and the Wine Tram!",
+        "de": "🍷 So 22. Feb: Abschiede, Babylonstoren, Fairview und die Wine Tram!"
+      },
+      "clean_title": {
+        "it": "Addii, Babylonstoren, Fairview and the Wine Tram!",
+        "en": "Goodbyes, Babylonstoren, Fairview and the Wine Tram!",
+        "de": "Abschiede, Babylonstoren, Fairview und die Wine Tram!"
+      }
+    },
+    "2026-02-23": {
+      "title": {
+        "it": "🍷 Lun 23Feb: Franschhoek, Day Two (Solo Adventure)",
+        "en": "🍷 Mon 23Feb: Franschhoek, Day Two (Solo Adventure)",
+        "de": "🍷 Mo 23. Feb: Franschhoek, Tag zwei (Solo-Abenteuer)"
+      },
+      "clean_title": {
+        "it": "Franschhoek, Day Two (Solo Adventure)",
+        "en": "Franschhoek, Day Two (Solo Adventure)",
+        "de": "Franschhoek, Tag zwei (Solo-Abenteuer)"
+      }
+    },
+    "2026-02-24": {
+      "title": {
+        "it": "🍷 Mar 24Feb: Franschhoek, Day Three (The Grand Finale)",
+        "en": "🍷 Tue 24Feb: Franschhoek, Day Three (The Grand Finale)",
+        "de": "🍷 Di 24. Feb: Franschhoek, Tag drei (Das große Finale)"
+      },
+      "clean_title": {
+        "it": "Franschhoek, Day Three (The Grand Finale)",
+        "en": "Franschhoek, Day Three (The Grand Finale)",
+        "de": "Franschhoek, Tag drei (Das große Finale)"
+      }
+    },
+    "2026-02-25": {
+      "title": {
+        "it": "✈️  Mer 25Feb: Viaggio di Ritorno e Riflessioni Finali",
+        "en": "✈️ Wed 25Feb: Journey Home & Final Reflections",
+        "de": "✈️ Mi 25. Feb: Heimreise & Abschließende Gedanken"
+      },
+      "clean_title": {
+        "it": "Viaggio di Ritorno e Riflessioni Finali",
+        "en": "Journey Home & Final Reflections",
+        "de": "Heimreise & Abschließende Gedanken"
+      }
+    },
+    "2026-02-26": {
+      "title": {
+        "it": "🏠 Gio 26Feb: Ritorno a Zurigo, l'Aragosta da Google e il Riabbraccio con Ale e Seby",
+        "en": "🏠 Thu 26Feb: Back in Zurich, the Lobster at Google & Reuniting with Ale and Seby",
+        "de": "🏠 Do 26. Feb: Zurück in Zürich, der Hummer bei Google und das Wiedersehen mit Ale und Seby"
+      },
+      "clean_title": {
+        "it": "Ritorno a Zurigo, l'Aragosta da Google e il Riabbraccio con Ale e Seby",
+        "en": "Back in Zurich, the Lobster at Google & Reuniting with Ale and Seby",
+        "de": "Zurück in Zürich, der Hummer bei Google und das Wiedersehen mit Ale und Seby"
+      }
+    }
+  }
+}

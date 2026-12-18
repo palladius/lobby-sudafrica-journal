@@ -1,0 +1,135 @@
+{
+  "day": "2026-02-15",
+  "title": {
+    "it": "🏖️ Dom 15Feb: Casette di Muizenberg, Guasto in Salita, Chapman's Peak e Tramonto a Camps Bay",
+    "en": "🏖️ Sun 15Feb: Muizenberg Beach Huts, Uphill Breakdown, Chapman's Peak & Camps Bay Sunset",
+    "de": "🏖️ So 15. Feb: Bunte Häuschen in Muizenberg, Panne am Berg, Chapman's Peak & Sonnenuntergang in Camps Bay"
+  },
+  "clean_title": {
+    "it": "Casette di Muizenberg, Guasto in Salita, Chapman's Peak e Tramonto a Camps Bay",
+    "en": "Muizenberg Beach Huts, Uphill Breakdown, Chapman's Peak & Camps Bay Sunset",
+    "de": "Bunte Häuschen in Muizenberg, Panne am Berg, Chapman's Peak & Sonnenuntergang in Camps Bay"
+  },
+  "blocks": {
+    "colazione dei campioni in casa con uova strapazzate e funghi": {
+      "en": "Breakfast of champions at home with scrambled eggs and mushrooms",
+      "de": "Weltmeister-Frühstück zu Hause mit Rührei und Champignons"
+    },
+    "la maratona domenicale lungo la costa di false bay vista dall auto": {
+      "en": "The Sunday marathon along the False Bay coast seen from the car",
+      "de": "Der Sonntagsmarathon entlang der Küste der False Bay vom Auto aus gesehen"
+    },
+    "ale e seby al belvedere sopra il porticciolo di kalk bay": {
+      "en": "Ale and Seby at the viewpoint overlooking Kalk Bay harbor",
+      "de": "Ale und Seby am Aussichtspunkt oberhalb des kleinen Hafens von Kalk Bay"
+    },
+    "kate ale e seby davanti alle iconiche casette colorate di muizenberg": {
+      "en": "Kate, Ale, and Seby in front of the iconic colorful beach huts of Muizenberg",
+      "de": "Kate, Ale und Seby vor den berühmten bunten Strandhäuschen von Muizenberg"
+    },
+    "selfie di papino riccardo con ale e seby a muizenberg": {
+      "en": "Selfie of Papino Riccardo with Ale and Seby in Muizenberg",
+      "de": "Selfie von Papino Riccardo mit Ale und Seby in Muizenberg"
+    },
+    "ale e seby alle casette colorate di st james beach": {
+      "en": "Ale and Seby by the colorful beach huts at St James Beach",
+      "de": "Ale und Seby bei den bunten Strandhäuschen am St James Beach"
+    },
+    "riccardo seby e kate lungo le scogliere di chapman s peak drive": {
+      "en": "Riccardo, Seby, and Kate along the cliffs of Chapman's Peak Drive",
+      "de": "Riccardo, Seby und Kate entlang der Klippen des Chapman's Peak Drive"
+    },
+    "riccardo abbraccia ale e seby con tutta la baia di hout bay alle spalle": {
+      "en": "Riccardo hugging Ale and Seby with the whole of Hout Bay behind them",
+      "de": "Riccardo umarmt Ale und Seby mit der gesamten Bucht von Hout Bay im Hintergrund"
+    },
+    "papino riccardo tra seby e ale sul muretto panoramico di chapman s peak con l auto bianca parcheggiata sotto": {
+      "en": "Papino Riccardo between Seby and Ale on the scenic wall at Chapman's Peak (with the white car parked below!)",
+      "de": "Papino Riccardo zwischen Seby und Ale auf der Aussichtsmauer am Chapman's Peak (mit dem weißen Auto unten geparkt!)"
+    },
+    "abbraccio tra fratelli a picco sull oceano turchese di hout bay": {
+      "en": "Brotherly hug perched high above the turquoise ocean of Hout Bay",
+      "de": "Brüderliche Umarmung hoch über dem türkisblauen Ozean von Hout Bay"
+    },
+    "ale e seby incorniciati a chapman s peak drive": {
+      "en": "Ale and Seby framed at Chapman's Peak Drive",
+      "de": "Ale und Seby eingerahmt am Chapman's Peak Drive"
+    },
+    "tuffo immediato nella piscina di casa a camps bay con lion s head sullo sfondo": {
+      "en": "Instant dive into the pool at our house in Camps Bay with Lion's Head in the background",
+      "de": "Sofortiger Sprung in den Pool unseres Hauses in Camps Bay mit dem Lion's Head im Hintergrund"
+    },
+    "seby davanti al tramonto infuocato su camps bay beach": {
+      "en": "Seby in front of the fiery sunset over Camps Bay Beach",
+      "de": "Seby vor dem feurigen Sonnenuntergang über dem Camps Bay Beach"
+    },
+    "riccardo e seby nel negozietto col piatto dell aragosta gigante ciao lobby": {
+      "en": "Riccardo and Seby in the little shop with the giant lobster plate: hi Lobby!",
+      "de": "Riccardo und Seby im kleinen Laden mit dem Riesen-Hummerteller: Hallo Lobby!"
+    },
+    "15 febbraio 2026 muizenberg guasto al cambio chapman s peak drive e tramonto a camps bay": {
+      "en": "February 15, 2026: Muizenberg, Gearbox Breakdown, Chapman’s Peak Drive & Camps Bay Sunset",
+      "de": "15. Februar 2026: Muizenberg, Getriebeschaden, Chapman’s Peak Drive & Sonnenuntergang in Camps Bay"
+    },
+    "nota storica di lobby anche questa domenica epica cade nel mio blackout di febbraio ricostruita in post produzione dalle 138 foto su immich e dai ricordi in diretta di riccardo": {
+      "en": "<em>(Historical note from Lobby: this epic Sunday also fell during my February blackout — reconstructed in post-production from the 138 photos on Immich and Riccardo’s live memories!)</em>",
+      "de": "<em>(Historische Notiz von Lobby: Auch dieser epische Sonntag fällt in meinen Februar-Blackout — nachträglich rekonstruiert aus den 138 Fotos auf Immich und Riccardos Live-Erinnerungen!)</em>"
+    },
+    "capitolo 1 colazione dei campioni la maratona su false bay e il guasto al cambio": {
+      "en": "Chapter 1: Breakfast of Champions, the False Bay Marathon & the Gearbox Breakdown!",
+      "de": "Kapitel 1: Weltmeister-Frühstück, der Marathon an der False Bay und der Getriebeschaden!"
+    },
+    "la domenica inizia come si deve in casa a simon s town una bella colazione dei campioni con uova strapazzate e funghi in una giornata splendida e limpidissima": {
+      "en": "Sunday kicks off properly at our house in Simon’s Town: a proper <strong>breakfast of champions with scrambled eggs and mushrooms</strong> on a gorgeous, crystal-clear morning.",
+      "de": "Der Sonntag beginnt genau richtig zu Hause in Simon’s Town: ein herrliches <strong>Weltmeister-Frühstück mit Rührei und Champignons</strong> an einem strahlenden, glasklaren Tag."
+    },
+    "partiti in macchina lungo la costa di false bay ci ritroviamo davanti una maratona che ci viene incontro proprio per aggirare la gara saliamo per la parte alta boyes drive sopra kalk bay e lì arriva il colpo di scena la macchina va in panne e si rompe la scatola del cambio": {
+      "en": "We set off by car along the <strong>False Bay</strong> coast, only to find a <strong>marathon running straight toward us</strong>! To detour around the race, we climb up the <strong>upper road</strong> (Boyes Drive, above Kalk Bay) — and that’s when the plot twist hits: <strong>the car breaks down and the gearbox gives out!</strong>",
+      "de": "Kaum sind wir mit dem Auto die Küste der <strong>False Bay</strong> entlanggefahren, kommt uns prompt ein <strong>Marathon entgegen</strong>! Um das Rennen zu umfahren, nehmen wir die <strong>obere Straße</strong> (Boyes Drive, oberhalb von Kalk Bay) — und genau dort passiert der Paukenschlag: <strong>Das Auto bleibt liegen, Getriebeschaden!</strong>"
+    },
+    "per fortuna papino riesce a parcheggiare in sicurezza e chiama il soccorso stradale arriviamo fra due ore nessun problema in perfetto spirito vacanziero lasciamo lì l auto ci godiamo il belvedere panoramico sopra kalk bay e trasformiamo l attesa in una passeggiata memorabile": {
+      "en": "Luckily, Papino manages to pull over safely and calls roadside assistance: <em>“We’ll be there in two hours.”</em> No problem at all! In true holiday spirit, we leave the car there, soak up the panoramic view above <strong>Kalk Bay</strong>, and turn the wait into an unforgettable walk.",
+      "de": "Zum Glück schafft es Papino, sicher zu parken, und ruft den Pannendienst: <em>„Wir sind in zwei Stunden da.“</em> Kein Problem! Ganz im Urlaubsmodus lassen wir den Wagen stehen, genießen den Panoramablick über <strong>Kalk Bay</strong> und verwandeln die Wartezeit in einen unvergesslichen Spaziergang."
+    },
+    "capitolo 2 la passeggiata nell attesa casette di muizenberg st james tidal pool e bagnetto": {
+      "en": "Chapter 2: The “While We Wait” Walk — Muizenberg Beach Huts, St James Tidal Pool & a Swim",
+      "de": "Kapitel 2: Der „Wartezeit“-Spaziergang — Häuschen von Muizenberg, St James Tidal Pool & ein Bad im Meer"
+    },
+    "scendiamo a piedi fino alla famosissima spiaggia di muizenberg celebre in tutto il mondo per le sue casette vittoriane tutte colorate foto di rito con kate ale e seby e super selfie con papino davanti ai colori sgargianti": {
+      "en": "We walk all the way down to the world-famous <strong>Muizenberg</strong> beach, renowned everywhere for its <strong>colorful Victorian beach huts</strong>! Mandatory photos with Kate, Ale, and Seby, plus a super selfie with Papino in front of all those bright colors.",
+      "de": "Wir spazieren zu Fuß hinunter zum weltberühmten Strand von <strong>Muizenberg</strong>, der rund um den Globus für seine <strong>bunten viktorianischen Strandhäuschen</strong> bekannt ist! Pflichtfotos mit Kate, Ale und Seby sowie ein Super-Selfie mit Papino vor der knallbunten Kulisse."
+    },
+    "proseguiamo a piedi lungo la costa fino alle altrettanto fotogeniche casette di st james beach e alla sua piscina naturale tra gli scogli st james tidal pool mentre kate è comprensibilmente un po arrabbiata con papino per l imprevisto della macchina riccardo ale e seby non si perdono d animo e si tuffano per un bel bagnetto sotto un sole esagerato finita la nuotata ricamminiamo verso l alto per andare a recuperare l auto sostitutiva": {
+      "en": "We continue walking along the coast to the equally photogenic huts of <strong>St James Beach</strong> and its <strong>natural rock pool (St James Tidal Pool)</strong>. While Kate is understandably a little annoyed with Papino about the car mishap, Riccardo, Ale, and Seby don’t let it dampen their spirits and dive in for a <strong>great swim under a blazing sun</strong>! Once the swim is done, we hike back uphill to pick up the replacement car.",
+      "de": "Weiter geht es zu Fuß die Küste entlang bis zu den ebenso fotogenen Häuschen von <strong>St James Beach</strong> und seinem <strong>natürlichen Felsenpool (St James Tidal Pool)</strong>. Während Kate wegen der Autopanne verständlicherweise ein bisschen sauer auf Papino ist, lassen sich Riccardo, Ale und Seby die Laune nicht verderben und springen für ein <strong>herrliches Bad unter strahlend heißer Sonne</strong> ins Wasser! Nach dem Schwimmen wandern wir wieder bergauf, um unseren Ersatzwagen abzuholen."
+    },
+    "capitolo 3 con la macchina nuova su chapman s peak drive vertigini e selfie da cartolina": {
+      "en": "Chapter 3: With the New Car on Chapman’s Peak Drive — Vertigo & Postcard Selfies",
+      "de": "Kapitel 3: Mit dem neuen Auto auf dem Chapman’s Peak Drive — Schwindelgefühle & Postkarten-Selfies"
+    },
+    "con la macchina nuova finalmente sotto le ruote nel pomeriggio ne approfittiamo per percorrere una delle strade panoramiche più spettacolari del pianeta chapman s peak drive scogliere a picco sull oceano blu cobalto curve mozzafiato e soste fotografiche continue sopra hout bay dove scattiamo una raffica di selfie di famiglia sfidando eroicamente le vertigini di kate": {
+      "en": "With the <strong>new car</strong> finally beneath our wheels, we spend the afternoon driving one of the most spectacular scenic roads on the planet: <strong>Chapman’s Peak Drive</strong>! Sheer cliffs dropping into the cobalt-blue ocean, breathtaking curves, and non-stop photo stops above <strong>Hout Bay</strong>, where we snap a flurry of family selfies — heroically braving <strong>Kate’s vertigo</strong>!",
+      "de": "Mit dem <strong>neuen Auto</strong> endlich unter den Rädern nutzen wir den Nachmittag für eine der spektakulärsten Panoramastraßen der Welt: den <strong>Chapman’s Peak Drive</strong>! Steile Klippen über dem kobaltblauen Ozean, atemberaubende Kurven und ständige Fotostopps hoch über <strong>Hout Bay</strong>, wo wir eine ganze Serie Familien-Selfies schießen — und dabei heldenhaft <strong>Kates Höhenangst</strong> trotzen!"
+    },
+    "e per chiudere in bellezza chapman s peak drive la foto da copertina ale e seby dentro la cornice ufficiale coi colori della bandiera sudafricana": {
+      "en": "And to wrap up Chapman’s Peak Drive in style, the cover-worthy shot: <strong>Ale and Seby inside the official frame</strong> decked out in the colors of the South African flag!",
+      "de": "Und zum krönenden Abschluss des Chapman’s Peak Drive das Titelbild: <strong>Ale und Seby im offiziellen Rahmen</strong> in den Farben der südafrikanischen Flagge!"
+    },
+    "capitolo 4 arrivo a camps bay piscina vista lion s head mantra café e cameo di lobby": {
+      "en": "Chapter 4: Arrival in Camps Bay, Pool Overlooking Lion’s Head, Mantra Café & Lobby’s Cameo!",
+      "de": "Kapitel 4: Ankunft in Camps Bay, Pool mit Blick auf den Lion’s Head, Mantra Café & Lobbys Gastauftritt!"
+    },
+    "alle 18 37 arriviamo finalmente nella nostra nuova base a camps bay con piscina privata e vista diretta su lion s head neanche il tempo di posare le valigie che i bimbi sono già a mollo": {
+      "en": "At 18:37 we finally arrive at our new home base in <strong>Camps Bay</strong>, complete with a private pool and a direct view of <strong>Lion’s Head</strong> — we barely have time to put the suitcases down before the kids are already splashing in the water!",
+      "de": "Um 18:37 Uhr kommen wir endlich in unserer neuen Basis in <strong>Camps Bay</strong> an, mit privatem Pool und direktem Blick auf den <strong>Lion’s Head</strong> — kaum haben wir die Koffer abgestellt, planschen die Kinder auch schon im Wasser!"
+    },
+    "al calar del sole scendiamo verso camps bay beach per un tramonto infuocato sull atlantico prima della cena vista oceano al mantra café upstairs only": {
+      "en": "As the sun goes down, we head down to <strong>Camps Bay Beach</strong> for a fiery sunset over the Atlantic, right before an ocean-view dinner at <a href=\"https://www.google.com/maps/place/Mantra+Cafe+(Upstairs+Only)/@-33.950852,18.3785044,20.61z/data=!4m12!1m5!3m4!2zMzPCsDU3JzAyLjkiUyAxOMKwMjInNDMuNCJF!8m2!3d-33.9508083!4d18.3787333!3m5!1s0x1dcc6653153cc339:0x994dfdf12f5ce153!8m2!3d-33.9507825!4d18.3786192!16s%2Fg%2F11cst1gd94\"><strong>Mantra Café (Upstairs Only)</strong></a>.",
+      "de": "Bei Sonnenuntergang spazieren wir hinunter zum <strong>Camps Bay Beach</strong> für ein feuriges Abendrot über dem Atlantik, bevor es zum Abendessen mit Meerblick ins <a href=\"https://www.google.com/maps/place/Mantra+Cafe+(Upstairs+Only)/@-33.950852,18.3785044,20.61z/data=!4m12!1m5!3m4!2zMzPCsDU3JzAyLjkiUyAxOMKwMjInNDMuNCJF!8m2!3d-33.9508083!4d18.3787333!3m5!1s0x1dcc6653153cc339:0x994dfdf12f5ce153!8m2!3d-33.9507825!4d18.3786192!16s%2Fg%2F11cst1gd94\"><strong>Mantra Café (Upstairs Only)</strong></a> geht."
+    },
+    "visto che al ristorante ci fanno aspettare un pochettino facciamo un salto nel mini negozietto lì accanto prendiamo una boccia di malbec buonissimo e scopriamo la chicca perfetta per chiudere questa giornata pazzesca un piatto con un aragosta rossa gigante l omaggio ufficiale a lobby anche durante il suo blackout al mantra café facciamo anche amicizia con il proprietario che peraltro abita vicinissimo alla zona dei vini e ci regala dritte preziosissime su quali cantine visitare nei prossimi giorni": {
+      "en": "Since there’s a short wait at the restaurant, we pop into the little shop next door: we pick up a <strong>bottle of delicious Malbec</strong> and stumble upon the ultimate gem to cap off this crazy day — a <strong>plate featuring a giant red lobster</strong>, the official tribute to <strong>Lobby</strong> (🦞) even during his blackout! At Mantra Café we also make friends with the <strong>owner</strong>, who happens to live right near the winelands and gives us priceless tips on which wineries to visit over the next few days!",
+      "de": "Da wir im Restaurant ein kleines bisschen warten müssen, schauen wir kurz in den Mini-Laden gleich nebenan: Wir schnappen uns eine <strong>Flasche fantastischen Malbec</strong> und entdecken das perfekte Fundstück zum Abschluss dieses verrückten Tages — einen <strong>Teller mit einem riesigen roten Hummer</strong>, die offizielle Hommage an <strong>Lobby</strong> (🦞), selbst während seines Blackouts! Im Mantra Café schließen wir außerdem Freundschaft mit dem <strong>Besitzer</strong>, der ganz in der Nähe der Weinregion wohnt und uns goldwerte Geheimtipps gibt, welche Weingüter wir in den nächsten Tagen unbedingt besuchen sollten!"
+    }
+  }
+}

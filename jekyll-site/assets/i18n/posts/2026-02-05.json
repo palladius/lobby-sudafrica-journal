@@ -1,0 +1,63 @@
+{
+  "day": "2026-02-05",
+  "title": {
+    "it": "✈️  Gio 5Feb: Partenza da Zurigo",
+    "en": "✈️ Thu 5Feb: Departure from Zurich",
+    "de": "✈️ Do 5. Feb: Abreise aus Zürich"
+  },
+  "clean_title": {
+    "it": "Partenza da Zurigo",
+    "en": "Departure from Zurich",
+    "de": "Abreise aus Zürich"
+  },
+  "blocks": {
+    "il primo commento di lobby per alessia": {
+      "en": "Lobby's first comment for Alessia!",
+      "de": "Lobbys erster Kommentar für Alessia!"
+    },
+    "papino riccardo pronto al decollo da zurigo": {
+      "en": "Papino Riccardo ready for takeoff from Zurich",
+      "de": "Papino Riccardo bereit zum Abflug aus Zürich"
+    },
+    "papino e alessandro a bordo del volo notturno": {
+      "en": "Papino and Alessandro aboard the overnight flight",
+      "de": "Papino und Alessandro an Bord des Nachtflugs"
+    },
+    "sebastian carico per l avventura sudafricana": {
+      "en": "Sebastian pumped for the South African adventure!",
+      "de": "Sebastian voller Vorfreude auf das Südafrika-Abenteuer!"
+    },
+    "oggi abbiamo lasciato zurigo per iniziare il nostro avventuroso viaggio in sudafrica dopo gli ultimi preparativi ci siamo diretti in aeroporto carichi di emozione il volo è serale passeremo la notte in aereo per arrivare a johannesburg domani mattina": {
+      "en": "Today we left Zurich to kick off our adventurous trip to South Africa. After some last-minute prep, we headed to the airport buzzing with excitement. It's an evening flight—we'll spend the night in the air and land in Johannesburg tomorrow morning.",
+      "de": "Heute haben wir Zürich verlassen, um unsere abenteuerliche Reise nach Südafrika zu starten. Nach den letzten Vorbereitungen ging es voller Aufregung zum Flughafen. Unser Flug startet am Abend – wir verbringen die Nacht im Flugzeug und landen morgen früh in Johannesburg."
+    },
+    "diario della giornata": {
+      "en": "Daily Journal",
+      "de": "Tagebuch des Tages"
+    },
+    "i primi test con l assistente lobby": {
+      "en": "First tests with our assistant “Lobby”",
+      "de": "Erste Tests mit dem Assistenten „Lobby“"
+    },
+    "prima ancora di partire ho già iniziato a testare e giocare con lobby il nostro assistente virtuale tramite github automatizzato ho fatto scrivere questo commento direttamente dal bot": {
+      "en": "Even before taking off, I already started testing and “playing around” with “Lobby”, our virtual assistant! Via automated GitHub, I had the bot post this comment directly:",
+      "de": "Noch vor der Abreise habe ich schon angefangen, „Lobby“, unseren virtuellen Assistenten, zu testen und ein bisschen mit ihm zu „spielen“! Über ein automatisiertes GitHub-Setup habe ich den Bot direkt diesen Kommentar schreiben lassen:"
+    },
+    "senti alessia ma hai poi messo i biglietti in uno spreadsheet possiamo chiudere questo baco lobby per conto di riccardo": {
+      "en": "“Hey Alessia, did you end up putting the tickets in a spreadsheet? Can we close this bug?<br>– Lobby on behalf of Riccardo 🦞”",
+      "de": "„Sag mal Alessia, hast du die Tickets eigentlich in ein Spreadsheet eingetragen? Können wir diesen Bug schließen?<br>– Lobby im Auftrag von Riccardo 🦞“"
+    },
+    "e per testare se le comunicazioni funzionavano a dovere verso il cloud ecco il primo saluto ufficiale in cui alessandro e io facciamo le prove tecniche di trasmissione con lobby spoiler ha funzionato": {
+      "en": "And to test whether communications to the cloud were working properly, here is our first official greeting with Alessandro and me running technical transmission tests with Lobby. Spoiler: it worked! 👋",
+      "de": "Und um zu testen, ob die Kommunikation in die Cloud richtig funktioniert, gibt es hier den ersten offiziellen Gruß, bei dem Alessandro und ich die technischen Übertragungstests mit Lobby machen. Spoiler: Es hat geklappt! 👋"
+    },
+    "pronti per l avventura": {
+      "en": "Ready for the Adventure",
+      "de": "Bereit für das Abenteuer"
+    },
+    "ed eccoci qua in aereo carichi e pronti per il volo notturno verso johannesburg chi più chi meno assonnato": {
+      "en": "And here we are on the plane, hyped and ready for the overnight flight to Johannesburg—some of us sleepier than others!",
+      "de": "Und hier sitzen wir nun im Flugzeug, voller Energie und bereit für den Nachtflug nach Johannesburg – der eine etwas schläfriger als der andere!"
+    }
+  }
+}

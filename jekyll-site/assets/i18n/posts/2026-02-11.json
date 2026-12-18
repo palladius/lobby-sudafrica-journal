@@ -1,0 +1,123 @@
+{
+  "day": "2026-02-11",
+  "title": {
+    "it": "🦒 Lun 11Feb: Dalle Origini dell'Uomo alle Giraffe",
+    "en": "🦒 Mon 11Feb: From the Origins of Humankind to Giraffes",
+    "de": "🦒 Mo 11. Feb: Von den Ursprüngen der Menschheit bis zu den Giraffen"
+  },
+  "clean_title": {
+    "it": "Dalle Origini dell'Uomo alle Giraffe",
+    "en": "From the Origins of Humankind to Giraffes",
+    "de": "Von den Ursprüngen der Menschheit bis zu den Giraffen"
+  },
+  "blocks": {
+    "ale sebi e l asinello": {
+      "en": "Ale, Sebi, and the Little Donkey",
+      "de": "Ale, Sebi und der kleine Esel"
+    },
+    "sebi e le caprette": {
+      "en": "Sebi and the Little Goats",
+      "de": "Sebi und die Zicklein"
+    },
+    "ale e la capretta": {
+      "en": "Ale and the Little Goat",
+      "de": "Ale und das Zicklein"
+    },
+    "sebi circondato dall affetto": {
+      "en": "Sebi Surrounded by Affection",
+      "de": "Sebi umringt von Zuneigung"
+    },
+    "esploratori nelle caverne": {
+      "en": "Cave Explorers",
+      "de": "Höhlenforscher"
+    },
+    "selfie con caschetto": {
+      "en": "Hard-Hat Selfie",
+      "de": "Selfie mit Schutzhelm"
+    },
+    "piccoli speleologi": {
+      "en": "Little Speleologists",
+      "de": "Kleine Höhlenforscher"
+    },
+    "strano animale a neck deck": {
+      "en": "Strange Animal at Neck & Deck",
+      "de": "Seltsames Tier bei Neck & Deck"
+    },
+    "incontro ravvicinato con una giraffa": {
+      "en": "Close Encounter with a Giraffe",
+      "de": "Hautnahe Begegnung mit einer Giraffe"
+    },
+    "bagno in piscina": {
+      "en": "A Dip in the Pool",
+      "de": "Planschen im Pool"
+    },
+    "autoscontro": {
+      "en": "Bumper Cars",
+      "de": "Autoscooter"
+    },
+    "videogioco kung fu panda": {
+      "en": "Kung Fu Panda Arcade Game",
+      "de": "Kung-Fu-Panda-Videospiel"
+    },
+    "l insegna di fugazi alla wolf of wall street": {
+      "en": "The Fugazi Sign, Wolf of Wall Street Style",
+      "de": "Das Fugazi-Schild à la Wolf of Wall Street"
+    },
+    "11 febbraio 2026 dalle origini dell uomo alle giraffe": {
+      "en": "11 February 2026: From the Origins of Humankind to Giraffes",
+      "de": "11. Februar 2026: Von den Ursprüngen der Menschheit bis zu den Giraffen"
+    },
+    "capitolo 1 risveglio in fattoria": {
+      "en": "Chapter 1: Waking Up on the Farm",
+      "de": "Kapitel 1: Aufwachen auf dem Bauernhof"
+    },
+    "ci svegliamo nella fattoria del giorno prima kate si è un po vergognata del posto a me invece è piaciuta tantissimo la giornata inizia con un momento di tenerezza i bambini fanno conoscenza con un simpatico asinello un piccolo diversivo prima di immergersi nella storia profonda dell umanità": {
+      "en": "We wake up at the same farm from the day before: Kate was a bit embarrassed by the place, whereas I absolutely loved it! The day begins with a heartwarming moment: the kids meet a friendly little donkey, a sweet warm-up before diving deep into human history.",
+      "de": "Wir wachen auf dem Bauernhof vom Vortag auf: Kate war der Ort ein wenig unangenehm, mir hingegen hat er riesig gefallen! Der Tag beginnt mit einem zuckersüßen Moment: Die Kinder schließen Bekanntschaft mit einem netten kleinen Esel – eine kleine Abwechslung, bevor wir tief in die Menschheitsgeschichte eintauchen."
+    },
+    "dopo il risveglio la prima attività della giornata è tornare a salutare i veri padroni di casa non solo asini ma anche tante piccole caprette affamate i bambini si divertono a dare loro il latte con il biberon un esperienza indimenticabile prima di partire per la grande avventura culturale della giornata": {
+      "en": "After waking up, our very first activity is going back to say hello to the real hosts of the farm: not just donkeys, but also lots of hungry little goats. The kids have a blast bottle-feeding them milk—an unforgettable experience before setting off on the big cultural adventure of the day.",
+      "de": "Nach dem Aufwachen geht es als Erstes wieder nach draußen, um die wahren Gastgeber zu begrüßen: nicht nur Esel, sondern auch jede Menge hungrige kleine Ziegen. Die Kinder haben riesigen Spaß daran, sie mit dem Fläschchen zu füttern – ein unvergessliches Erlebnis, bevor wir zu unserem großen Kulturabenteuer des Tages aufbrechen."
+    },
+    "capitolo 2 una delusione storica nelle sterkfontein caves": {
+      "en": "Chapter 2: A Historic Disappointment at the Sterkfontein Caves",
+      "de": "Kapitel 2: Eine historische Enttäuschung in den Sterkfontein Caves"
+    },
+    "la tappa principale della giornata è la visita al cradle of humankind e alle sterkfontein caves nonostante le grandi aspettative per un tuffo nella storia dell umanità l esperienza si rivela una delusione totale per tutta la famiglia le caverne sono affascinanti ma il museo deludente": {
+      "en": "The main stop of the day is a visit to the <strong>Cradle of Humankind</strong> and the <strong>Sterkfontein Caves</strong>. Despite high expectations for a deep dive into human history, the experience turns out to be a total letdown for the whole family. The caves themselves are fascinating, but the museum is disappointing.",
+      "de": "Der Hauptprogrammpunkt des Tages ist ein Besuch in der <strong>Cradle of Humankind</strong> und den <strong>Sterkfontein Caves</strong>. Trotz großer Erwartungen an diese Reise in die Menschheitsgeschichte erweist sich das Ganze für die gesamte Familie als herbe Enttäuschung. Die Höhlen sind zwar faszinierend, aber das Museum lässt sehr zu wünschen übrig."
+    },
+    "capitolo 3 pranzo a sorpresa da neck deck": {
+      "en": "Chapter 3: Surprise Lunch at “Neck &amp; Deck”",
+      "de": "Kapitel 3: Überraschungs-Mittagessen im „Neck &amp; Deck“"
+    },
+    "dopo la delusione culturale la fame porta la famiglia a cercare un posto per pranzo la scelta ricade su un locale dall aria un po datata neck deck il cui personale con un onestà quasi comica mette subito in guardia il cibo fa schifo però ci sono le giraffe": {
+      "en": "After the cultural disappointment, hunger sends the family in search of a lunch spot. We settle on a slightly dated-looking place called <strong>Neck &amp; Deck</strong>, where the staff, with almost comical honesty, warn us right away: “The food sucks, but there are giraffes.”",
+      "de": "Nach der kulturellen Enttäuschung treibt uns der Hunger auf die Suche nach einem Lokal fürs Mittagessen. Die Wahl fällt auf das etwas in die Jahre gekommene <strong>Neck &amp; Deck</strong>, dessen Personal uns mit fast schon komischer Ehrlichkeit sofort vorwarnt: „Das Essen ist mies, aber dafür gibt’s Giraffen.“"
+    },
+    "il colpo di scena è servito a tavola contro ogni previsione il cibo si rivela fantastico inclusa quella che riccardo definisce la migliore pizza mangiata in sudafrica ma il vero spettacolo sono ovviamente le giraffe e gli altri animali i bambini si divertono un mondo ad alternare un boccone a tavola e una corsa a dare da mangiare alle giraffe avanti e indietro per tutto il pranzo": {
+      "en": "The plot twist arrives right at the table. Against all odds, the food turns out to be fantastic, including what Riccardo calls “the best pizza eaten in South Africa.” Still, the real show is obviously the giraffes and the other animals: the kids have the time of their lives alternating between a bite at the table and running off to feed the giraffes, back and forth throughout the entire lunch.",
+      "de": "Die große Überraschung kommt dann auf den Tisch. Entgegen aller Erwartungen entpuppt sich das Essen als fantastisch – inklusive der, wie Riccardo es nennt, „besten Pizza, die wir in Südafrika gegessen haben“. Die eigentliche Attraktion sind aber natürlich die Giraffen und die anderen Tiere: Die Kinder haben den Spaß ihres Lebens und flitzen während des gesamten Mittagessens immer wieder zwischen einem Bissen am Tisch und dem Füttern der Giraffen hin und her."
+    },
+    "capitolo 4 arrivo a johannesburg piscina e videogiochi": {
+      "en": "Chapter 4: Arrival in Johannesburg, Pool, and Arcade Games",
+      "de": "Kapitel 4: Ankunft in Johannesburg, Pool und Videospiele"
+    },
+    "nel pomeriggio arriviamo a johannesburg in uno splendido albergo prima tappa la piscina": {
+      "en": "In the afternoon we arrive in Johannesburg and check into a gorgeous hotel. First stop: the pool!",
+      "de": "Am Nachmittag kommen wir in Johannesburg in einem wunderschönen Hotel an. Erster Stopp: der Pool!"
+    },
+    "dentro l albergo c è anche un centro commerciale con una sala giochi autoscontri e videogiochi a tema kung fu panda per ale e seby": {
+      "en": "Inside the hotel there is even a shopping mall with an arcade: bumper cars and Kung Fu Panda video games for Ale and Seby.",
+      "de": "Direkt im Hotel gibt es sogar ein Einkaufszentrum mit Spielhalle: Autoscooter und Kung-Fu-Panda-Videospiele für Ale und Seby."
+    },
+    "epilogo shopping e sushi": {
+      "en": "Epilogue: Shopping and Sushi",
+      "de": "Epilog: Shopping und Sushi"
+    },
+    "in serata un po di shopping al centro commerciale forse è proprio qui che abbiamo comprato il pallone del sudafrica passando davanti all insegna di fugazi non ho resistito a fotografarla mi ricorda troppo the wolf of wall street a cena però siamo andati a mangiare sushi in tutt altro posto a 300 metri da lì prima a destra dentro un altro mall e subito il primo locale a sinistra di quel sushi non c è nemmeno una foto ma me lo ricordo benissimo": {
+      "en": "In the evening, we do a bit of shopping at the mall (maybe this is where we bought the South Africa soccer ball!). Walking past the <strong>Fugazi</strong> sign, I couldn't resist snapping a photo—it reminds me way too much of <em>The Wolf of Wall Street</em>! For dinner, though, we went for sushi in a completely different spot, 300 meters away: first right, inside another mall, and immediately the first place on the left. We don't even have a single photo of that sushi, but I remember it vividly.",
+      "de": "Am Abend bummeln wir noch ein bisschen durch das Einkaufszentrum (vielleicht haben wir ja genau hier den Südafrika-Fußball gekauft!). Als wir am Schild von <strong>Fugazi</strong> vorbeikommen, kann ich nicht widerstehen und muss ein Foto machen – das erinnert mich einfach zu sehr an <em>The Wolf of Wall Street</em>! Zum Abendessen sind wir dann aber ganz woanders Sushi essen gegangen, etwa 300 Meter entfernt: erste rechts, in ein anderes Einkaufszentrum hinein und gleich das erste Lokal links. Von diesem Sushi gibt es kein einziges Foto, aber ich erinnere mich noch genau daran."
+    }
+  }
+}

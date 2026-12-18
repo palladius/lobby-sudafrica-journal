@@ -1,0 +1,139 @@
+{
+  "day": "2026-02-12",
+  "title": {
+    "it": "🛺 Gio 12Feb: Avventura a Soweto, Hop-On Bus e Carnazza",
+    "en": "🛺 Thu 12Feb: Soweto Adventure, Hop-On Bus & Meat Feast",
+    "de": "🛺 Do 12. Feb: Soweto-Abenteuer, Hop-On-Bus & Fleischschmaus"
+  },
+  "clean_title": {
+    "it": "Avventura a Soweto, Hop-On Bus e Carnazza",
+    "en": "Soweto Adventure, Hop-On Bus & Meat Feast",
+    "de": "Soweto-Abenteuer, Hop-On-Bus & Fleischschmaus"
+  },
+  "blocks": {
+    "l inizio dell avventura a soweto": {
+      "en": "The Start of the Soweto Adventure",
+      "de": "Der Beginn des Soweto-Abenteuers"
+    },
+    "tutti e quattro davanti al murale di lebo s soweto": {
+      "en": "All four of us in front of the Lebo's Soweto mural",
+      "de": "Alle vier vor dem Wandgemälde von Lebo's Soweto"
+    },
+    "kate ale e seby pronti a partire": {
+      "en": "Kate, Ale, and Seby ready to go",
+      "de": "Kate, Ale und Seby bereit zur Abfahrt"
+    },
+    "il palo dei cartelli di soweto tutte le tappe della storia sudafricana": {
+      "en": "The Soweto signpost: all the milestones of South African history",
+      "de": "Der Wegweiser in Soweto: alle Stationen der südafrikanischen Geschichte"
+    },
+    "seby pronto al tour con ubuntu soweto tours": {
+      "en": "Seby ready for the tour with Ubuntu Soweto Tours",
+      "de": "Seby bereit für die Tour mit Ubuntu Soweto Tours"
+    },
+    "seby e il tuk tuk": {
+      "en": "Seby and the Tuk-Tuk",
+      "de": "Seby und das Tuk-Tuk"
+    },
+    "kate e ale in tuk tuk": {
+      "en": "Kate and Ale in the Tuk-Tuk",
+      "de": "Kate und Ale im Tuk-Tuk"
+    },
+    "danzatori tradizionali fuori dalla mandela house in vilakazi street": {
+      "en": "Traditional dancers outside the Mandela House on Vilakazi Street",
+      "de": "Traditionelle Tänzer vor dem Mandela House in der Vilakazi Street"
+    },
+    "seby davanti alla grande m del memoriale di nelson mandela": {
+      "en": "Seby in front of the big M at the Nelson Mandela memorial",
+      "de": "Seby vor dem großen M des Nelson-Mandela-Denkmals"
+    },
+    "ale seby e kate dentro la mandela house tra i cimeli di madiba": {
+      "en": "Ale, Seby, and Kate inside the Mandela House, surrounded by Madiba's memorabilia",
+      "de": "Ale, Seby und Kate im Mandela House, umgeben von Madibas Erinnerungsstücken"
+    },
+    "ale felice sul bus hop on con le cuffie dell audioguida": {
+      "en": "Ale happy on the hop-on bus, wearing audio guide headphones",
+      "de": "Ale glücklich im Hop-On-Bus mit den Kopfhörern des Audioguides"
+    },
+    "selfie dal piano scoperto papino e ale che saluta davanti alla lepre gigante di melrose arch": {
+      "en": "Selfie from the open top deck: Papino and Ale (waving!) in front of the giant hare at Melrose Arch",
+      "de": "Selfie vom offenen Oberdeck: Papino und Ale (winkend!) vor dem riesigen Hasen am Melrose Arch"
+    },
+    "la lepre gigante che suona il flauto a melrose arch": {
+      "en": "The giant flute-playing hare at Melrose Arch",
+      "de": "Der riesige flötenspielende Hase am Melrose Arch"
+    },
+    "ale e seby con la scultura di legno davanti alla melrose gallery": {
+      "en": "Ale and Seby with the wooden sculpture outside the Melrose Gallery",
+      "de": "Ale und Seby mit der Holzskulptur vor der Melrose Gallery"
+    },
+    "seby pilota scatenato ad asphalt 9 terzo posto": {
+      "en": "Seby tearing up the track in Asphalt 9: third place!",
+      "de": "Seby als wilder Rennfahrer in Asphalt 9: dritter Platz!"
+    },
+    "cena di carnazza alla grillhouse tutti felici e satolli": {
+      "en": "Meat feast dinner at The Grillhouse: everyone happy and stuffed",
+      "de": "Fleischschmaus zum Abendessen im Grillhouse: alle glücklich und pappsatt"
+    },
+    "12 febbraio 2026 avventura a soweto hop on bus e carnazza": {
+      "en": "12 February 2026: Soweto Adventure, Hop-On Bus & Meat Feast",
+      "de": "12. Februar 2026: Soweto-Abenteuer, Hop-On-Bus & Fleischschmaus"
+    },
+    "capitolo 1 lebo s soweto e il tour in tuk tuk": {
+      "en": "Chapter 1: Lebo’s Soweto and the Tuk-Tuk Tour",
+      "de": "Kapitel 1: Lebo’s Soweto und die Tuk-Tuk-Tour"
+    },
+    "la giornata di oggi è dedicata alla scoperta di soweto si inizia con una colazione vicino all albergo per poi prendere un taxi verso la township e iniziare un tour in tuk tuk organizzato da kate con base di partenza da lebo s soweto ostello noleggio bici e punto di partenza dei tour": {
+      "en": "Today is all about exploring <strong>Soweto</strong>. We start with breakfast near the hotel, then hop in a taxi to the township for a tuk-tuk tour organized by Kate, setting off from <strong>Lebo’s Soweto</strong>: a hostel, bike rental, and tour hub.",
+      "de": "Der heutige Tag steht ganz im Zeichen von <strong>Soweto</strong>. Nach einem Frühstück in der Nähe des Hotels nehmen wir ein Taxi ins Township und starten unsere von Kate organisierte Tuk-Tuk-Tour mit Ausgangspunkt bei <strong>Lebo’s Soweto</strong> – Hostel, Fahrradverleih und Treffpunkt für Touren."
+    },
+    "il palo dei cartelli colorati dice tutto orlando stadium hector pieterson museum mandela house desmond tutu s house regina mundi church e joburg a 28 minuti soweto è un concentrato di storia del sudafrica": {
+      "en": "The colorful signpost says it all: Orlando Stadium, Hector Pieterson Museum, Mandela House, Desmond Tutu’s House, Regina Mundi Church… and Joburg just 28 minutes away. Soweto is South African history in a nutshell!",
+      "de": "Der bunte Wegweiser sagt eigentlich schon alles: Orlando Stadium, Hector Pieterson Museum, Mandela House, Desmond Tutu’s House, Regina Mundi Church … und Joburg nur 28 Minuten entfernt. Soweto ist südafrikanische Geschichte pur!"
+    },
+    "l entusiasmo per l inizio del tour è palpabile soprattutto quello di seby incontenibile davanti al coloratissimo tuk tuk giallo che ci accompagnerà per le strade di soweto": {
+      "en": "The excitement at the start of the tour is palpable, especially from Seby, who can barely contain himself in front of the bright yellow tuk-tuk that will carry us through the streets of Soweto.",
+      "de": "Die Vorfreude zu Beginn der Tour ist mit Händen zu greifen, vor allem bei Seby, der sich vor dem knallgelben Tuk-Tuk, das uns durch die Straßen von Soweto bringen wird, kaum noch halten kann."
+    },
+    "la famiglia si divide in due tuk tuk con kate e ale da una parte e riccardo e seby dall altra abbiamo scelto apposta un giro che passasse per la zona più povera di soweto lì non si potevano fare foto quindi quella parte non è documentata ma ci resterà impressa a lungo vedere con i nostri occhi le condizioni in cui vivono queste persone nel ghetto è stato forte e importante anche per i bambini": {
+      "en": "The family splits into two tuk-tuks, with Kate and Ale in one and Riccardo and Seby in the other. We intentionally chose a route through the <strong>poorest area of Soweto</strong>: no photos were allowed there, so that part isn't documented, yet it will stay etched in our memories for a long time. Seeing firsthand the conditions people live in inside the ghetto was intense, and an important experience for the kids too.",
+      "de": "Die Familie teilt sich auf zwei Tuk-Tuks auf – Kate und Ale im einen, Riccardo und Seby im anderen. Wir haben uns bewusst für eine Route entschieden, die durch den <strong>ärmsten Teil von Soweto</strong> führt: Dort durfte man nicht fotografieren, weshalb dieser Abschnitt nicht dokumentiert ist, aber er wird uns noch lange im Gedächtnis bleiben. Mit eigenen Augen zu sehen, unter welchen Bedingungen die Menschen dort im Ghetto leben, war heftig – und auch für die Kinder wichtig."
+    },
+    "capitolo 2 vilakazi street e la casa di mandela": {
+      "en": "Chapter 2: Vilakazi Street and Mandela’s House",
+      "de": "Kapitel 2: Die Vilakazi Street und Mandelas Haus"
+    },
+    "finita la visita al ghetto ci spostiamo verso il centro tra negozi e bancarelle fino alla tappa più emozionante vilakazi street l unica strada al mondo dove hanno abitato due premi nobel per la pace nelson mandela e desmond tutu fuori dalla mandela house un gruppo di danzatori in costume tradizionale si prepara a esibirsi": {
+      "en": "After visiting the ghetto, we head toward the center, weaving past shops and stalls until we reach the most moving stop: <strong>Vilakazi Street</strong>, the only street in the world where two Nobel Peace Prize laureates—Nelson Mandela and Desmond Tutu—lived. Outside the <strong>Mandela House</strong>, a group of dancers in traditional dress is getting ready to perform.",
+      "de": "Nach dem Besuch im Ghetto fahren wir weiter Richtung Zentrum, vorbei an Läden und Marktständen, bis zur bewegendsten Station: der <strong>Vilakazi Street</strong>, der einzigen Straße der Welt, in der gleich zwei Friedensnobelpreisträger gelebt haben – Nelson Mandela und Desmond Tutu. Vor dem <strong>Mandela House</strong> macht sich eine Gruppe Tänzer in traditioneller Tracht für ihren Auftritt bereit."
+    },
+    "seby posa fiero davanti al memoriale con la grande m e dentro la casa in mattoni rossi ammiriamo i cimeli le foto e la poltrona di famiglia di madiba": {
+      "en": "Seby poses proudly in front of the memorial with the big “M”, and inside the red-brick house we admire Madiba’s memorabilia, photos, and family armchair.",
+      "de": "Seby posiert stolz vor dem Denkmal mit dem großen „M“, und drinnen im Backsteinhaus bestaunen wir Madibas Erinnerungsstücke, Fotos und seinen Familiensessel."
+    },
+    "capitolo 3 pomeriggio sul bus hop on hop off": {
+      "en": "Chapter 3: Afternoon on the Hop-On Hop-Off Bus",
+      "de": "Kapitel 3: Nachmittag im Hop-On-Hop-Off-Bus"
+    },
+    "nel pomeriggio saliamo sul bus rosso a due piani hop on hop off per un giro di johannesburg dal piano scoperto tra palazzi di mattoni e quartieri moderni con sosta per un pranzo di sushi nella zona fighetta di melrose arch tra nelson mandela square e le gallerie d arte": {
+      "en": "In the afternoon we hop aboard the <strong>red double-decker</strong> hop-on hop-off bus for an open-top tour of Johannesburg, cruising past brick buildings and modern districts, with a stop for a <strong>sushi lunch</strong> in the posh area of <strong>Melrose Arch</strong>, between Nelson Mandela Square and the art galleries.",
+      "de": "Am Nachmittag steigen wir in den <strong>roten Doppeldeckerbus</strong> für eine Hop-On-Hop-Off-Stadtrundfahrt durch Johannesburg vom offenen Oberdeck aus – vorbei an Backsteingebäuden und modernen Vierteln, mit einem Stopp für ein <strong>Sushi-Mittagessen</strong> im schicken Viertel <strong>Melrose Arch</strong> zwischen Nelson Mandela Square und den Kunstgalerien."
+    },
+    "tappa a melrose arch con le sue sculture pazzesche la gigantesca lepre che suona il flauto e il gruppo di figure scolpite nel legno davanti alla melrose gallery dove ale e seby fanno a gara a nascondersi": {
+      "en": "Stop at <strong>Melrose Arch</strong>, with its wild sculptures: the gigantic <strong>flute-playing hare</strong> and the group of wooden carved figures outside the <strong>Melrose Gallery</strong>, where Ale and Seby compete to see who can hide best.",
+      "de": "Zwischenstopp am <strong>Melrose Arch</strong> mit seinen verrückten Skulpturen: dem gigantischen <strong>flötenspielenden Hasen</strong> und der Gruppe aus Holz geschnitzter Figuren vor der <strong>Melrose Gallery</strong>, zwischen denen Ale und Seby um die Wette Verstecken spielen."
+    },
+    "nel tardo pomeriggio tutti stanchi torniamo a casa con l aria condizionata a palla poi una partita ai videogiochi seby al volante di asphalt 9 terzo posto e urlo di gioia": {
+      "en": "In the late afternoon, worn out, we head back home with the AC blasting. Then time for some <strong>video games</strong>: Seby behind the wheel in Asphalt 9, third place and a shout of joy!",
+      "de": "Am späten Nachmittag geht es für uns alle müde und mit voll aufgedrehter Klimaanlage zurück nach Hause. Danach noch eine Runde <strong>Videospiele</strong>: Seby am Steuer in Asphalt 9 – dritter Platz und ein riesiger Freudenschrei!"
+    },
+    "capitolo 4 cena di carnazza": {
+      "en": "Chapter 4: Meat Feast Dinner",
+      "de": "Kapitel 4: Fleischschmaus zum Abendessen"
+    },
+    "chiusura in bellezza alla grillhouse bistecca e vino rosso per papino hamburger e patatine per i bimbi pasta per kate e una padella di funghi da condividere seby con la patatina in bocca dice tutto": {
+      "en": "Ending the day on a high note at the <strong>Grillhouse</strong>: steak and red wine for Papino, burgers and fries for the kids, pasta for Kate, and a skillet of mushrooms to share. Seby with a fry in his mouth says it all!",
+      "de": "Ein krönender Abschluss im <strong>Grillhouse</strong>: Steak und Rotwein für Papino, Burger und Pommes für die Jungs, Pasta für Kate und eine Pfanne Pilze zum Teilen. Seby mit der Pommes im Mund sagt einfach alles!"
+    }
+  }
+}

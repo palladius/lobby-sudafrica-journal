@@ -35,4 +35,9 @@ unless system("ruby", File.join(__dir__, "test_videos.rb"))
   exit(1)
 end
 
+puts "🌍 Eseguo Test Multilingua (IT/EN/DE)..."
+unless system("ruby", File.join(__dir__, "test_i18n.rb"))
+  exit(1)
+end
+
 puts "\n✅ Tutti i test sono passati con successo!"

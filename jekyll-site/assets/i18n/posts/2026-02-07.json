@@ -1,0 +1,283 @@
+{
+  "day": "2026-02-07",
+  "title": {
+    "it": "🚙 Sab 7Feb: Relax, Safari e una Cena Sotto le Stelle",
+    "en": "🚙 Sat 7Feb: Relaxation, Safari and Dinner Under the Stars",
+    "de": "🚙 Sa 7. Feb: Entspannung, Safari und ein Abendessen unter den Sternen"
+  },
+  "clean_title": {
+    "it": "Relax, Safari e una Cena Sotto le Stelle",
+    "en": "Relaxation, Safari and Dinner Under the Stars",
+    "de": "Entspannung, Safari und ein Abendessen unter den Sternen"
+  },
+  "blocks": {
+    "colazione di famiglia con vista sulla pozza d acqua del lodge": {
+      "en": "Family breakfast overlooking the lodge's waterhole",
+      "de": "Familienfrühstück mit Blick auf das Wasserloch der Lodge"
+    },
+    "scendendo verso il capanno segreto hide": {
+      "en": "Heading down to the secret hide (Hide)",
+      "de": "Hinunter zum geheimen Beobachtungsunterstand (Hide)"
+    },
+    "esplorando il tunnel sotterraneo verso la pozza": {
+      "en": "Exploring the underground tunnel leading to the waterhole",
+      "de": "Erkundung des unterirdischen Tunnels zum Wasserloch"
+    },
+    "sfida agli scacchi giganti in giardino": {
+      "en": "Giant chess showdown in the garden",
+      "de": "Riesenschach-Duell im Garten"
+    },
+    "seby e ale concentrati tra pedoni torri e alfieri giganti": {
+      "en": "Seby and Ale deep in concentration among giant pawns, rooks, and bishops",
+      "de": "Seby und Ale hochkonzentriert zwischen riesigen Bauern, Türmen und Läufern"
+    },
+    "alessandro e il suo primo dentino africano": {
+      "en": "Alessandro and his first &quot;African&quot; tooth!",
+      "de": "Alessandro und sein erster &quot;afrikanischer&quot; Zahn!"
+    },
+    "momenti di festa in piscina": {
+      "en": "Fun and splashy moments by the pool",
+      "de": "Fröhliche Momente am Pool"
+    },
+    "papino in totale relax nell area massaggi a bordo piscina": {
+      "en": "Papino in total relaxation at the poolside massage area",
+      "de": "Papino völlig entspannt im Massagebereich am Pool"
+    },
+    "i babbuini curiosi a banchetto sotto gli alberi del lodge": {
+      "en": "Curious baboons feasting under the lodge trees",
+      "de": "Neugierige Paviane beim Schmausen unter den Bäumen der Lodge"
+    },
+    "tutti sul fuoristrada pronti per il safari pomeridiano": {
+      "en": "Everyone on the 4x4, ready for the afternoon safari!",
+      "de": "Alle auf dem Geländewagen, bereit für die Nachmittagssafari!"
+    },
+    "seby scruta la savana col binocolo al tramonto con ale alle spalle": {
+      "en": "Seby scanning the savannah with binoculars at sunset, with Ale behind him",
+      "de": "Seby hält bei Sonnenuntergang mit dem Fernglas Ausschau in die Savanne, mit Ale hinter ihm"
+    },
+    "i colori dorati della savana del pilanesberg": {
+      "en": "The golden colors of the Pilanesberg savannah",
+      "de": "Die goldenen Farben der Savanne im Pilanesberg"
+    },
+    "mamma kate e ale sorridenti sul fuoristrada con le zebre alle spalle": {
+      "en": "Mum Kate and Ale smiling on the 4x4 with zebras behind them",
+      "de": "Mama Kate und Ale strahlen auf dem Geländewagen mit Zebras im Hintergrund"
+    },
+    "mamma zebra e il suo piccolo tra l erba alta": {
+      "en": "Mother zebra and her foal in the tall grass",
+      "de": "Zebramutter mit ihrem Fohlen im hohen Gras"
+    },
+    "l ippopotamo spalanca la bocca nell acqua scintillante": {
+      "en": "The hippo yawns wide in the shimmering water",
+      "de": "Das Flusspferd reißt sein Maul im glitzernden Wasser weit auf"
+    },
+    "il maestoso kudu dalle lunghe corna a spirale": {
+      "en": "The majestic Kudu with its long spiral horns",
+      "de": "Der majestätische Kudu mit seinen langen Spiralhörnern"
+    },
+    "i due gufi reali maculati illuminati nella notte africana": {
+      "en": "Two spotted eagle-owls illuminated in the African night",
+      "de": "Zwei Fleckenuhus im Scheinwerferlicht der afrikanischen Nacht"
+    },
+    "l intrepido tasso del miele sorpreso nell erba di notte": {
+      "en": "The fearless honey badger spotted in the grass at night",
+      "de": "Der furchtlose Honigdachs, nachts im Gras entdeckt"
+    },
+    "la magica cena boma sotto le stelle tra lanterne e lucine": {
+      "en": "The magical Boma dinner under the stars, surrounded by lanterns and fairy lights",
+      "de": "Das magische Boma-Abendessen unter den Sternen, umgeben von Laternen und Lichterketten"
+    },
+    "ale si unisce alla band suonando la marimba": {
+      "en": "Ale joins the band playing the marimba!",
+      "de": "Ale spielt zusammen mit der Band auf der Marimba!"
+    },
+    "gufo reale maculato": {
+      "en": "Spotted eagle-owl",
+      "de": "Fleckenuhu"
+    },
+    "ippopotamo": {
+      "en": "Hippopotamus",
+      "de": "Flusspferd"
+    },
+    "3": {
+      "en": "3+",
+      "de": "3+"
+    },
+    "zebra": {
+      "en": "Zebra",
+      "de": "Zebra"
+    },
+    "babbuino": {
+      "en": "Baboon",
+      "de": "Pavian"
+    },
+    "gruppo": {
+      "en": "troop",
+      "de": "Gruppe"
+    },
+    "kudu": {
+      "en": "Kudu",
+      "de": "Kudu"
+    },
+    "tasso del miele": {
+      "en": "Honey badger",
+      "de": "Honigdachs"
+    },
+    "impala": {
+      "en": "Impala",
+      "de": "Impala"
+    },
+    "branco maschi": {
+      "en": "bachelor herd",
+      "de": "Männergruppe"
+    },
+    "pilanesberg": {
+      "en": "Pilanesberg",
+      "de": "Pilanesberg"
+    },
+    "sciacallo": {
+      "en": "Jackal",
+      "de": "Schakal"
+    },
+    "tsessebe": {
+      "en": "Tsessebe",
+      "de": "Tsessebe"
+    },
+    "kori bustard": {
+      "en": "Kori Bustard",
+      "de": "Riesentrappe"
+    },
+    "vervet monkey": {
+      "en": "Vervet Monkey",
+      "de": "Grünmeerkatze"
+    },
+    "sudafrica": {
+      "en": "South Africa",
+      "de": "Südafrika"
+    },
+    "elefante": {
+      "en": "Elephant",
+      "de": "Elefant"
+    },
+    "1 lontano": {
+      "en": "1 in the distance",
+      "de": "1 in der Ferne"
+    },
+    "faraona": {
+      "en": "Guineafowl",
+      "de": "Perlhuhn"
+    },
+    "red hartebeest": {
+      "en": "Red Hartebeest",
+      "de": "Kuhantilope"
+    },
+    "riepilogo avvistamenti di oggi": {
+      "en": "🔭 Today's Sightings Summary",
+      "de": "🔭 Übersicht der heutigen Sichtungen"
+    },
+    "dopo le emozioni del primo giorno ci siamo concessi una mattinata più tranquilla al kwa maritane bush lodge per ricaricare le energie partendo con una splendida colazione di famiglia affacciata direttamente sulla pozza d acqua": {
+      "en": "After the excitement of the first day, we treated ourselves to a quieter morning at <strong>Kwa Maritane Bush Lodge</strong> to recharge our batteries, starting with a wonderful family breakfast overlooking the waterhole.",
+      "de": "Nach der Aufregung des ersten Tages gönnten wir uns in der <strong>Kwa Maritane Bush Lodge</strong> einen ruhigeren Vormittag zum Krafttanken – angefangen mit einem herrlichen Familienfrühstück direkt mit Blick auf das Wasserloch."
+    },
+    "mattinata di relax": {
+      "en": "A Relaxing Morning",
+      "de": "Ein entspannter Vormittag"
+    },
+    "la mattinata è trascorsa in totale relax esplorando e godendoci il lodge prima del safari pomeridiano": {
+      "en": "We spent the morning completely relaxed, exploring and enjoying the lodge before our afternoon safari:",
+      "de": "Den Vormittag verbrachten wir völlig entspannt damit, die Lodge zu erkunden und zu genießen, bevor es auf Nachmittagssafari ging:"
+    },
+    "il hide 10 02 siamo scesi lungo le scalette fino al tunnel sotterraneo segreto che porta al capanno di osservazione a pelo d acqua nessun animale in quel momento ma grande avventura per i bimbi": {
+      "en": "<strong>The “Hide” (10:02):</strong> We walked down the steps into the secret underground tunnel leading to the water-level observation hide. No animals around at that moment, but a huge adventure for the kids!",
+      "de": "<strong>Das „Hide“ (10:02):</strong> Wir stiegen die Treppen hinab in den geheimen unterirdischen Tunnel, der zum Beobachtungsunterstand direkt am Wasser führt. In diesem Moment ließen sich zwar keine Tiere blicken, aber für die Kinder war es ein riesiges Abenteuer!"
+    },
+    "scacchi giganti 11 10 ale e seby si sono sfidati a baby chess sul prato all ombra degli alberi": {
+      "en": "<strong>Giant Chess (11:10):</strong> Ale and Seby challenged each other to “Baby Chess” on the lawn in the shade of the trees.",
+      "de": "<strong>Riesenschach (11:10 Uhr):</strong> Ale und Seby forderten sich auf der Wiese im Schatten der Bäume zu einer Partie „Baby Chess“ heraus."
+    },
+    "dente africano 11 45 alessandro ha perso il suo primo dentino africano": {
+      "en": "<strong>African Tooth (11:45):</strong> Alessandro lost his first “African” baby tooth!",
+      "de": "<strong>Afrikanischer Zahn (11:45 Uhr):</strong> Alessandro hat seinen ersten „afrikanischen“ Milchzahn verloren!"
+    },
+    "piscina e tuffi i bambini si sono divertiti un mondo in piscina assaporando tutta l atmosfera del lodge": {
+      "en": "<strong>Pool & Splashes:</strong> The kids had a blast in the pool, soaking up the full lodge atmosphere.",
+      "de": "<strong>Pool & Planschen:</strong> Die Kinder hatten riesigen Spaß im Pool und genossen die tolle Lodge-Atmosphäre in vollen Zügen."
+    },
+    "incontri ravvicinati al lodge": {
+      "en": "Close Encounters at the Lodge",
+      "de": "Hautnahe Begegnungen in der Lodge"
+    },
+    "alle 13 25 tra un massaggio rilassante e una pausa rigenerante sui lettini a bordo piscina fuori dalla camera ci aspettava una sorpresa un gruppo di babbuini curiosi è venuto a farci visita banchettando tranquillo con i frutti caduti sotto gli alberi": {
+      "en": "At 13:25, between a relaxing massage and a refreshing break on the poolside loungers, a surprise awaited us right outside our room: a troop of curious <strong>baboons</strong> came to visit, calmly feasting on the fruit that had fallen under the trees!",
+      "de": "Um 13:25 Uhr, zwischen einer entspannenden Massage und einer erholsamen Pause auf den Sonnenliegen am Pool, erwartete uns vor dem Zimmer eine Überraschung: Eine Gruppe neugieriger <strong>Paviane</strong> stattete uns einen Besuch ab und schmauste ganz entspannt die heruntergefallenen Früchte unter den Bäumen!"
+    },
+    "safari pomeridiano dalle 16 30": {
+      "en": "Afternoon Safari (from 16:30)",
+      "de": "Nachmittagssafari (ab 16:30 Uhr)"
+    },
+    "nel pomeriggio siamo risaliti tutti insieme sul fuoristrada aperto per una nuova avventura nella savana del pilanesberg con seby in prima linea armato di binocolo nella luce dorata e ale subito dietro pronti a non perdersi nulla": {
+      "en": "In the afternoon, we all climbed back onto the open-top 4x4 for a new adventure across the Pilanesberg savanna, with <strong>Seby</strong> in the front row armed with binoculars in the golden light and Ale right behind him, determined not to miss a thing!",
+      "de": "Am Nachmittag stiegen wir alle gemeinsam wieder in den offenen Geländewagen zu einem neuen Abenteuer in der Savanne des Pilanesberg – mit <strong>Seby</strong> im goldenen Licht ganz vorne, bewaffnet mit seinem Fernglas, und Ale direkt dahinter, fest entschlossen, nichts zu verpassen!"
+    },
+    "la lista degli avvistamenti del pomeriggio è stata ricchissima": {
+      "en": "The afternoon's sighting list was packed:",
+      "de": "Die Liste der Nachmittagssichtungen war beeindruckend lang:"
+    },
+    "zebre a pochi passi dal fuoristrada con mamma e piccolo tra l erba dorata": {
+      "en": "<strong>Zebras</strong> just steps away from the 4x4, with a mother and foal in the golden grass",
+      "de": "<strong>Zebras</strong> nur wenige Schritte vom Geländewagen entfernt, darunter eine Mutter mit ihrem Fohlen im goldenen Gras"
+    },
+    "un ippopotamo che ha spalancato le fauci in uno sbadiglio spettacolare in mezzo all acqua": {
+      "en": "A <strong>Hippopotamus</strong> opening its jaws wide in a spectacular yawn right in the middle of the water",
+      "de": "Ein <strong>Flusspferd</strong>, das mitten im Wasser sein Maul zu einem spektakulären Gähnen weit aufriss"
+    },
+    "tsessebe e red hartebeest due eleganti antilopi africane": {
+      "en": "<strong>Tsessebe</strong> and <strong>Red Hartebeest</strong> (two elegant African antelopes)",
+      "de": "<strong>Tsessebe</strong> und <strong>Red Hartebeest</strong> (zwei elegante afrikanische Antilopenarten)"
+    },
+    "2 sciacalli": {
+      "en": "2 <strong>Jackals</strong>",
+      "de": "2 <strong>Schakale</strong>"
+    },
+    "un kori bustard l otarda gigante l uccello volante più pesante d africa": {
+      "en": "A <strong>Kori Bustard</strong> (Africa's heaviest flying bird)",
+      "de": "Eine <strong>Riesentrappe</strong> (der schwerste flugfähige Vogel Afrikas)"
+    },
+    "un elefante in lontananza": {
+      "en": "An <strong>Elephant</strong> in the distance",
+      "de": "Ein <strong>Elefant</strong> in der Ferne"
+    },
+    "un magnifico kudu con le sue corna a spirale": {
+      "en": "A magnificent <strong>Kudu</strong> with its spiral horns",
+      "de": "Ein prächtiger <strong>Kudu</strong> mit seinen spiralförmigen Hörnern"
+    },
+    "6 faraone": {
+      "en": "6 <strong>Guineafowl</strong>",
+      "de": "6 <strong>Perlhühner</strong>"
+    },
+    "un vervet monkey avvistato da un attentissimo seby": {
+      "en": "A <strong>Vervet Monkey</strong> 🐒 (spotted by a super-attentive Seby!)",
+      "de": "Eine <strong>Grüne Meerkatze</strong> 🐒 (entdeckt von einem super aufmerksamen Seby!)"
+    },
+    "un branco di impala composto da soli maschi bachelor herd": {
+      "en": "An all-male herd of <strong>Impala</strong> (<em>bachelor herd</em>)",
+      "de": "Eine reine Männergruppe von <strong>Impalas</strong> (<em>Bachelor Herd</em>)"
+    },
+    "avvistamenti notturni e cena boma sotto le stelle": {
+      "en": "Nighttime Sightings and Boma Dinner Under the Stars",
+      "de": "Nacht-Sichtungen und Boma-Abendessen unter den Sternen"
+    },
+    "al calar della notte mentre il buio avvolgeva la savana i riflettori hanno illuminato un incontro davvero speciale ben due gufi reali maculati spotted eagle owl appollaiati vicini su un ramo spinoso oltre a un impavido tasso del miele": {
+      "en": "As night fell and darkness wrapped around the savanna, the spotlights illuminated a truly special encounter: two <strong>Spotted Eagle-Owls</strong> (<em>Spotted eagle-owl</em>) perched close together on a thorny branch, plus a fearless <strong>Honey Badger</strong>!",
+      "de": "Als die Nacht hereinbrach und Dunkelheit sich über die Savanne legte, beleuchteten die Scheinwerfer eine ganz besondere Begegnung: gleich zwei <strong>Fleckenuhus</strong> (<em>Spotted eagle-owl</em>), die dicht nebeneinander auf einem dornigen Ast saßen, sowie einen furchtlosen <strong>Honigdachs</strong>!"
+    },
+    "rientrati al lodge ci siamo immersi in una delle tradizioni sudafricane più autentiche la boma dinner una cena tipica all aperto attorno al grande falò sotto il cielo stellato tra lanterne calde e canti dal vivo l atmosfera era così coinvolgente che alessandro si è unito alla band suonando la marimba con un entusiasmo contagioso": {
+      "en": "Back at the lodge, we immersed ourselves in one of the most authentic South African traditions: the <strong>Boma dinner</strong>, a classic open-air feast around a roaring bonfire under the starry sky, surrounded by warm lanterns and live singing. The atmosphere was so infectious that <strong>Alessandro</strong> joined the band, playing the marimba with contagious enthusiasm!",
+      "de": "Zurück in der Lodge tauchten wir in eine der authentischsten südafrikanischen Traditionen ein: das <strong>Boma-Dinner</strong>, ein typisches Abendessen unter freiem Himmel rund um das große Lagerfeuer unter dem Sternenhimmel, umgeben von warmem Laternenlicht und Live-Gesang. Die Stimmung war so mitreißend, dass <strong>Alessandro</strong> sogar bei der Band mitmachte und mit ansteckender Begeisterung Marimba spielte!"
+    },
+    "la serata si è conclusa alla grande e siamo rientrati a tempo di record tutti a nanna per le 21 00 domani ci aspetta la sveglia all alba": {
+      "en": "The evening wrapped up on a high note and we headed back in record time, everyone tucked into bed by 21:00. Tomorrow we have a dawn wake-up call waiting for us!",
+      "de": "Der Abend ging großartig zu Ende und wir waren in Rekordzeit zurück – um 21:00 Uhr lagen alle im Bett. Morgen erwartet uns ein Weckruf im Morgengrauen!"
+    }
+  }
+}

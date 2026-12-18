@@ -10,15 +10,15 @@ layout: page
   <!-- 🎬 Tappa Tabs + Order Toggle -->
   <div class="home-tabs-bar">
     <div class="home-stage-tabs" role="tablist" aria-label="Tappe del viaggio">
-      <button type="button" class="stage-tab active" data-stage="all" onclick="filterHomeStage('all', this)">Tutte le Tappe (21)</button>
-      <button type="button" class="stage-tab" data-stage="tappa1" onclick="filterHomeStage('tappa1', this)">🦁 1. Pilanesberg (6)</button>
-      <button type="button" class="stage-tab" data-stage="tappa2" onclick="filterHomeStage('tappa2', this)">🦒 2. Johannesburg (2)</button>
-      <button type="button" class="stage-tab" data-stage="tappa3" onclick="filterHomeStage('tappa3', this)">🍷 3. Cape Town &amp; Simon's Beach (9)</button>
-      <button type="button" class="stage-tab" data-stage="tappa4" onclick="filterHomeStage('tappa4', this)">🍷 4. Franschhoek Solo (3)</button>
-      <button type="button" class="stage-tab" data-stage="ritorno" onclick="filterHomeStage('ritorno', this)">✈️ Ritorno (1)</button>
+      <button type="button" class="stage-tab active" data-stage="all" data-i18n="tab_all" onclick="filterHomeStage('all', this)">Tutte le Tappe (21)</button>
+      <button type="button" class="stage-tab" data-stage="tappa1" data-i18n="tab_1" onclick="filterHomeStage('tappa1', this)">🦁 1. Pilanesberg (6)</button>
+      <button type="button" class="stage-tab" data-stage="tappa2" data-i18n="tab_2" onclick="filterHomeStage('tappa2', this)">🦒 2. Johannesburg (2)</button>
+      <button type="button" class="stage-tab" data-stage="tappa3" data-i18n="tab_3" onclick="filterHomeStage('tappa3', this)">🍷 3. Cape Town &amp; Simon's Beach (9)</button>
+      <button type="button" class="stage-tab" data-stage="tappa4" data-i18n="tab_4" onclick="filterHomeStage('tappa4', this)">🍷 4. Franschhoek Solo (3)</button>
+      <button type="button" class="stage-tab" data-stage="ritorno" data-i18n="tab_5" onclick="filterHomeStage('ritorno', this)">✈️ Ritorno (1)</button>
     </div>
 
-    <button type="button" class="sort-order-btn" id="btnHomeOrder" onclick="toggleHomeOrder()" title="Inverti ordine cronologico">
+    <button type="button" class="sort-order-btn" id="btnHomeOrder" data-i18n="sort_asc" onclick="toggleHomeOrder()" title="Inverti ordine cronologico">
       📅 5 → 25 Feb
     </button>
   </div>
@@ -47,19 +47,19 @@ layout: page
       {% assign card_src = post.card-img | default: post.cover-img | default: post.thumbnail-img %}
       {% assign display_title = post.clean-title | default: post.title | strip_html %}
 
-      <a href="{{ post.url | relative_url }}" class="home-post-card" data-stage="{{ stage_id }}" data-day="{{ post_day }}">
+      <a href="{{ post.url | relative_url }}" class="home-post-card" data-stage="{{ stage_id }}" data-day="{{ post_day }}" data-post-day="{{ post.date | date: '%Y-%m-%d' }}">
         <div class="card-image-wrap">
           {% if card_src %}
             <img class="card-image-el" src="{{ card_src | relative_url }}" alt="{{ display_title | escape }}" width="640" height="400" loading="lazy" decoding="async">
           {% else %}
             <div class="card-image no-image"><span>Diario</span></div>
           {% endif %}
-          <span class="card-stage-pill">{{ stage_label }}</span>
+          <span class="card-stage-pill" data-i18n="pill_{{ stage_id }}">{{ stage_label }}</span>
           <span class="card-date-badge">{{ post.date | date: "%-d Feb" }}</span>
         </div>
 
         <div class="card-content">
-          <h2 class="card-title">{{ display_title }}</h2>
+          <h2 class="card-title" data-post-clean-title="{{ post.date | date: '%Y-%m-%d' }}">{{ display_title }}</h2>
         </div>
       </a>
     {% endfor %}

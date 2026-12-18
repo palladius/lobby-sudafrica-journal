@@ -1,0 +1,187 @@
+{
+  "day": "2026-02-06",
+  "title": {
+    "it": "🚙 Ven 6Feb: Atterraggio, Cazzabubbole e Primo Safari!",
+    "en": "🚙 Fri 6Feb: Landing, \"Cazzabubbole\" & First Safari!",
+    "de": "🚙 Fr 6. Feb: Landung, „Cazzabubbole“ & erste Safari!"
+  },
+  "clean_title": {
+    "it": "Atterraggio, Cazzabubbole e Primo Safari!",
+    "en": "Landing, \"Cazzabubbole\" & First Safari!",
+    "de": "Landung, „Cazzabubbole“ & erste Safari!"
+  },
+  "blocks": {
+    "appena atterrati a johannesburg dopo il volo notturno stanchi ma felicissimi": {
+      "en": "Just landed in Johannesburg after the overnight flight: tired, yet over the moon!",
+      "de": "Gerade nach dem Nachtflug in Johannesburg gelandet: müde, aber überglücklich!"
+    },
+    "il primo elefante sudafricano di seby scolpito nel legno in aeroporto a o r tambo": {
+      "en": "Seby's very first South African elephant… carved out of wood right inside O.R. Tambo Airport!",
+      "de": "Sebys allererster südafrikanischer Elefant… aus Holz geschnitzt direkt am Flughafen O.R. Tambo!"
+    },
+    "in auto verso il pilanesberg col cuscino da collo d ordinanza nasce la poesia sulla cazzabubbola": {
+      "en": "Driving toward Pilanesberg (complete with the mandatory neck pillow!): the \"cazzabubbola\" poem is born",
+      "de": "Mit dem Auto Richtung Pilanesberg (natürlich mit dem obligatorischen Nackenkissen!): Das Gedicht über die „Cazzabubbola“ entsteht"
+    },
+    "la piscina riscaldata del kwa maritane con lo scivolo lentissimo reimmaginato in grande stile": {
+      "en": "The heated pool at Kwa Maritane (with the super-slow slide reimagined in grand style!)",
+      "de": "Der beheizte Pool im Kwa Maritane (samt der extrem langsamen Rutsche, im großen Stil neu inszeniert!)"
+    },
+    "ale con la sua fotocamera rossa e seby incantati davanti alle prime zebre sulla pista": {
+      "en": "Ale with his red camera and Seby spellbound by the very first zebras on the track",
+      "de": "Ale mit seiner roten Kamera und Seby ganz verzaubert vor den ersten Zebras auf der Piste"
+    },
+    "primo piano di una zebra intenta a brucare nell erba dorata a bordo strada": {
+      "en": "Close-up of a zebra calmly grazing in the golden roadside grass",
+      "de": "Nahaufnahme eines Zebras, das genüsslich im goldenen Gras am Straßenrand grast"
+    },
+    "una splendida tartaruga leopardo cammina sulla terra rossa del pilanesberg": {
+      "en": "A gorgeous leopard tortoise strolling across the red earth of Pilanesberg",
+      "de": "Eine wunderschöne Pantherschildkröte spaziert über die rote Erde des Pilanesberg"
+    },
+    "seby sorridente sul fuoristrada davanti alle colline di granito rosso del pilanesberg": {
+      "en": "Seby beaming on the safari jeep in front of Pilanesberg's red granite hills",
+      "de": "Ein strahlender Seby auf dem Geländewagen vor den roten Granithügeln des Pilanesberg"
+    },
+    "ale al tramonto con il lago del pilanesberg e due rinoceronti nella prateria alle spalle": {
+      "en": "Ale at sunset with Pilanesberg's lake and two rhinos in the grasslands behind him",
+      "de": "Ale bei Sonnenuntergang mit dem See des Pilanesberg und zwei Nashörnern im Grasland im Hintergrund"
+    },
+    "ale e seby sul fuoristrada al tramonto con due rinoceronti bianchi sulla pista": {
+      "en": "Ale and Seby on the safari truck at sunset with two white rhinos right on the track!",
+      "de": "Ale und Seby bei Sonnenuntergang auf dem Safari-Jeep – mit zwei Breitmaulnashörnern direkt auf der Piste!"
+    },
+    "a bocca aperta lo stupore di papino e ale con i due rinoceronti bianchi proprio dietro la jeep": {
+      "en": "Jaws on the floor! Papino and Ale's sheer amazement with the two white rhinos right behind the jeep",
+      "de": "Staunen pur! Papino und Ale mit offenem Mund, während die beiden Breitmaulnashörner direkt hinter dem Jeep stehen"
+    },
+    "incontro ravvicinato col maestoso rinoceronte bianco": {
+      "en": "Up-close encounter with the majestic white rhino",
+      "de": "Hautnahe Begegnung mit dem majestätischen Breitmaulnashorn"
+    },
+    "un timido camaleonte verde brillante mimetizzato tra le foglie nella sera africana": {
+      "en": "A shy, bright green chameleon camouflaged among the leaves in the African evening",
+      "de": "Ein schüchternes, leuchtend grünes Chamäleon, perfekt getarnt zwischen den Blättern im afrikanischen Abend"
+    },
+    "rinoceronte bianco": {
+      "en": "White rhino",
+      "de": "Breitmaulnashorn"
+    },
+    "2": {
+      "en": "2+",
+      "de": "2+"
+    },
+    "zebra": {
+      "en": "Zebra",
+      "de": "Zebra"
+    },
+    "tartaruga leopardo": {
+      "en": "Leopard tortoise",
+      "de": "Pantherschildkröte"
+    },
+    "camaleonte": {
+      "en": "Chameleon",
+      "de": "Chamäleon"
+    },
+    "gnu wildebeest": {
+      "en": "Wildebeest (Gnu)",
+      "de": "Gnu"
+    },
+    "pilanesberg": {
+      "en": "Pilanesberg",
+      "de": "Pilanesberg"
+    },
+    "kudu": {
+      "en": "Kudu",
+      "de": "Kudu"
+    },
+    "impala": {
+      "en": "Impala",
+      "de": "Impala"
+    },
+    "branco maschi": {
+      "en": "bachelor herd",
+      "de": "Junggesellenherde"
+    },
+    "antilopi": {
+      "en": "Antelopes",
+      "de": "Antilopen"
+    },
+    "steenbok": {
+      "en": "Steenbok",
+      "de": "Steinböckchen"
+    },
+    "lepre africana": {
+      "en": "African scrub hare",
+      "de": "Afrikanischer Buschhase"
+    },
+    "faraona": {
+      "en": "Guineafowl",
+      "de": "Perlhuhn"
+    },
+    "riepilogo avvistamenti del primo safari": {
+      "en": "🔭 First Safari Sightings Summary",
+      "de": "🔭 Sichtungs-Bilanz der ersten Safari"
+    },
+    "il nostro viaggio in sudafrica entra ufficialmente nel vivo dopo il lungo volo notturno da zurigo alle 09 50 atterriamo finalmente a johannesburg o r tambo tra mascherine da notte ancora in fronte cuffie e sorrisi l emozione di aver toccato terra africana è palpabile": {
+      "en": "Our South Africa adventure officially kicks into high gear! After the long overnight flight from Zurich, at <strong>09:50</strong> we finally touch down in <strong>Johannesburg (O.R. Tambo)</strong>. With sleep masks still pushed up on our foreheads, headphones, and big grins, the thrill of setting foot on African soil is electric!",
+      "de": "Unsere Reise durch Südafrika nimmt offiziell Fahrt auf! Nach dem langen Nachtflug ab Zürich landen wir um <strong>09:50</strong> Uhr endlich in <strong>Johannesburg (O.R. Tambo)</strong>. Mit den Schlafmasken noch auf der Stirn, Kopfhörern und breitem Grinsen ist die Begeisterung, endlich afrikanischen Boden zu betreten, förmlich greifbar!"
+    },
+    "mentre attraversiamo i corridoi dell aeroporto seby fa subito il suo primissimo avvistamento sudafricano sedendosi su un ceppo accanto a un grande elefante scolpito nel legno a strati colorati": {
+      "en": "As we walk through the airport concourses, Seby scores his very first South African sighting right away, sitting on a log next to a giant <strong>wooden elephant carved</strong> in colorful layers!",
+      "de": "Schon auf dem Weg durch die Flughafen-Korridore gelingt Seby seine allererste südafrikanische Sichtung: Er setzt sich auf einen Baumstamm neben einem großen, bunt geschichteten <strong>Elefanten aus geschnitztem Holz</strong>!"
+    },
+    "in auto verso il pilanesberg e la lezione sulla cazzabubbola": {
+      "en": "Driving to Pilanesberg (and the Lesson on \"Cazzabubbola\"!)",
+      "de": "Mit dem Auto nach Pilanesberg (und die Lektion über die „Cazzabubbola“!)"
+    },
+    "alle 11 00 ritiriamo la nostra auto a noleggio bellissima e ci mettiamo subito in marcia verso nord ovest direzione pilanesberg con papino che per comodità tiene ancora il cuscino da viaggio attorno al collo e ale che saluta felice dal sedile posteriore": {
+      "en": "At <strong>11:00</strong> we pick up our rental car — a beauty! — and immediately hit the road heading northwest toward <strong>Pilanesberg</strong>, with Papino still wearing his travel neck pillow for extra comfort and Ale waving happily from the back seat.",
+      "de": "Um <strong>11:00</strong> Uhr holen wir unseren Mietwagen ab – ein echtes Schmuckstück! – und machen uns sofort auf den Weg Richtung Nordwesten nach <strong>Pilanesberg</strong>. Papino trägt aus Bequemlichkeit immer noch sein Reisekissen um den Hals und Ale winkt fröhlich vom Rücksitz."
+    },
+    "lungo l autostrada nasce anche una perla linguistica memorabile ore 13 27 papino scopre che i suoi figli bilingui non conoscono il significato della parola italiana cazzabubbola con seby che ripete divertito cazzabubbola dal sedile dietro parte subito un vocale a lobby per farsi spiegare il termine e comporre una filastrocca parlata dedicata a seby": {
+      "en": "Along the highway, a memorable linguistic gem is born (at <strong>13:27</strong>): Papino discovers that his bilingual kids have no idea what the Italian word <strong>\"cazzabubbola\"</strong> (thingamajig/knick-knack) means! With Seby gleefully chanting <em>\"Cazzabubbola!\"</em> from the back seat, we fire off a voice note to Lobby to explain the word and compose a spoken nursery rhyme dedicated to Seby.",
+      "de": "Unterwegs auf der Autobahn entsteht außerdem eine unvergessliche Sprachperle (um <strong>13:27</strong> Uhr): Papino findet heraus, dass seine zweisprachigen Jungs keine Ahnung haben, was das italienische Wort <strong>„cazzabubbola“</strong> (Dingsda/Klimbim) bedeutet! Während Seby vergnügt <em>„Cazzabubbola!“</em> von der Rückbank ruft, geht sofort eine Sprachnachricht an Lobby raus, um den Begriff zu erklären und einen kleinen Reim für Seby zu dichten."
+    },
+    "kwa maritane pancake tuffo veloce 15 00 16 15": {
+      "en": "Kwa Maritane, Pancakes &amp; Quick Dip (15:00 - 16:15)",
+      "de": "Kwa Maritane, Pancakes &amp; ein schneller Sprung ins Wasser (15:00 – 16:15)"
+    },
+    "verso le 15 00 arriviamo al kwa maritane bush lodge dove ci accolgono direttamente in reception con dei deliziosi pancake caldi appena fatti ampiamente approvati da seby": {
+      "en": "Around <strong>15:00</strong> we arrive at <strong>Kwa Maritane Bush Lodge</strong>, where they welcome us right at reception with delicious, <strong>freshly made warm pancakes</strong> — wholeheartedly approved by Seby! 🥞😋",
+      "de": "Gegen <strong>15:00</strong> Uhr erreichen wir die <strong>Kwa Maritane Bush Lodge</strong>, wo wir direkt an der Rezeption mit köstlichen, <strong>frisch zubereiteten warmen Pancakes</strong> begrüßt werden – von Seby höchstpersönlich für spitze befunden! 🥞😋"
+    },
+    "mentre mamma kate si sistema in camera 15 45 papino ale e seby non resistono a un tuffo lampo nella piscina riscaldata c è anche uno scivolo che però i ragazzi bocciano come lentissimo anche se nella reinterpretazione pixar di lobby si trasforma in un acquapark spettacolare": {
+      "en": "While Mama Kate settles into the room (<strong>15:45</strong>), Papino, Ale, and Seby can't resist a lightning-quick dip in the <strong>heated pool</strong>. There's a waterslide too, though the boys veto it as <em>\"way too slow\"</em> 🐢💦 — even if in Lobby's Pixar reimagining it transforms into a spectacular waterpark!",
+      "de": "Während Mama Kate sich im Zimmer einrichtet (<strong>15:45</strong>), können Papino, Ale und Seby einem Blitz-Sprung in den <strong>beheizten Pool</strong> nicht widerstehen. Es gibt auch eine Rutsche, die bei den Jungs allerdings als <em>„viel zu langsam“</em> 🐢💦 durchfällt – auch wenn sie sich in Lobbys Pixar-Neuinterpretation in einen spektakulären Wasserpark verwandelt!"
+    },
+    "il primo safari pomeridiano 16 30 19 30": {
+      "en": "Our First Afternoon Safari (16:30 - 19:30)",
+      "de": "Unsere erste Nachmittags-Safari (16:30 – 19:30)"
+    },
+    "alle 16 30 saliamo sul fuoristrada aperto per il nostro primissimo game drive nella savana del pilanesberg le aspettative erano altissime ma la natura africana le supera nel giro di pochi minuti": {
+      "en": "At <strong>16:30</strong> we climb aboard the open safari truck for our <strong>very first game drive</strong> into the Pilanesberg savanna. Expectations were sky-high, yet African nature beats them within minutes!",
+      "de": "Um <strong>16:30</strong> Uhr klettern wir in den offenen Geländewagen zu unserem <strong>allerersten Game Drive</strong> durch die Savanne des Pilanesberg. Die Erwartungen waren riesig, doch die afrikanische Natur übertrifft sie binnen weniger Minuten!"
+    },
+    "le prime a darci il benvenuto sono le zebre che attraversano con calma la strada proprio davanti a noi mentre ale armato della sua fotocamera rossa e seby non staccano gli occhi dalla scena": {
+      "en": "The first to welcome us are the <strong>zebras</strong>, calmly strolling across the track right in front of us while Ale (armed with his red camera) and Seby can't take their eyes off the scene.",
+      "de": "Als Erste heißen uns die <strong>Zebras</strong> willkommen, die gelassen direkt vor uns die Piste überqueren, während Ale (bewaffnet mit seiner roten Kamera) und Seby kein Auge von ihnen lassen können."
+    },
+    "lungo la terra rossa facciamo amicizia anche con ben due tartarughe leopardo stigmochelys pardalis dal guscio maculato oltre a gnu un kudu uno steenbok un branco di impala maschi una faraona e quattro lepri africane scrub hares subito ribattezzate le cugine dei conigli": {
+      "en": "Along the red dirt road we also make friends with two spotted-shell <strong>leopard tortoises</strong> (<em>Stigmochelys pardalis</em>), plus wildebeest, a kudu, a steenbok, a bachelor herd of impalas, a guineafowl, and four <em>scrub hares</em> (immediately dubbed \"the bunnies' cousins\").",
+      "de": "Entlang der roten Staubpiste schließen wir außerdem Freundschaft mit gleich zwei <strong>Pantherschildkröten</strong> (<em>Stigmochelys pardalis</em>) mit ihrem gefleckten Panzer, sowie Gnus, einem Kudu, einem Steinböckchen, einer Junggesellenherde Impalas, einem Perlhuhn und vier Afrikanischen Buschhasen (<em>Scrub Hares</em>, prompt getauft als „die Cousins der Kaninchen“)."
+    },
+    "mentre proseguiamo tra le vallate vulcaniche del parco seby si gode il vento tiepido sul fuoristrada con un gran sorriso davanti alle scenografiche colline di granito rosso kopje del pilanesberg illuminate dalla luce dorata della sera": {
+      "en": "As we wind through the park's volcanic valleys, Seby enjoys the warm breeze on the jeep with a huge grin in front of Pilanesberg's dramatic <strong>red granite hills</strong> (<em>kopjes</em>), glowing in the golden evening light.",
+      "de": "Während wir durch die vulkanischen Täler des Parks fahren, genießt Seby den lauen Fahrtwind im Geländewagen mit einem breiten Grinsen vor den eindrucksvollen <strong>roten Granithügeln</strong> (<em>Kopjes</em>) des Pilanesberg im goldenen Abendlicht."
+    },
+    "al tramonto arriva l emozione più grande della giornata vicino allo specchio d acqua del lago spuntano due maestosi rinoceronti bianchi nella prateria dorata poi si avvicinano fino a camminare placidi lungo la pista sterrata proprio dietro il nostro fuoristrada tra ale che posa col lago sullo sfondo seby che sorseggia la sua bibita e il selfie a bocca spalancata di papino e ale lo stupore è totale": {
+      "en": "At sunset comes the biggest thrill of the day: near the shimmering water of the lake, two majestic <strong>white rhinos</strong> appear in the golden grassland! Then they stroll closer until they're walking calmly along the dirt track right behind our safari truck: between Ale posing with the lake behind him, Seby sipping his drink, and Papino and Ale's jaw-dropped selfie, it's pure awe!",
+      "de": "Bei Sonnenuntergang folgt der größte Gänsehautmoment des Tages: Nahe der glitzernden Wasserfläche des Sees tauchen im goldenen Grasland zwei majestätische <strong>Breitmaulnashörner</strong> auf! Dann kommen sie immer näher und trotten schließlich ganz entspannt die Schotterpiste entlang direkt hinter unserem Jeep her: Zwischen Ale, der mit dem See im Hintergrund posiert, Seby mit seinem Getränk und dem Selfie von Papino und Ale mit heruntergeklappten Kinnladen ist das Staunen grenzenlos!"
+    },
+    "e quando ormai scende il buio prima di rientrare al lodge per una splendida cena immersa nei suoni della natura africana la guida scova tra i rami un piccolo camaleonte verde brillante all appello mancano ancora leoni giraffe ed elefanti ma per essere il primo giorno è già pura magia": {
+      "en": "And just as darkness falls, before heading back to the lodge for a wonderful dinner soundtracked by the African night, our guide spots a tiny, bright green <strong>chameleon</strong> tucked among the branches! Lions, giraffes, and elephants are still missing from the roll call… but for day one, this is already pure magic!",
+      "de": "Und als schließlich die Dunkelheit hereinbricht, bevor es zurück zur Lodge zu einem wunderbaren Abendessen inmitten der Geräuschkulisse der afrikanischen Nacht geht, erspäht unser Guide zwischen den Zweigen noch ein winziges, leuchtend grünes <strong>Chamäleon</strong>! Löwen, Giraffen und Elefanten fehlen zwar noch auf der Liste… aber für den allerersten Tag ist das schon pure Magie!"
+    }
+  }
+}

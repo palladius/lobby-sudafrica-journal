@@ -1,0 +1,123 @@
+{
+  "day": "2026-02-16",
+  "title": {
+    "it": "🏔️ Lun 16Feb: Kirstenbosch, Scalata Eroica della Table Mountain e Discesa in Funivia",
+    "en": "🏔️ Mon 16Feb: Kirstenbosch, Heroic Table Mountain Climb and Cableway Descent",
+    "de": "🏔️ Mo 16. Feb: Kirstenbosch, heldenhafte Besteigung des Tafelbergs und Seilbahn-Abfahrt"
+  },
+  "clean_title": {
+    "it": "Kirstenbosch, Scalata Eroica della Table Mountain e Discesa in Funivia",
+    "en": "Kirstenbosch, Heroic Table Mountain Climb and Cableway Descent",
+    "de": "Kirstenbosch, heldenhafte Besteigung des Tafelbergs und Seilbahn-Abfahrt"
+  },
+  "blocks": {
+    "colazione in casa a camps bay prima della grande impresa": {
+      "en": "Breakfast at the house in Camps Bay before the big adventure",
+      "de": "Frühstück im Haus in Camps Bay vor dem großen Abenteuer"
+    },
+    "ale e seby ai piedi della grande scultura a kirstenbosch": {
+      "en": "Ale and Seby at the foot of the big sculpture in Kirstenbosch",
+      "de": "Ale und Seby am Fuße der großen Skulptur in Kirstenbosch"
+    },
+    "sulla passerella sospesa boomslang canopy walkway vista table mountain": {
+      "en": "On the suspended Boomslang Canopy Walkway overlooking Table Mountain",
+      "de": "Auf dem schwebenden Boomslang Canopy Walkway mit Blick auf den Tafelberg"
+    },
+    "arrampicata ripida tra le rocce salendo verso la table mountain": {
+      "en": "Steep scramble among the rocks climbing up toward Table Mountain",
+      "de": "Steile Kletterpartie über die Felsen hinauf zum Tafelberg"
+    },
+    "ale e seby sui gradini di legno nel bosco lungo la salita": {
+      "en": "Ale and Seby on the wooden steps in the forest along the climb",
+      "de": "Ale und Seby auf den Holzstufen im Wald entlang des Aufstiegs"
+    },
+    "seby stanco si riposa sulla roccia aspettando mamma kate in salita": {
+      "en": "Tired Seby resting on a rock while waiting for Mum Kate on the climb",
+      "de": "Der müde Seby ruht sich auf einem Felsen aus und wartet beim Aufstieg auf Mama Kate"
+    },
+    "meritata pausa di ale e seby abbracciati lungo la salita": {
+      "en": "Well-deserved break with Ale and Seby hugging along the climb",
+      "de": "Wohlverdiente Pause mit einer Umarmung von Ale und Seby unterwegs beim Aufstieg"
+    },
+    "ce l abbiamo fatta tutta la famiglia sul plateau della table mountain": {
+      "en": "We made it! The whole family on the Table Mountain plateau",
+      "de": "Wir haben es geschafft! Die ganze Familie auf dem Plateau des Tafelbergs"
+    },
+    "vista vertiginosa su camps bay dalla cima della table mountain": {
+      "en": "Dizzying view over Camps Bay from the top of Table Mountain",
+      "de": "Schwindelerregender Ausblick auf Camps Bay vom Gipfel des Tafelbergs"
+    },
+    "arrivati tutti in cima meritato pranzo di famiglia in vetta alla table mountain": {
+      "en": "Everyone made it to the top! Well-earned family lunch at the summit of Table Mountain",
+      "de": "Alle oben angekommen! Wohlverdientes Familienmittagessen auf dem Gipfel des Tafelbergs"
+    },
+    "discesa in funivia con vista epica su lion s head": {
+      "en": "Cable car descent with an epic view of Lion's Head",
+      "de": "Talfahrt mit der Seilbahn und epischem Blick auf den Lion's Head"
+    },
+    "alessandro prova una gemma blu in gioielleria a cavendish square ma ci voglio pensare": {
+      "en": "Alessandro tries on a blue gemstone at the jewelry store in Cavendish Square (but 'I want to think about it!')",
+      "de": "Alessandro probiert im Juweliergeschäft am Cavendish Square einen blauen Edelstein an (aber 'ich muss noch darüber nachdenken!')"
+    },
+    "tuffo rigenerante nella piscina di casa a camps bay dopo la scalata": {
+      "en": "Refreshing dip in the pool back home in Camps Bay after the climb",
+      "de": "Erfrischender Sprung in den Pool zu Hause in Camps Bay nach der Klettertour"
+    },
+    "16 febbraio 2026 kirstenbosch scalata eroica della table mountain e funivia": {
+      "en": "16 February 2026: Kirstenbosch, Heroic Table Mountain Climb and Cableway",
+      "de": "16. Februar 2026: Kirstenbosch, heldenhafte Besteigung des Tafelbergs und Seilbahn"
+    },
+    "capitolo 1 colazione a camps bay e giardini botanici di kirstenbosch": {
+      "en": "Chapter 1: Breakfast in Camps Bay and Kirstenbosch Botanical Gardens",
+      "de": "Kapitel 1: Frühstück in Camps Bay und Botanischer Garten Kirstenbosch"
+    },
+    "la giornata comincia presto a camps bay con una colazione rilassata in casa papino riccardo ale e seby pronti per una delle imprese più epiche di tutto il viaggio": {
+      "en": "The day starts early in Camps Bay with a relaxed breakfast at home — Papino Riccardo, Ale, and Seby ready for one of the most epic adventures of the whole trip.",
+      "de": "Der Tag beginnt früh in Camps Bay mit einem entspannten Frühstück im Haus — Papino Riccardo, Ale und Seby sind bereit für eines der epischsten Abenteuer der gesamten Reise."
+    },
+    "alle 08 54 entriamo nello spettacolare kirstenbosch national botanical garden ai piedi della table mountain foto tra le sculture i bonsai e le felci rigogliose fino a salire sulla celebre boomslang canopy walkway la passerella sospesa tra le cime degli alberi con la montagna maestosa sullo sfondo": {
+      "en": "At 08:54 we enter the spectacular <strong>Kirstenbosch National Botanical Garden</strong>, at the foot of Table Mountain: photos among the sculptures, bonsai trees, and lush ferns, right up to the famous <strong>Boomslang Canopy Walkway</strong>, the bridge suspended among the treetops with the majestic mountain in the background.",
+      "de": "Um 08:54 Uhr betreten wir den spektakulären <strong>Kirstenbosch National Botanical Garden</strong> am Fuße des Tafelbergs: Fotos zwischen den Skulpturen, Bonsais und üppigen Farnen, bis wir schließlich den berühmten <strong>Boomslang Canopy Walkway</strong> erklimmen, den schwebenden Baumkronenpfad mit dem majestätischen Berg im Hintergrund."
+    },
+    "capitolo 2 la scalata eroica della table mountain e l emergenza acqua": {
+      "en": "Chapter 2: The Heroic Table Mountain Climb (and the Water Emergency!)",
+      "de": "Kapitel 2: Die heldenhafte Besteigung des Tafelbergs (und der Wassernotfall!)"
+    },
+    "da kirstenbosch imbocchiamo il sentiero che sale ripidissimo lungo la gola skeleton gorge nursery ravine verso il tetto della table mountain un impresa da veri eroi con ale e seby che si arrampicano tra gradini di legno rocce e canyon boscosi senza mai mollare": {
+      "en": "From Kirstenbosch we take the trail that climbs steeply up the gorge (<strong>Skeleton Gorge / Nursery Ravine</strong>) toward the roof of <strong>Table Mountain</strong> — a true heroic feat with Ale and Seby scrambling up wooden steps, rocks, and wooded canyons without ever giving up!",
+      "de": "Von Kirstenbosch aus nehmen wir den Pfad, der extrem steil die Schlucht hinauf (<strong>Skeleton Gorge / Nursery Ravine</strong>) auf das Dach des <strong>Tafelbergs</strong> führt — eine echte Heldentat mit Ale und Seby, die über Holzstufen, Felsen und bewaldete Schluchten klettern, ohne jemals aufzugeben!"
+    },
+    "unico piccolo imprevisto degno di nota al mattino avevamo lasciato buona parte dell acqua in macchina e così a metà camminata ci siamo ritrovati completamente a secco con grande spirito di sacrificio e gambe d acciaio papino e ale hanno fatto la missione speciale fino in fondo per comprare 5 litri d acqua e poi tornare indietro a salvare la spedizione": {
+      "en": "The only minor hiccup worth mentioning: in the morning we had left most of our water in the car, so <strong>halfway up the hike we ran completely dry</strong>! With great self-sacrifice (and legs of steel), Papino and Ale went on a special mission all the way back down to buy <strong>5 liters of water</strong> and then climbed back up to rescue the expedition!",
+      "de": "Einziger kleiner Zwischenfall, der erwähnenswert ist: Morgens hatten wir einen Großteil unseres Wassers im Auto gelassen, und so <strong>standen wir auf halber Strecke völlig auf dem Trockenen</strong>! Mit großem Opfergeist (und Beinen aus Stahl) starteten Papino und Ale eine Spezialmission den ganzen Weg zurück, um <strong>5 Liter Wasser</strong> zu kaufen und die Expedition dann wieder bergauf zu retten!"
+    },
+    "capitolo 3 in vetta panorama su camps bay pranzo e discesa in funivia": {
+      "en": "Chapter 3: At the Summit! Panorama over Camps Bay, Lunch, and Cableway Descent",
+      "de": "Kapitel 3: Auf dem Gipfel! Panorama auf Camps Bay, Mittagessen und Talfahrt mit der Seilbahn"
+    },
+    "alle 11 16 raggiungiamo finalmente il plateau sommitale della table mountain foto trionfale di tutta la famiglia al cippo panoramico e poi camminata lungo le passerelle in cima fino allo strapiombo che regala una vista vertiginosa direttamente sulla nostra spiaggia di camps bay laggiù in basso": {
+      "en": "At 11:16 we finally reach the summit plateau of <strong>Table Mountain</strong>! A triumphant family photo at the panoramic marker, followed by a walk along the boardwalks at the top out to the cliff edge, offering a dizzying view straight down onto our beach in <strong>Camps Bay</strong> far below!",
+      "de": "Um 11:16 Uhr erreichen wir endlich das Gipfelplateau des <strong>Tafelbergs</strong>! Ein triumphales Familienfoto am Panoramastein und danach ein Spaziergang über die Stege oben bis zum Abgrund, der einen schwindelerregenden Blick direkt hinunter auf unseren Strand in <strong>Camps Bay</strong> tief unter uns bietet!"
+    },
+    "ale sulla passerella in vetta alla table mountain 18 sec": {
+      "en": "🎬 Ale on the boardwalk at the top of Table Mountain (18 sec",
+      "de": "🎬 Ale auf dem Steg auf dem Gipfel des Tafelbergs (18 Sek.)"
+    },
+    "dopo un meritatissimo pranzo in famiglia al ristorante in vetta 14 33 ci godiamo la spettacolare discesa a valle con la table mountain aerial cableway la funivia rotante con lion s head stagliato contro il cielo azzurro": {
+      "en": "After a well-deserved family lunch at the summit restaurant (14:33), we enjoy the spectacular ride back down the valley on the <strong>Table Mountain Aerial Cableway</strong> (the rotating cable car!), with <strong>Lion’s Head</strong> silhouetted against the blue sky.",
+      "de": "Nach einem wohlverdienten Familienmittagessen im Gipfelrestaurant (14:33 Uhr) genießen wir die spektakuläre Talfahrt mit der <strong>Table Mountain Aerial Cableway</strong> (der drehbaren Seilbahn!), während sich der <strong>Lion’s Head</strong> vor dem blauen Himmel abzeichnet."
+    },
+    "capitolo 4 pomeriggio di relax starbucks a cavendish square piscina e pizza a camps bay": {
+      "en": "Chapter 4: Relaxing Afternoon — Starbucks at Cavendish Square, Pool, and Pizza in Camps Bay",
+      "de": "Kapitel 4: Entspannter Nachmittag — Starbucks am Cavendish Square, Pool und Pizza in Camps Bay"
+    },
+    "nel pomeriggio dopo la discesa in funivia tappa al centro commerciale cavendish square claremont per una meritatissima pausa caffè da starbucks con l immancabile errore di rito sul bicchiere ricardo con una sola c accanto a kate e poi in gioielleria papino offre una gemma ad ale e a seby ma ale dice no grazie ci voglio pensare travolto da un epica crisi di indecisione mi piace questa mi piace quella non so quale comprare alla fine finiamo per fotografarne tantissime prima di fare un po di spesa per la sera": {
+      "en": "In the afternoon, after the cableway descent, we stop at the <strong>Cavendish Square</strong> mall (Claremont) for a well-earned coffee break at <strong>Starbucks</strong> — complete with the obligatory cup spelling mistake: <em>“Ricardo”</em> with a single C next to <em>“Kate”</em> — and then off to the jewelry store: Papino offers a gemstone to Ale and Seby, but <strong>Ale says “no thanks, I want to think about it!”</strong>, overwhelmed by an epic crisis of indecision (<em>“I like this one, I like that one, I don’t know which to buy!”</em>) — in the end we just take photos of tons of them before doing some grocery shopping for the evening!",
+      "de": "Am Nachmittag, nach der Talfahrt mit der Seilbahn, legen wir im Einkaufszentrum <strong>Cavendish Square</strong> (Claremont) einen wohlverdienten Kaffeestopp bei <strong>Starbucks</strong> ein — natürlich mit dem unvermeidlichen Namensfehler auf dem Becher: <em>„Ricardo“</em> mit nur einem C neben <em>„Kate“</em> — und gehen dann ins Juweliergeschäft: Papino bietet Ale und Seby jeweils einen Edelstein an, doch <strong>Ale sagt „nein danke, ich muss noch darüber nachdenken!“</strong>, überwältigt von einer epischen Entscheidungskrise (<em>„der hier gefällt mir, der da gefällt mir, ich weiß nicht, welchen ich kaufen soll!“</em>) — am Ende fotografieren wir einfach jede Menge davon, bevor wir noch ein paar Einkäufe für den Abend erledigen!"
+    },
+    "poi rientro a camps bay per un tuffo rigenerante in piscina i bimbi hanno ancora energie infinite e una cena casalinga con pizza e vino bianco una giornata davvero leggendaria": {
+      "en": "Then back to <strong>Camps Bay</strong> for a refreshing dip in the pool (the kids still have endless energy!) and a cozy dinner at home with pizza and white wine. A truly legendary day!",
+      "de": "Danach geht es zurück nach <strong>Camps Bay</strong> für einen erfrischenden Sprung in den Pool (die Kinder haben immer noch endlose Energie!) und ein gemütliches Abendessen zu Hause mit Pizza und Weißwein. Ein wirklich legendärer Tag!"
+    }
+  }
+}

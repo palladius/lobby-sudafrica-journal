@@ -282,20 +282,20 @@ cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.
 <div class="diary-index" id="diaryIndexRoot">
 
   <div class="diary-topbar">
-    <p class="diary-intro">
+    <p class="diary-intro" data-i18n-html="diario_intro">
       Il diario del nostro incredibile viaggio in famiglia in Sudafrica 🇿🇦<br>
       <em>Tre settimane tra safari, oceano, vigneti e avventure indimenticabili.</em>
     </p>
     <div class="diary-view-toggle" role="group" aria-label="Modalità visualizzazione">
-      <button type="button" class="diary-view-btn active" id="btnViewCards" onclick="setDiaryView('cards')">🎬 Card Netflix</button>
-      <button type="button" class="diary-view-btn" id="btnViewList" onclick="setDiaryView('list')">📋 Lista</button>
+      <button type="button" class="diary-view-btn active" id="btnViewCards" data-i18n="view_cards" onclick="setDiaryView('cards')">🎬 Card Netflix</button>
+      <button type="button" class="diary-view-btn" id="btnViewList" data-i18n="view_list" onclick="setDiaryView('list')">📋 Lista</button>
     </div>
   </div>
 
   <!-- 1. Pilanesberg (5-10 Feb) -->
   <div class="diary-phase">
     <h2>
-      <span>🦁 Prima Tappa: Pilanesberg National Park</span>
+      <span data-i18n="phase_1">🦁 Prima Tappa: Pilanesberg National Park</span>
       <span class="phase-range">5 – 10 Feb</span>
     </h2>
     <div class="diary-cards-grid">
@@ -309,7 +309,7 @@ cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.
               <span class="diary-card-date-pill">{{ post.date | date: "%d/%m" }}</span>
             </div>
             <div class="diary-card-body">
-              <h3 class="diary-card-title">{{ post.clean-title | default: post.title | strip_html }}</h3>
+              <h3 class="diary-card-title" data-post-clean-title="{{ post.date | date: '%Y-%m-%d' }}">{{ post.clean-title | default: post.title | strip_html }}</h3>
             </div>
           </a>
         {% endif %}
@@ -320,7 +320,7 @@ cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.
   <!-- 2. Johannesburg (11-12 Feb) -->
   <div class="diary-phase">
     <h2>
-      <span>🦒 Seconda Tappa: Johannesburg &amp; Dintorni</span>
+      <span data-i18n="phase_2">🦒 Seconda Tappa: Johannesburg &amp; Dintorni</span>
       <span class="phase-range">11 – 12 Feb</span>
     </h2>
     <div class="diary-cards-grid">
@@ -334,7 +334,7 @@ cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.
               <span class="diary-card-date-pill">{{ post.date | date: "%d/%m" }}</span>
             </div>
             <div class="diary-card-body">
-              <h3 class="diary-card-title">{{ post.clean-title | default: post.title | strip_html }}</h3>
+              <h3 class="diary-card-title" data-post-clean-title="{{ post.date | date: '%Y-%m-%d' }}">{{ post.clean-title | default: post.title | strip_html }}</h3>
             </div>
           </a>
         {% endif %}
@@ -345,7 +345,7 @@ cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.
   <!-- 3. Cape Town, Simon's Beach e dintorni (13-21 Feb) -->
   <div class="diary-phase">
     <h2>
-      <span>🍷 Terza Tappa: Cape Town, Simon's Beach e dintorni</span>
+      <span data-i18n="phase_3">🍷 Terza Tappa: Cape Town, Simon's Beach e dintorni</span>
       <span class="phase-range">13 – 21 Feb</span>
     </h2>
     <div class="diary-cards-grid">
@@ -359,7 +359,7 @@ cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.
               <span class="diary-card-date-pill">{{ post.date | date: "%d/%m" }}</span>
             </div>
             <div class="diary-card-body">
-              <h3 class="diary-card-title">{{ post.clean-title | default: post.title | strip_html }}</h3>
+              <h3 class="diary-card-title" data-post-clean-title="{{ post.date | date: '%Y-%m-%d' }}">{{ post.clean-title | default: post.title | strip_html }}</h3>
             </div>
           </a>
         {% endif %}
@@ -370,7 +370,7 @@ cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.
   <!-- 4. Papino da solo in Franschhoek & Winelands (22-24 Feb) -->
   <div class="diary-phase">
     <h2>
-      <span>🍷 4a Tappa: Papino da solo in Franschhoek &amp; Winelands</span>
+      <span data-i18n="phase_4">🍷 4a Tappa: Papino da solo in Franschhoek &amp; Winelands</span>
       <span class="phase-range">22 – 24 Feb</span>
     </h2>
     <div class="diary-cards-grid">
@@ -384,7 +384,7 @@ cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.
               <span class="diary-card-date-pill">{{ post.date | date: "%d/%m" }}</span>
             </div>
             <div class="diary-card-body">
-              <h3 class="diary-card-title">{{ post.clean-title | default: post.title | strip_html }}</h3>
+              <h3 class="diary-card-title" data-post-clean-title="{{ post.date | date: '%Y-%m-%d' }}">{{ post.clean-title | default: post.title | strip_html }}</h3>
             </div>
           </a>
         {% endif %}
@@ -395,7 +395,7 @@ cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.
   <!-- 5. Ritorno (25 Feb) -->
   <div class="diary-phase">
     <h2>
-      <span>✈️ Ritorno</span>
+      <span data-i18n="phase_5">✈️ Ritorno</span>
       <span class="phase-range">25 Feb</span>
     </h2>
     <div class="diary-cards-grid">
@@ -410,7 +410,7 @@ cover-img: /assets/images/pixar/20260208/2026-02-08-lion-pride-recreation-pixar.
               <span class="diary-card-date-pill">{{ post.date | date: "%d/%m" }}</span>
             </div>
             <div class="diary-card-body">
-              <h3 class="diary-card-title">{{ post.clean-title | default: post.title | strip_html }}</h3>
+              <h3 class="diary-card-title" data-post-clean-title="{{ post.date | date: '%Y-%m-%d' }}">{{ post.clean-title | default: post.title | strip_html }}</h3>
             </div>
           </a>
         {% endif %}

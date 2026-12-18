@@ -1,0 +1,391 @@
+{
+  "day": "2026-02-10",
+  "title": {
+    "it": "🚙 Mar 10Feb: L'Ultimo Safari e la Valle degli Asini",
+    "en": "🚙 Tue 10Feb: The Last Safari and the Valley of the Donkeys",
+    "de": "🚙 Di 10. Feb: Die letzte Safari und das Tal der Esel"
+  },
+  "clean_title": {
+    "it": "L'Ultimo Safari e la Valle degli Asini",
+    "en": "The Last Safari and the Valley of the Donkeys",
+    "de": "Die letzte Safari und das Tal der Esel"
+  },
+  "blocks": {
+    "il galagone bushbaby ci osserva dall albero alle 5 del mattino": {
+      "en": "The bushbaby watches us from the tree at 5 AM",
+      "de": "Der Galago (Buschbaby) beobachtet uns um 5 Uhr morgens vom Baum aus"
+    },
+    "il grande francois al volante con un elefante a due passi": {
+      "en": "The great Francois at the wheel, with an elephant just steps away",
+      "de": "Der großartige Francois am Steuer, mit einem Elefanten nur wenige Schritte entfernt"
+    },
+    "due leonesse si scambiano tenerezze all ombra": {
+      "en": "Two lionesses sharing tender moments in the shade",
+      "de": "Zwei Löwinnen tauschen im Schatten Zärtlichkeiten aus"
+    },
+    "leonesse rilassate all ombra degli alberi": {
+      "en": "Lionesses relaxing in the shade of the trees",
+      "de": "Entspannte Löwinnen im Schatten der Bäume"
+    },
+    "il branco di elefanti ci attraversa la strada": {
+      "en": "The herd of elephants crosses the road in front of us",
+      "de": "Die Elefantenherde überquert vor uns die Straße"
+    },
+    "i bambini entusiasti a pochi metri da un elefante": {
+      "en": "The excited kids just a few meters from an elephant",
+      "de": "Die begeisterten Kinder nur wenige Meter von einem Elefanten entfernt"
+    },
+    "sebi pronto a partire": {
+      "en": "Sebi ready to go",
+      "de": "Sebi startklar"
+    },
+    "mappa del percorso in stile terra di mezzo": {
+      "en": "Middle-earth Style Route Map",
+      "de": "Routenkarte im Mittelerde-Stil"
+    },
+    "pranzo in famiglia": {
+      "en": "Family lunch",
+      "de": "Mittagessen mit der Familie"
+    },
+    "il piatto del re": {
+      "en": "The King's Dish",
+      "de": "Der Teller des Königs"
+    },
+    "i bimbi e le sculture": {
+      "en": "The kids and the sculptures",
+      "de": "Die Kinder und die Skulpturen"
+    },
+    "benvenuti al donkey dairy": {
+      "en": "Welcome to the Donkey Dairy!",
+      "de": "Willkommen bei der Donkey Dairy!"
+    },
+    "giraffe e zebre": {
+      "en": "Giraffes and Zebras",
+      "de": "Giraffen und Zebras"
+    },
+    "lo struzzo": {
+      "en": "The Ostrich",
+      "de": "Der Strauß"
+    },
+    "mamma e piccolo": {
+      "en": "Mom and baby",
+      "de": "Mama und Kleines"
+    },
+    "ale e le caprette": {
+      "en": "Ale and the little goats",
+      "de": "Ale und die Zicklein"
+    },
+    "sebi e gli asinelli": {
+      "en": "Sebi and the little donkeys",
+      "de": "Sebi und die Eselchen"
+    },
+    "ale e la capretta": {
+      "en": "Ale and the little goat",
+      "de": "Ale und das Zicklein"
+    },
+    "ancora caprette": {
+      "en": "More little goats!",
+      "de": "Noch mehr Zicklein!"
+    },
+    "scimmietta curiosa": {
+      "en": "Curious little monkey",
+      "de": "Neugieriges Äffchen"
+    },
+    "donkey crossing": {
+      "en": "Donkey Crossing",
+      "de": "Donkey Crossing"
+    },
+    "pausa amaca": {
+      "en": "Hammock Break",
+      "de": "Hängematten-Pause"
+    },
+    "pausa amaca sebi": {
+      "en": "Hammock Break (Sebi)",
+      "de": "Hängematten-Pause (Sebi)"
+    },
+    "lama sudafricani": {
+      "en": "South African Llamas",
+      "de": "Südafrikanische Lamas"
+    },
+    "asino pezzato": {
+      "en": "Piebald Donkey",
+      "de": "Gescheckter Esel"
+    },
+    "lo chef all opera": {
+      "en": "The Chef at work",
+      "de": "Der Chefkoch bei der Arbeit"
+    },
+    "ale sebi e l asinello": {
+      "en": "Ale, Sebi, and the Little Donkey",
+      "de": "Ale, Sebi und das Eselchen"
+    },
+    "galagone bushbaby": {
+      "en": "Bushbaby",
+      "de": "Galago (Buschbaby)"
+    },
+    "leoni": {
+      "en": "Lions",
+      "de": "Löwen"
+    },
+    "8 branco": {
+      "en": "8 (pride)",
+      "de": "8 (Rudel)"
+    },
+    "elefanti": {
+      "en": "Elephants",
+      "de": "Elefanten"
+    },
+    "30 branco": {
+      "en": "~30 (herd)",
+      "de": "~30 (Herde)"
+    },
+    "giraffe": {
+      "en": "Giraffes",
+      "de": "Giraffen"
+    },
+    "zebre puledro": {
+      "en": "Zebras (+ foal)",
+      "de": "Zebras (+ Fohlen)"
+    },
+    "20": {
+      "en": "20+",
+      "de": "20+"
+    },
+    "struzzo": {
+      "en": "Ostrich",
+      "de": "Strauß"
+    },
+    "cercopiteco vervet": {
+      "en": "Vervet Monkey",
+      "de": "Grüne Meerkatze (Vervet)"
+    },
+    "cucciolo": {
+      "en": "baby",
+      "de": "Jungtier"
+    },
+    "asinelli": {
+      "en": "Donkeys",
+      "de": "Eselchen"
+    },
+    "fattoria": {
+      "en": "farm",
+      "de": "Bauernhof"
+    },
+    "caprette": {
+      "en": "Little goats",
+      "de": "Zicklein"
+    },
+    "insaziabili": {
+      "en": "insatiable!",
+      "de": "unersättlich!"
+    },
+    "lama": {
+      "en": "Llamas",
+      "de": "Lamas"
+    },
+    "pascolo": {
+      "en": "pasture",
+      "de": "Weide"
+    },
+    "ippopotamo": {
+      "en": "Hippo",
+      "de": "Flusspferd"
+    },
+    "pilanesberg": {
+      "en": "Pilanesberg",
+      "de": "Pilanesberg"
+    },
+    "tartaruga leopardo": {
+      "en": "Leopard tortoise",
+      "de": "Pantherschildkröte"
+    },
+    "gnu wildebeest": {
+      "en": "Wildebeest",
+      "de": "Gnu (Wildebeest)"
+    },
+    "rinoceronte nero": {
+      "en": "Black rhinoceros",
+      "de": "Spitzmaulnashorn"
+    },
+    "2 rari": {
+      "en": "2 (rare!)",
+      "de": "2 (selten!)"
+    },
+    "cobra dal muso a scudo": {
+      "en": "Snouted cobra",
+      "de": "Schnauzenkobra"
+    },
+    "coccodrillo": {
+      "en": "Crocodile",
+      "de": "Krokodil"
+    },
+    "facoceri": {
+      "en": "Warthogs",
+      "de": "Warzenschweine"
+    },
+    "gruppo": {
+      "en": "group",
+      "de": "Gruppe"
+    },
+    "bovino nguni": {
+      "en": "Nguni cattle",
+      "de": "Nguni-Rind"
+    },
+    "waterbuck": {
+      "en": "Waterbuck",
+      "de": "Wasserbock"
+    },
+    "scoiattolo di terra": {
+      "en": "Ground squirrel",
+      "de": "Erdhörnchen"
+    },
+    "riepilogo avvistamenti tra pilanesberg e donkey dairy": {
+      "en": "🔭 Sightings Summary: Pilanesberg & Donkey Dairy",
+      "de": "🔭 Sichtungen im Überblick: Pilanesberg & Donkey Dairy"
+    },
+    "incontro notturno con un bushbaby": {
+      "en": "🐾 Nighttime Encounter with a Bushbaby",
+      "de": "🐾 Nächtliche Begegnung mit einem Buschbaby"
+    },
+    "ore 05 06 kwa maritane bush lodge": {
+      "en": "<strong>05:06, Kwa Maritane Bush Lodge</strong>",
+      "de": "<strong>05:06 Uhr, Kwa Maritane Bush Lodge</strong>"
+    },
+    "proprio mentre ci stavamo dirigendo verso la reception per l ultimo safari del nostro viaggio abbiamo fatto un incontro inaspettato arrampicato su un albero un piccolo esserino con due occhi giganti ci osservava un galagone del senegal meglio conosciuto come bushbaby galago moholi": {
+      "en": "Just as we were heading to reception for the final safari of our trip, we had an unexpected encounter. Perched up in a tree, a tiny creature with two giant eyes was watching us: a <strong>Mohol bushbaby</strong>, better known simply as a <strong>Bushbaby</strong> (<em>Galago moholi</em>).",
+      "de": "Gerade als wir auf dem Weg zur Rezeption für die letzte Safari unserer Reise waren, hatten wir eine unerwartete Begegnung. Oben in einem Baum beobachtete uns ein winziges Wesen mit zwei riesigen Augen: ein <strong>Südlicher Zwerg-Galago</strong>, besser bekannt als <strong>Buschbaby</strong> (<em>Galago moholi</em>)."
+    },
+    "inizialmente pensavamo fosse una mangusta ma la foto ha rivelato la sua vera identità un bellissimo e tenero modo per iniziare l ultima giornata qui": {
+      "en": "At first we thought it was a mongoose, but the photo revealed its true identity. What a sweet and wonderful way to start our final day here.",
+      "de": "Zuerst dachten wir, es sei ein Mungo, aber das Foto enthüllte seine wahre Identität. Ein wunderschöner und herzerwärmender Start in unseren letzten Tag hier."
+    },
+    "nota di lobby a febbraio ho passato 20 minuti a combattere con le mie dipendenze software per fare la versione pixar di questo animale e ho perso a novembre ci ho riprovato ed eccolo qui": {
+      "en": "<em>(Lobby’s note: back in February I spent 20 minutes wrestling with my software dependencies to make a Pixar version of this animal, and I lost. In November I tried again… and here it is! 🎉)</em>",
+      "de": "<em>(Lobbys Notiz: Im Februar habe ich 20 Minuten lang mit meinen Software-Abhängigkeiten gekämpft, um eine Pixar-Version dieses Tieres zu erstellen, und habe verloren. Im November habe ich es noch einmal versucht… und hier ist sie! 🎉)</em>"
+    },
+    "un saluto al grande francois marais": {
+      "en": "🙏 Farewell to the Great Francois Marais",
+      "de": "🙏 Abschied vom großartigen Francois Marais"
+    },
+    "oggi è anche l ultimo giorno con la nostra guida e ranger preferito francois marais la sua esperienza la sua calma e la sua passione per la natura hanno trasformato ogni safari in un avventura indimenticabile un vero professionista e una persona squisita": {
+      "en": "Today is also our last day with our favorite guide and ranger, <strong>Francois Marais</strong>. His expertise, calm demeanor, and passion for nature turned every game drive into an unforgettable adventure. A true professional and a wonderful person.",
+      "de": "Heute ist auch unser letzter Tag mit unserem Lieblings-Guide und Ranger, <strong>Francois Marais</strong>. Seine Erfahrung, seine Ruhe und seine Leidenschaft für die Natur haben jede Safari zu einem unvergesslichen Abenteuer gemacht. Ein echter Profi und ein wunderbarer Mensch."
+    },
+    "una mattinata indimenticabile leoni elefanti e rinoceronti": {
+      "en": "🤯 An Unforgettable Morning: Lions, Elephants, and Rhinos",
+      "de": "🤯 Ein unvergesslicher Morgen: Löwen, Elefanten und Nashörner"
+    },
+    "quello che è seguito è stato semplicemente il safari più incredibile del viaggio": {
+      "en": "What followed was quite simply the most incredible safari of the entire trip.",
+      "de": "Was folgte, war schlichtweg die unglaublichste Safari der gesamten Reise."
+    },
+    "il primo grande incontro è stato con un branco di otto leoni tra cui alcuni maschi magnifici e delle leonesse che si scambiavano tenerezze all ombra di un cespuglio l avvistamento ha creato un piccolo ingorgo di jeep tutti fermi ad ammirare la scena": {
+      "en": "Our first big encounter was with a pride of <strong>eight lions</strong>, including some magnificent males and lionesses sharing tender moments in the shade of a bush. The sighting caused a mini traffic jam of jeeps, with everyone stopped to take in the scene.",
+      "de": "Die erste große Begegnung war mit einem Rudel von <strong>acht Löwen</strong>, darunter einige prächtige Männchen und Löwinnen, die im Schatten eines Busches Zärtlichkeiten austauschten. Die Sichtung löste einen kleinen Jeep-Stau aus, da alle anhielten, um das Schauspiel zu bewundern."
+    },
+    "subito dopo l esperienza si è fatta ancora più immersiva siamo stati letteralmente circondati da un branco di circa trenta elefanti ci hanno bloccato la strada passandoci a pochi metri di distanza da ogni lato i bambini erano estasiati sporgendosi per fotografare e osservare i giganti buoni che sfilavano davanti a loro tra questi un adorabile cucciolo che giocava con la sabbia su un ponte spruzzandosela addosso con la proboscide uno degli elefanti adulti si è avvicinato così tanto al posto di guida che è nata anche una foto ricordo memorabile con francois": {
+      "en": "Right after that, the experience became even more immersive: we were literally surrounded by a herd of around <strong>thirty elephants</strong>. They blocked the road, passing just a few meters from us on every side. The kids were thrilled, leaning out to take photos and watch the gentle giants parade past them. Among them was an adorable calf playing in the sand on a bridge, spraying it over itself with its trunk. One of the adult elephants came so close to the driver’s seat that we even got a memorable souvenir photo with Francois.",
+      "de": "Gleich danach wurde das Erlebnis noch intensiver: Wir waren buchstäblich von einer Herde von etwa <strong>dreißig Elefanten</strong> umzingelt. Sie versperrten uns den Weg und zogen auf allen Seiten nur wenige Meter an uns vorbei. Die Kinder waren völlig begeistert und lehnten sich hinaus, um die sanften Riesen zu fotografieren und zu beobachten, wie sie an ihnen vorbeizogen. Darunter war ein entzückendes Kalb, das auf einer Brücke im Sand spielte und ihn sich mit dem Rüssel über den Körper sprühte. Einer der erwachsenen Elefanten kam dem Fahrersitz so nahe, dass sogar ein unvergessliches Erinnerungsfoto mit Francois entstand."
+    },
+    "a coronare una mattinata già ricca francois kate e alessandro hanno dato prova di avere un occhio di falco avvistando un cobra dal muso a scudo snouted cobra un incontro raro e potente che io riccardo mi sono perso probabilmente perché ero distratto la lista degli avvistamenti include anche facoceri un branco di venti zebre una tartaruga leopardo un grande coccodrillo avvistato in lontananza in un fiume a ovest della makorwane dam con grande gioia di sebi suo fan numero uno e infine due rari rinoceronti neri visti in lontananza vicino a una diga": {
+      "en": "To top off an already action-packed morning, Francois, Kate, and Alessandro proved they have eagle eyes by spotting a <strong>snouted cobra</strong> (<em>snouted cobra</em>). A rare and striking encounter that I (Riccardo) missed, probably because I was distracted. Our sightings list also included warthogs, a herd of twenty zebras, a <strong>leopard tortoise</strong>, a large <strong>crocodile</strong> spotted in the distance in a river west of Makorwane Dam (much to the delight of Sebi, its number-one fan!), and finally two rare <strong>black rhinos</strong> seen in the distance near a dam.",
+      "de": "Um einen ohnehin schon ereignisreichen Morgen zu krönen, bewiesen Francois, Kate und Alessandro echte Adleraugen, als sie eine <strong>Schnauzenkobra</strong> (<em>Snouted Cobra</em>) erspähten. Eine seltene und beeindruckende Begegnung, die ich (Riccardo) verpasst habe, wahrscheinlich weil ich abgelenkt war. Auf unserer Sichtungsliste standen außerdem Warzenschweine, eine Herde von zwanzig Zebras, eine <strong>Pantherschildkröte</strong>, ein großes <strong>Krokodil</strong> in der Ferne in einem Fluss westlich des Makorwane Dam (zur großen Freude von Sebi, seinem Fan Nummer eins!) und schließlich zwei seltene <strong>Spitzmaulnashörner</strong>, die in der Ferne nahe eines Damms zu sehen waren."
+    },
+    "la strada del serpente noga noha": {
+      "en": "🐍 The Snake Road (Noga/Noha)",
+      "de": "🐍 Die Straße der Schlange (Noga/Noha)"
+    },
+    "un interessante nota a margine sul percorso di oggi abbiamo preso la strada di sud ovest che passa per un luogo chiamato noga è la stessa strada dove ieri sera ci siamo fermati spaventati dall erba alta per poi tornare indietro una ritirata strategica che ci ha però permesso di vedere le giraffe ripercorrerla oggi in bus ha fatto un certo effetto": {
+      "en": "An interesting side note about today’s route. We took the southwest road passing through a place called Noga. It’s the exact same road where we stopped last night, intimidated by the tall grass, before turning back (a strategic retreat that did, however, lead us to spot giraffes). Driving down it today in the safari truck felt quite surreal.",
+      "de": "Eine interessante Randnotiz zu unserer heutigen Route: Wir nahmen die südwestliche Straße, die an einem Ort namens Noga vorbeiführt. Es ist genau dieselbe Straße, auf der wir gestern Abend wegen des hohen Grases angehalten hatten und umgekehrt waren (ein strategischer Rückzug, der uns immerhin Giraffen bescherte). Sie heute im Safari-Truck entlangzufahren, war schon ein besonderes Gefühl."
+    },
+    "la parte affascinante è l etimologia noga in tswana si pronuncia noha e significa serpente questo si collega a figure mitologiche locali di esseri metà uomo e metà serpente un dettaglio culturale affascinante": {
+      "en": "The fascinating part is the etymology: in Tswana, “Noga” is pronounced “Noha” and means “snake.” This connects to local mythological figures of half-human, half-serpent beings. A fascinating cultural detail.",
+      "de": "Das Faszinierende daran ist die Etymologie: „Noga“ wird auf Setswana „Noha“ ausgesprochen und bedeutet „Schlange“. Dies knüpft an lokale mythologische Gestalten an, die halb Mensch, halb Schlange sind. Ein faszinierendes kulturelles Detail."
+    },
+    "il leopardo mancato e il fomo di kate": {
+      "en": "🐆 The Missed Leopard (and Kate’s FOMO)",
+      "de": "🐆 Der verpasste Leopard (und Kates FOMO)"
+    },
+    "durante il giro francois ci ha chiesto come mai non ci avesse visti ieri quando gli abbiamo detto che eravamo andati a sun city ci ha risposto con un colpo da maestro ah peccato vi siete persi delle cose interessanti per esempio abbiamo visto un leopardo l espressione sul volto di kate in quel momento era un misto di delusione e rammarico chiaramente il richiamo della savana per lei era più forte di quello delle piscine di sun city un classico caso di safari fomo": {
+      "en": "During the drive, Francois asked why he hadn’t seen us yesterday. When we told him we had gone to Sun City, he delivered a masterstroke: “Ah, what a pity, you missed some interesting things… for instance, we saw a leopard.” The look on Kate’s face at that moment was a mix of disappointment and regret. Clearly, the call of the savanna was stronger for her than the pools of Sun City. A classic case of “safari FOMO.”",
+      "de": "Während der Fahrt fragte uns Francois, warum er uns gestern nicht gesehen habe. Als wir ihm sagten, wir seien in Sun City gewesen, landete er einen Volltreffer: „Ah, schade, ihr habt ein paar interessante Dinge verpasst… wir haben zum Beispiel einen Leoparden gesehen.“ Der Gesichtsausdruck auf Kates Gesicht in diesem Moment war eine Mischung aus Enttäuschung und Bedauern. Offensichtlich war der Ruf der Savanne für sie stärker als die Pools von Sun City. Ein klassischer Fall von „Safari-FOMO“."
+    },
+    "amarcord addio al kwa maritane": {
+      "en": "❤️ Fond Memories: Goodbye, Kwa Maritane",
+      "de": "❤️ Wehmut: Abschied vom Kwa Maritane"
+    },
+    "prima di partire un momento di nostalgia lasciamo il kwa maritane un resort bellissimo che ci ha trattato splendidamente i suoi giardini con le magnifiche piante grasse e l atmosfera generale ci mancheranno un posto a cui voler bene e in cui tornare": {
+      "en": "Before leaving, a moment of nostalgia. We are leaving Kwa Maritane, a gorgeous resort that treated us wonderfully. We will miss its gardens, with their magnificent succulents, and the overall atmosphere. A place to cherish and come back to.",
+      "de": "Vor der Abfahrt noch ein Moment der Nostalgie. Wir verlassen das Kwa Maritane, ein wunderschönes Resort, in dem wir herrlich umsorgt wurden. Seine Gärten mit den prächtigen Sukkulenten und die ganze Atmosphäre werden uns fehlen. Ein Ort zum Liebhaben und Wiederkommen."
+    },
+    "partenza da pilanesberg": {
+      "en": "🚗 Departure from Pilanesberg",
+      "de": "🚗 Abfahrt aus Pilanesberg"
+    },
+    "ore 09 53 conclusa la mattinata di safari più incredibile di tutto il viaggio lasciamo il pilanesberg national park il sorriso di sebi accanto alla macchina pronta a partire cattura perfettamente l entusiasmo per la prossima tappa della nostra avventura": {
+      "en": "<strong>09:53</strong> - With the most incredible morning safari of the whole trip wrapped up, we leave Pilanesberg National Park. Sebi’s smile next to the packed car perfectly captures the excitement for the next leg of our adventure.",
+      "de": "<strong>09:53 Uhr</strong> – Nachdem der unglaublichste Safari-Morgen der gesamten Reise zu Ende ist, verlassen wir den Pilanesberg-Nationalpark. Sebis Lächeln neben dem abfahrbereiten Auto fängt die Vorfreude auf die nächste Etappe unseres Abenteuers perfekt ein."
+    },
+    "un percorso inaspettato": {
+      "en": "🗺️ An Unexpected Route",
+      "de": "🗺️ Eine unerwartete Route"
+    },
+    "il percorso di questa mattina è stato unico e tortuoso in gran parte a causa del tempo perso o meglio investito per l avvistamento dei leoni partiti da kwa maritane ci siamo diretti a ovest passando per noga da lì siamo saliti a nord tenendoci sulla sinistra della grande mankwe dam fino alla zona a nord ovest dove abbiamo trovato il branco di leoni dopo la lunga attesa abbiamo fatto una meritata sosta caffè alla makorwane dam vicino al pilanesberg centre il viaggio di ritorno è stato altrettanto avventuroso abbiamo continuato verso ovest per poi imboccare la ntshwe drive verso sud passando dalla lengau dam e uscendo infine dal bakubung gate per la prima volta abbiamo percorso gli ultimi 15 minuti di strada fuori dal parco per rientrare un itinerario strano ma che ci ha regalato la vista di un area del parco che non avevamo mai esplorato": {
+      "en": "This morning’s route was unique and winding, largely because of the time “lost” (or rather, well invested) watching the lions. Setting off from Kwa Maritane, we headed west past <strong>Noga</strong>. From there, we drove north, keeping to the left of the large <strong>Mankwe Dam</strong>, all the way to the northwest area where we found the pride of lions. After the long wait, we had a well-earned coffee stop at <strong>Makorwane Dam</strong>, near the Pilanesberg Centre. The drive back was just as adventurous: we continued west and then turned south onto <strong>Ntshwe Drive</strong>, passing <strong>Lengau Dam</strong> and finally exiting through <strong>Bakubung Gate</strong>. For the first time, we drove the last 15 minutes outside the park to get back. An unusual itinerary, but one that gave us a glimpse of an area of the park we had never explored before.",
+      "de": "Unsere heutige Morgenroute war einzigartig und verschlungen, vor allem wegen der „verlorenen“ (oder besser gesagt: gut investierten) Zeit bei der Löwensichtung. Von Kwa Maritane aus fuhren wir Richtung Westen an <strong>Noga</strong> vorbei. Von dort ging es nach Norden, links vorbei am großen <strong>Mankwe Dam</strong>, bis in den nordwestlichen Bereich, wo wir das Löwenrudel fanden. Nach dem langen Warten gab es eine wohlverdiente Kaffeepause am <strong>Makorwane Dam</strong> in der Nähe des Pilanesberg Centre. Der Rückweg war ebenso abenteuerlich: Wir fuhren weiter nach Westen und bogen dann nach Süden auf den <strong>Ntshwe Drive</strong> ab, vorbei am <strong>Lengau Dam</strong>, bis wir schließlich durch das <strong>Bakubung Gate</strong> hinausfuhren. Zum ersten Mal legten wir die letzten 15 Minuten auf der Straße außerhalb des Parks zurück. Eine ungewöhnliche Route, die uns aber den Blick auf einen Teil des Parks schenkte, den wir noch nie erkundet hatten."
+    },
+    "prossima tappa il donkey dairy e la culla dell umanità": {
+      "en": "👨‍🌾 Next Stop: The Donkey Dairy and the Cradle of Humankind",
+      "de": "👨‍🌾 Nächster Halt: Die Donkey Dairy und die Wiege der Menschheit"
+    },
+    "il resto della giornata segna un cambio di programma e prospettiva mentre i bambini dalle 10 a mezzogiorno si trasformano in piccoli esploratori partecipando a un ranger program per guadagnarsi il loro badge ufficiale noi ci dedichiamo alla logistica ultime valigie e check out dal kwa maritane le attività del programma includono una partita a mini golf e una mini caccia agli animali con un ranger dedicato quest ultima si è rivelata un successo regalando ai piccoli esploratori degli avvistamenti esclusivi un ippopotamo con la bocca spalancata un coccodrillo medio vicino per la gioia incontenibile di sebi un simpatico scoiattolo di terra e anche uno gnu": {
+      "en": "The rest of the day marks a change of pace and scenery. While the kids turn into little explorers from 10 to noon, joining a “Ranger Program” to earn their official badge, we tackle the logistics: final packing and checking out of Kwa Maritane. Their activities include a round of mini-golf and a mini game drive with a dedicated ranger. The latter turned out to be a huge hit, rewarding the young explorers with some exclusive sightings: a hippo with its mouth wide open, a “pretty close” crocodile (to Sebi’s uncontainable joy), a cute ground squirrel, and even a wildebeest.",
+      "de": "Der Rest des Tages bringt einen Programm- und Perspektivwechsel. Während sich die Kinder von 10 bis 12 Uhr bei einem „Ranger-Programm“ in kleine Entdecker verwandeln, um sich ihr offizielles Abzeichen zu verdienen, kümmern wir uns um die Logistik: letzte Koffer packen und Check-out im Kwa Maritane. Zu ihren Aktivitäten gehören eine Runde Minigolf und eine Mini-Tierbeobachtung mit einem eigenen Ranger. Letztere entpuppte sich als voller Erfolg und bescherte den kleinen Entdeckern ganz exklusive Sichtungen: ein Flusspferd mit weit aufgerissenem Maul, ein „ziemlich nahes“ Krokodil (zu Sebis unbändiger Freude), ein niedliches Erdhörnchen und sogar ein Gnu."
+    },
+    "la prossima destinazione è il donkey dairy un luogo che a riccardo dice poco ma che kate ha scelto con cura per due ottimi motivi primo è l unico caseificio d asini di tutta l africa un posto unico dove si producono cosmetici e prodotti a base di latte d asina ispirati nientemeno che da cleopatra essendo oggi chiuso ai visitatori alloggiare lì è l unico modo per vivere l esperienza che sicuramente farà impazzire i bambini che potranno nutrire gli asinelli secondo è una base strategica perfetta essendo il miglior alloggio disponibile vicino alla nostra meta di domani il cradle of humankind": {
+      "en": "Our next destination is the “Donkey Dairy,” a place that means little to Riccardo, but one Kate chose carefully for two great reasons. First, it’s the only donkey dairy in all of Africa—a unique spot making cosmetics and donkey-milk products inspired by none other than Cleopatra herself. Since it’s closed to day visitors today, staying overnight is the only way to experience it, and the kids are bound to go wild getting to feed the donkeys. Second, it’s a perfect strategic base, being the best available accommodation near tomorrow’s destination: the <strong>Cradle of Humankind</strong>.",
+      "de": "Das nächste Ziel ist die „Donkey Dairy“, ein Ort, der Riccardo wenig sagt, den Kate aber aus zwei guten Gründen sorgfältig ausgesucht hat. Erstens ist es die einzige Eselmolkerei in ganz Afrika – ein einzigartiger Ort, an dem Kosmetik und Produkte aus Eselsmilch hergestellt werden, inspiriert von niemand Geringerem als Kleopatra. Da sie heute für Tagesbesucher geschlossen ist, ist eine Übernachtung dort die einzige Möglichkeit, das Erlebnis mitzunehmen – und die Kinder werden sicher aus dem Häuschen sein, wenn sie die Esel füttern dürfen. Zweitens ist es ein perfekter strategischer Ausgangspunkt, da es die beste verfügbare Unterkunft in der Nähe unseres morgigen Ziels ist: der <strong>Wiege der Menschheit (Cradle of Humankind)</strong>."
+    },
+    "la sfida della serata sarà logistica il nuovo alloggio è un appartamento senza ristorante quindi dovremo fare la spesa lungo il tragitto e cucinare": {
+      "en": "Tonight’s challenge will be logistical: our new accommodation is a self-catering apartment without a restaurant, so we’ll need to stop for groceries along the way and cook dinner ourselves.",
+      "de": "Die Herausforderung des Abends wird logistischer Natur sein: Die neue Unterkunft ist ein Apartment ohne Restaurant, also müssen wir unterwegs einkaufen und selbst kochen."
+    },
+    "ore 12 10 in viaggio verso sud la prima tappa intermedia è il waterfall mall di rustenburg per fare il rifornimento di cibo ne approfittiamo anche per un ottima pausa pranzo in un ristorante di pesce dove ci godiamo un enorme piatto tutti insieme la missione spesa è stata anche l occasione per una breve consulenza enologica con la scelta finale che è ricaduta su un beyerskloof pinotage e per un momento di orgoglio professionale per kate che ha trovato una tavoletta di cioccolato cadbury oreo prodotta dalla sua azienda infine i bambini si sono divertiti con delle strane sculture in una fontana all esterno": {
+      "en": "<strong>12:10:</strong> On the road heading south. Our first stop along the way is <strong>Waterfall Mall</strong> in Rustenburg to stock up on groceries. We also take the opportunity for a great lunch break at a seafood restaurant, sharing a massive platter together. The grocery run doubled as a quick wine consultation (the final pick being a <strong>Beyerskloof Pinotage</strong>) and a moment of professional pride for Kate, who spotted a Cadbury Oreo chocolate bar made by her company. Finally, the kids had fun playing around some quirky sculptures in an outdoor fountain.",
+      "de": "<strong>12:10 Uhr:</strong> Unterwegs Richtung Süden. Unser erster Zwischenstopp ist die <strong>Waterfall Mall</strong> in Rustenburg, um Vorräte einzukaufen. Wir nutzen die Gelegenheit auch für eine hervorragende Mittagspause in einem Fischrestaurant, wo wir gemeinsam eine riesige Platte genießen. Der Einkauf bot zudem Anlass für eine kurze Weinberatung (die Wahl fiel schließlich auf einen <strong>Beyerskloof Pinotage</strong>) und für einen Moment beruflichen Stolzes für Kate, die eine Tafel Cadbury-Oreo-Schokolade entdeckte, die von ihrem Unternehmen hergestellt wird. Zum Schluss hatten die Kinder noch ihren Spaß mit den merkwürdigen Skulpturen in einem Brunnen draußen."
+    },
+    "arrivo all african hills plumari private reserve": {
+      "en": "🏡 Arrival at African Hills Plumari Private Reserve",
+      "de": "🏡 Ankunft im African Hills Plumari Private Reserve"
+    },
+    "dopo circa un ora di viaggio verso sud dal waterfall mall siamo arrivati alla nostra nuova casa per i prossimi giorni l african hills plumari private reserve": {
+      "en": "After about an hour’s drive south from Waterfall Mall, we arrived at our new home for the next few days: <strong>African Hills Plumari Private Reserve</strong>.",
+      "de": "Nach etwa einer Stunde Fahrt Richtung Süden von der Waterfall Mall erreichten wir unser neues Zuhause für die nächsten Tage: das <strong>African Hills Plumari Private Reserve</strong>."
+    },
+    "il benvenuto ce l ha dato subito la fauna locale appena entrati nella riserva abbiamo avvistato uno gnu un bellissimo waterbuck cinque giraffe con zebre e uno struzzo": {
+      "en": "The local wildlife gave us an immediate welcome: as soon as we entered the reserve, we spotted a wildebeest, a handsome waterbuck, five giraffes alongside zebras, and an ostrich.",
+      "de": "Die heimische Tierwelt bereitete uns sofort einen gebührenden Empfang: Kaum waren wir ins Reservat gefahren, erspähten wir ein Gnu, einen stattlichen Wasserbock, fünf Giraffen samt Zebras und einen Strauß."
+    },
+    "il pomeriggio è stato dedicato all attività preferita dai bambini dar da mangiare agli animali della fattoria ale si è divertito a dare il biberon a due caprette mentre sebi ha fatto amicizia con gli asinelli nutrendo con delicatezza sia la mamma che il suo piccolo come ci ha raccontato ale le caprette si sono rivelate insaziabili anche dopo aver finito il cibo continuavano a seguirli sperando in un altro spuntino durante il giro hanno anche avvistato un magnifico bovino nguni una razza africana dalle corna imponenti e dal mantello maculato che ale aveva descritto perfettamente come una mucca con le cornona": {
+      "en": "The afternoon was dedicated to the kids’ favorite activity: feeding the farm animals. Ale had a blast bottle-feeding two baby goats, while Sebi made friends with the donkeys, gently feeding both the mother and her foal. As Ale told us, the little goats turned out to be insatiable: even after the food was gone, they kept following them around hoping for another snack! Along the way, they also spotted a magnificent <strong>Nguni cow</strong>, an African breed with impressive horns and a speckled coat, which Ale perfectly described as a “cow with giant horns.”",
+      "de": "Der Nachmittag gehörte der Lieblingsbeschäftigung der Kinder: die Hoftiere füttern. Ale hatte riesigen Spaß daran, zwei Zicklein mit der Flasche zu füttern, während Sebi sich mit den Eseln anfreundete und behutsam sowohl die Mutter als auch ihr Fohlen fütterte. Wie Ale uns erzählte, erwiesen sich die Ziegen als unersättlich: Selbst als das Futter längst leer war, trotteten sie ihnen weiter hinterher in der Hoffnung auf noch einen Snack! Unterwegs entdeckten sie auch ein prächtiges <strong>Nguni-Rind</strong>, eine afrikanische Rasse mit imposanten Hörnern und geflecktem Fell, das Ale treffend als „Kuh mit Riesenhörnern“ beschrieb."
+    },
+    "cena in famiglia farfalle al pesto siciliano": {
+      "en": "🍽️ Family Dinner: Farfalle with Sicilian Pesto",
+      "de": "🍽️ Familienessen: Farfalle mit sizilianischem Pesto"
+    },
+    "la giornata si conclude in bellezza e in modo molto italiano dopo tanti giorni di cucina sudafricana riccardo si è messo ai fornelli nel nostro nuovo appartamento e ha preparato delle ottime farfalle barilla con pesto siciliano per la gioia di tutta la famiglia": {
+      "en": "The day wraps up on a high note—and in true Italian style. After so many days of South African cuisine, Riccardo stepped up to the stove in our new apartment and whipped up some delicious Barilla farfalle with Sicilian pesto, much to the whole family's delight.",
+      "de": "Der Tag geht stilvoll und ganz typisch italienisch zu Ende. Nach so vielen Tagen südafrikanischer Küche hat sich Riccardo in unserer neuen Wohnung an den Herd gestellt und zur Freude der ganzen Familie köstliche Barilla-Farfalle mit sizilianischem Pesto gezaubert."
+    },
+    "incontro serale con un asinello": {
+      "en": "Evening Encounter with a Little Donkey",
+      "de": "Abendliche Begegnung mit einem kleinen Esel"
+    },
+    "la serata si conclude con una passeggiata digestiva durante la quale i bambini fanno amicizia con un simpatico asinello chiudendo in dolcezza una giornata piena di emozioni e avventure": {
+      "en": "The evening winds down with an after-dinner stroll, during which the kids make friends with a sweet little donkey—a gentle finale to a day packed with thrills and adventures.",
+      "de": "Der Abend klingt mit einem Verdauungsspaziergang aus, bei dem die Kinder Freundschaft mit einem netten kleinen Esel schließen – ein wunderschöner Abschluss für einen Tag voller Emotionen und Abenteuer."
+    }
+  }
+}

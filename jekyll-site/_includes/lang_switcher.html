@@ -1,0 +1,406 @@
+<!-- 🌍 Top-Right IT / EN / DE Language Switcher (Default: Italiano) -->
+<div class="site-lang-switcher" id="siteLangSwitcher" role="group" aria-label="Lingua / Language / Sprache">
+  <button type="button" class="site-lang-btn active" data-lang="it" onclick="window.setSiteLang('it')" title="Italiano (Default)">🇮🇹 IT</button>
+  <button type="button" class="site-lang-btn" data-lang="en" onclick="window.setSiteLang('en')" title="English">🇬🇧 EN</button>
+  <button type="button" class="site-lang-btn" data-lang="de" onclick="window.setSiteLang('de')" title="Deutsch">🇩🇪 DE</button>
+</div>
+
+<style>
+.site-lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(44, 122, 75, 0.1);
+  border: 1px solid rgba(44, 122, 75, 0.25);
+  border-radius: 999px;
+  padding: 3px;
+  gap: 2px;
+  margin-left: 0.75rem;
+  flex-shrink: 0;
+  z-index: 1050;
+}
+
+.site-lang-btn {
+  border: none;
+  background: transparent;
+  color: #2d3748;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  padding: 4px 9px;
+  border-radius: 999px;
+  cursor: pointer;
+  line-height: 1.2;
+  transition: all 0.16s ease;
+  white-space: nowrap;
+}
+
+.site-lang-btn:hover {
+  background: rgba(44, 122, 75, 0.16);
+}
+
+.site-lang-btn.active {
+  background: #2c7a4b;
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(44, 122, 75, 0.3);
+}
+
+@media (max-width: 1199px) {
+  .site-lang-switcher {
+    margin-left: auto;
+    margin-right: 0.5rem;
+    order: 2;
+  }
+  .navbar-toggler {
+    order: 3;
+  }
+  #main-navbar {
+    order: 4;
+  }
+}
+</style>
+
+<script>
+(function() {
+  var BASE_URL = "{{ '' | relative_url }}";
+  var SUPPORTED = { it: true, en: true, de: true };
+  var uiBundle = null;
+  var postBundles = {};
+  var currentLang = 'it';
+
+  function alphaKey(str) {
+    if (!str) return '';
+    try {
+      var m = str.toLowerCase().match(/[\p{L}\p{N}]+/gu);
+      return m ? m.join(' ') : '';
+    } catch (e) {
+      var m2 = str.toLowerCase().match(/[a-z0-9\u00C0-\u024F]+/g);
+      return m2 ? m2.join(' ') : '';
+    }
+  }
+
+  function leadingEmojiPrefix(str) {
+    if (!str) return '';
+    try {
+      var m = str.match(/^[^\p{L}\p{N}<]+/u);
+      return m ? m[0] : '';
+    } catch (e) {
+      return '';
+    }
+  }
+
+  function detectInitialLang() {
+    try {
+      var params = new URLSearchParams(window.location.search);
+      var qLang = (params.get('lang') || '').toLowerCase();
+      if (SUPPORTED[qLang]) {
+        localStorage.setItem('sudafrica_lang', qLang);
+        return qLang;
+      }
+      var saved = (localStorage.getItem('sudafrica_lang') || '').toLowerCase();
+      if (SUPPORTED[saved]) return saved;
+    } catch (e) {}
+    return 'it';
+  }
+
+  function updateButtons(lang) {
+    var btns = document.querySelectorAll('#siteLangSwitcher .site-lang-btn');
+    btns.forEach(function(b) {
+      b.classList.toggle('active', b.getAttribute('data-lang') === lang);
+    });
+    document.documentElement.lang = lang;
+  }
+
+  function saveOrigHtml(el) {
+    if (el.dataset.origItHtml === undefined) {
+      el.dataset.origItHtml = el.innerHTML;
+    }
+  }
+
+  function saveOrigText(el) {
+    if (el.dataset.origItText === undefined) {
+      el.dataset.origItText = el.textContent;
+    }
+  }
+
+  function fetchUiBundle() {
+    if (uiBundle) return Promise.resolve(uiBundle);
+    return fetch(BASE_URL + '/assets/i18n/ui.json')
+      .then(function(r) { return r.ok ? r.json() : null; })
+      .then(function(data) {
+        uiBundle = data || { ui: {}, posts: {} };
+        return uiBundle;
+      })
+      .catch(function() {
+        uiBundle = { ui: {}, posts: {} };
+        return uiBundle;
+      });
+  }
+
+  function fetchPostBundle(dayStr) {
+    if (!dayStr) return Promise.resolve(null);
+    if (postBundles[dayStr]) return Promise.resolve(postBundles[dayStr]);
+    return fetch(BASE_URL + '/assets/i18n/posts/' + dayStr + '.json')
+      .then(function(r) { return r.ok ? r.json() : null; })
+      .then(function(data) {
+        if (data) postBundles[dayStr] = data;
+        return data;
+      })
+      .catch(function() { return null; });
+  }
+
+  function applyGlobalUi(lang, bundle) {
+    if (!bundle) return;
+    var ui = bundle.ui || {};
+    var postsMeta = bundle.posts || {};
+
+    // 1. Navbar brand & links
+    var brand = document.querySelector('.navbar-brand:not(.navbar-brand-logo)');
+    if (brand && ui.site_title) {
+      saveOrigText(brand);
+      brand.textContent = lang === 'it' ? brand.dataset.origItText : (ui.site_title[lang] || brand.dataset.origItText);
+    }
+
+    document.querySelectorAll('#main-navbar .nav-link').forEach(function(a) {
+      var href = a.getAttribute('href') || '';
+      if (href.indexOf('diario') !== -1 && ui.nav_diario) {
+        saveOrigText(a);
+        a.textContent = lang === 'it' ? a.dataset.origItText : (ui.nav_diario[lang] || a.dataset.origItText);
+      } else if (href.indexOf('about') !== -1 && ui.nav_about) {
+        saveOrigText(a);
+        a.textContent = lang === 'it' ? a.dataset.origItText : (ui.nav_about[lang] || a.dataset.origItText);
+      }
+    });
+
+    // 2. Explicit [data-i18n] and [data-i18n-html]
+    document.querySelectorAll('[data-i18n]').forEach(function(el) {
+      var key = el.getAttribute('data-i18n');
+      // Special dynamic sort button on homepage
+      if (el.id === 'btnHomeOrder' && typeof homeOrderAsc !== 'undefined') {
+        key = homeOrderAsc ? 'sort_asc' : 'sort_desc';
+      }
+      var entry = ui[key];
+      if (!entry) return;
+      saveOrigText(el);
+      el.textContent = lang === 'it' ? (entry.it || el.dataset.origItText) : (entry[lang] || el.dataset.origItText);
+    });
+
+    document.querySelectorAll('[data-i18n-html]').forEach(function(el) {
+      var key = el.getAttribute('data-i18n-html');
+      var entry = ui[key];
+      if (!entry) return;
+      saveOrigHtml(el);
+      el.innerHTML = lang === 'it' ? el.dataset.origItHtml : (entry[lang] || el.dataset.origItHtml);
+    });
+
+    // 3. /diario/ page header h1 & subheading
+    if (window.location.pathname.replace(/\/+$/, '') === '/diario') {
+      document.querySelectorAll('header.header-section h1').forEach(function(h1) {
+        if (ui.diario_h1) {
+          saveOrigText(h1);
+          h1.textContent = lang === 'it' ? h1.dataset.origItText : (ui.diario_h1[lang] || h1.dataset.origItText);
+        }
+      });
+      document.querySelectorAll('header.header-section .page-subheading').forEach(function(sub) {
+        if (ui.diario_sub) {
+          saveOrigText(sub);
+          sub.textContent = lang === 'it' ? sub.dataset.origItText : (ui.diario_sub[lang] || sub.dataset.origItText);
+        }
+      });
+    }
+
+    // 4. Card clean titles ([data-post-clean-title="YYYY-MM-DD"])
+    document.querySelectorAll('[data-post-clean-title]').forEach(function(el) {
+      var d = el.getAttribute('data-post-clean-title');
+      var meta = postsMeta[d];
+      if (!meta || !meta.clean_title) return;
+      saveOrigText(el);
+      el.textContent = lang === 'it' ? el.dataset.origItText : (meta.clean_title[lang] || el.dataset.origItText);
+    });
+
+    // 5. Previous / Next Day Navigator titles ([data-post-title="YYYY-MM-DD"])
+    document.querySelectorAll('[data-post-title]').forEach(function(el) {
+      var d = el.getAttribute('data-post-title');
+      var meta = postsMeta[d];
+      if (!meta || !meta.title) return;
+      saveOrigText(el);
+      el.textContent = lang === 'it' ? el.dataset.origItText : (meta.title[lang] || el.dataset.origItText);
+    });
+
+    // 6. Common interactive badges inside posts (captionizer, mosaic, sightings)
+    document.querySelectorAll('.captionizer-badge').forEach(function(el) {
+      if (ui.click_toggle) {
+        saveOrigText(el);
+        el.textContent = lang === 'it' ? el.dataset.origItText : (ui.click_toggle[lang] || el.dataset.origItText);
+      }
+    });
+    document.querySelectorAll('.mosaic-tile-badge').forEach(function(el) {
+      if (ui.mosaic_open) {
+        saveOrigText(el);
+        el.textContent = lang === 'it' ? el.dataset.origItText : (ui.mosaic_open[lang] || el.dataset.origItText);
+      }
+    });
+    document.querySelectorAll('.sightings-notes-label').forEach(function(el) {
+      if (ui.sightings_notebook) {
+        saveOrigText(el);
+        el.textContent = lang === 'it' ? el.dataset.origItText : (ui.sightings_notebook[lang] || el.dataset.origItText);
+      }
+    });
+  }
+
+  function applyPostContent(lang, postData) {
+    var article = document.querySelector('article.blog-post[data-current-post-day]');
+    if (!article || !postData) return;
+    var blocks = postData.blocks || {};
+
+    // 1. Hero header H1 on post page
+    document.querySelectorAll('header.header-section h1').forEach(function(h1) {
+      saveOrigText(h1);
+      if (lang === 'it') {
+        h1.textContent = h1.dataset.origItText;
+      } else if (postData.title && postData.title[lang]) {
+        h1.textContent = postData.title[lang];
+      }
+    });
+
+    // 2. Prose leaf elements inside article.blog-post
+    var proseEls = article.querySelectorAll('h1, h2, h3, h4, p:not(.caption):not(.mosaic-caption), li, th, td');
+    proseEls.forEach(function(el) {
+      if (el.closest('.audio-story-widget') || el.closest('.sightings-wrap') || el.closest('.captionizer-mosaic-wrap') || el.closest('.mermaid')) return;
+      if (el.querySelector('ul, ol, video, img, table')) return;
+
+      saveOrigHtml(el);
+      if (lang === 'it') {
+        el.innerHTML = el.dataset.origItHtml;
+        return;
+      }
+      var tmp = document.createElement('div');
+      tmp.innerHTML = el.dataset.origItHtml;
+      var k = alphaKey(tmp.textContent);
+      if (k && blocks[k] && blocks[k][lang]) {
+        el.innerHTML = blocks[k][lang];
+      }
+    });
+
+    // 3. Captionizer & Mosaic main captions (keep leading 📸✨)
+    article.querySelectorAll('p.caption, p.mosaic-caption').forEach(function(el) {
+      saveOrigHtml(el);
+      if (lang === 'it') {
+        el.innerHTML = el.dataset.origItHtml;
+        return;
+      }
+      var tmp = document.createElement('div');
+      tmp.innerHTML = el.dataset.origItHtml;
+      var k = alphaKey(tmp.textContent);
+      if (k && blocks[k] && blocks[k][lang]) {
+        var tr = blocks[k][lang];
+        el.innerHTML = (tr.indexOf('📸') === 0 ? '' : '📸✨ ') + tr;
+      }
+    });
+
+    // 4. Mosaic tile overlays & lightbox data-caption
+    article.querySelectorAll('.mosaic-tile').forEach(function(tile) {
+      if (tile.dataset.origItCap === undefined) {
+        tile.dataset.origItCap = tile.getAttribute('data-caption') || '';
+      }
+      var overlay = tile.querySelector('.mosaic-tile-overlay');
+      if (overlay) saveOrigHtml(overlay);
+
+      if (lang === 'it') {
+        tile.setAttribute('data-caption', tile.dataset.origItCap);
+        if (overlay) overlay.innerHTML = overlay.dataset.origItHtml;
+        return;
+      }
+      var k = alphaKey(tile.dataset.origItCap);
+      if (k && blocks[k] && blocks[k][lang]) {
+        var tr = blocks[k][lang];
+        var tmp = document.createElement('div');
+        tmp.innerHTML = tr;
+        tile.setAttribute('data-caption', tmp.textContent);
+        if (overlay) overlay.innerHTML = tr;
+      }
+    });
+
+    // 5. Sightings cards & notebook pills
+    article.querySelectorAll('.sightings-title').forEach(function(el) {
+      saveOrigHtml(el);
+      if (lang === 'it') { el.innerHTML = el.dataset.origItHtml; return; }
+      var tmp = document.createElement('div'); tmp.innerHTML = el.dataset.origItHtml;
+      var k = alphaKey(tmp.textContent);
+      if (k && blocks[k] && blocks[k][lang]) el.innerHTML = blocks[k][lang];
+    });
+
+    article.querySelectorAll('.sighting-name, .sighting-pill > span:first-child, .sighting-note-badge, .sighting-count').forEach(function(el) {
+      saveOrigText(el);
+      if (lang === 'it') { el.textContent = el.dataset.origItText; return; }
+      var orig = el.dataset.origItText;
+      var k = alphaKey(orig);
+      if (k && blocks[k] && blocks[k][lang]) {
+        var prefix = leadingEmojiPrefix(orig);
+        var tmp = document.createElement('div');
+        tmp.innerHTML = blocks[k][lang];
+        var cleanTr = tmp.textContent;
+        // Avoid doubling emoji if translation already included it
+        if (prefix && cleanTr.indexOf(prefix.trim()) === 0) {
+          el.textContent = cleanTr;
+        } else {
+          el.textContent = prefix + cleanTr;
+        }
+      }
+    });
+
+    // 6. Sync audio_story widget track (IT <-> EN) if audio is paused
+    if (lang === 'it' || lang === 'en') {
+      var audioEl = article.querySelector('.audio-story-widget audio');
+      if (audioEl && audioEl.paused) {
+        var langBtn = article.querySelector('.audio-story-widget .asw-lang-btn[data-lang="' + lang + '"]:not(.active)');
+        if (langBtn) langBtn.click();
+      }
+    }
+  }
+
+  window.setSiteLang = function(lang) {
+    if (!SUPPORTED[lang]) lang = 'it';
+    currentLang = lang;
+    try { localStorage.setItem('sudafrica_lang', lang); } catch (e) {}
+    updateButtons(lang);
+
+    fetchUiBundle().then(function(bundle) {
+      applyGlobalUi(lang, bundle);
+      var article = document.querySelector('article.blog-post[data-current-post-day]');
+      if (article) {
+        var dayStr = article.getAttribute('data-current-post-day');
+        if (lang === 'it' && !postBundles[dayStr]) {
+          // Restore any previously translated nodes without network fetch
+          if (article.dataset.wasTranslated === '1') {
+            applyPostContent('it', { blocks: {}, title: {} });
+          }
+          return;
+        }
+        fetchPostBundle(dayStr).then(function(pData) {
+          if (pData) {
+            article.dataset.wasTranslated = '1';
+            applyPostContent(lang, pData);
+          }
+        });
+      }
+    });
+  };
+
+  // Re-apply sort button translation whenever homepage order is toggled
+  var origToggleOrder = window.toggleHomeOrder;
+  document.addEventListener('DOMContentLoaded', function() {
+    if (typeof window.toggleHomeOrder === 'function') {
+      var wrapped = window.toggleHomeOrder;
+      window.toggleHomeOrder = function() {
+        wrapped();
+        if (currentLang !== 'it' && uiBundle) applyGlobalUi(currentLang, uiBundle);
+      };
+    }
+    var initLang = detectInitialLang();
+    updateButtons(initLang);
+    if (initLang !== 'it') {
+      window.setSiteLang(initLang);
+    }
+  });
+})();
+</script>

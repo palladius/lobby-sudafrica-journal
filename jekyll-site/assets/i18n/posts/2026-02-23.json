@@ -1,0 +1,251 @@
+{
+  "day": "2026-02-23",
+  "title": {
+    "it": "🍷 Lun 23Feb: Franschhoek, Day Two (Solo Adventure)",
+    "en": "🍷 Mon 23Feb: Franschhoek, Day Two (Solo Adventure)",
+    "de": "🍷 Mo 23. Feb: Franschhoek, Tag zwei (Solo-Abenteuer)"
+  },
+  "clean_title": {
+    "it": "Franschhoek, Day Two (Solo Adventure)",
+    "en": "Franschhoek, Day Two (Solo Adventure)",
+    "de": "Franschhoek, Tag zwei (Solo-Abenteuer)"
+  },
+  "blocks": {
+    "franschhoek wine tram entrance": {
+      "en": "Franschhoek Wine Tram Entrance",
+      "de": "Eingang der Franschhoek Wine Tram"
+    },
+    "groot drakenstein e wine tram": {
+      "en": "Groot Drakenstein and Wine Tram",
+      "de": "Groot Drakenstein und Wine Tram"
+    },
+    "franschhoek wine tram back to the future style": {
+      "en": "Franschhoek Wine Tram – Back to the Future Style",
+      "de": "Franschhoek Wine Tram – im Stil von Zurück in die Zukunft"
+    },
+    "official wine tram map pixar style": {
+      "en": "Official Wine Tram Map – Pixar Style",
+      "de": "Offizielle Wine-Tram-Karte – im Pixar-Stil"
+    },
+    "boschendal wine cheese tasting": {
+      "en": "Boschendal Wine & Cheese Tasting",
+      "de": "Wein- und Käseverkostung auf Boschendal"
+    },
+    "plaisir wine tasting": {
+      "en": "Plaisir Wine Tasting",
+      "de": "Weinverkostung auf Plaisir"
+    },
+    "vrede en lust winery": {
+      "en": "Vrede en Lust Winery",
+      "de": "Weingut Vrede en Lust"
+    },
+    "vrede en lust selfie": {
+      "en": "Vrede en Lust Selfie",
+      "de": "Selfie auf Vrede en Lust"
+    },
+    "allée bleue view": {
+      "en": "Allée Bleue View",
+      "de": "Aussicht von Allée Bleue"
+    },
+    "mountain view on the bus": {
+      "en": "Mountain View from the Bus",
+      "de": "Bergblick aus dem Bus"
+    },
+    "breathtaking view from bartinney": {
+      "en": "Breathtaking View from Bartinney",
+      "de": "Atemberaubende Aussicht von Bartinney"
+    },
+    "bartinney wine tasting": {
+      "en": "Bartinney Wine Tasting",
+      "de": "Weinverkostung auf Bartinney"
+    },
+    "reunion con michael e lucy sul bus": {
+      "en": "Reunion with Michael and Lucy on the Bus",
+      "de": "Wiedersehen mit Michael und Lucy im Bus"
+    },
+    "incontro con martin e martina": {
+      "en": "Meeting Martin and Martina",
+      "de": "Begegnung mit Martin und Martina"
+    },
+    "arrivo a le pommier": {
+      "en": "Arrival at Le Pommier",
+      "de": "Ankunft bei Le Pommier"
+    },
+    "selfie at zorgvliet herenhuis": {
+      "en": "Selfie at Zorgvliet Herenhuis",
+      "de": "Selfie beim Zorgvliet Herenhuis"
+    },
+    "2026 02 23 franschhoek day two solo adventure": {
+      "en": "2026-02-23: Franschhoek, Day Two (Solo Adventure)",
+      "de": "2026-02-23: Franschhoek, Tag zwei (Solo-Abenteuer)"
+    },
+    "seconda giornata a franschhoek questa volta in solitaria dopo che la famiglia è rientrata una giornata intensa segnata da panorami mozzafiato ottimi vini e incontri internazionali inaspettati": {
+      "en": "Second day in Franschhoek, this time flying solo after the family headed back. An intense day marked by breathtaking views, great wines, and unexpected international encounters.",
+      "de": "Zweiter Tag in Franschhoek – diesmal allein unterwegs, nachdem die Familie wieder abgereist ist. Ein intensiver Tag voller atemberaubender Ausblicke, hervorragender Weine und unerwarteter internationaler Begegnungen."
+    },
+    "la giornata inizia ufficialmente all ingresso del franschhoek wine tram presso il terminal di groot drakenstein il cuore pulsante e hub centrale di questa avventura enologica": {
+      "en": "The day officially kicks off at the entrance of the <strong>Franschhoek Wine Tram</strong>, at the <strong>Groot Drakenstein</strong> terminal—the beating heart and central hub of this wine adventure.",
+      "de": "Der Tag beginnt offiziell am Eingang der <strong>Franschhoek Wine Tram</strong> am Terminal <strong>Groot Drakenstein</strong>, dem pulsierenden Herzen und zentralen Drehkreuz dieses Wein-Abenteuers."
+    },
+    "nota a margine questa giornata non sarebbe stata possibile senza l intervento provvidenziale di mia moglie da zurigo che alle 7 del mattino mi ha letteralmente resuscitato dopo giorni di silenzio cosmico lunga vita a lei": {
+      "en": "<em>Side note: this day wouldn’t have been possible without the providential intervention of my wife from Zurich, who literally resurrected me at 7 a.m. after days of cosmic silence. Long live her!</em>",
+      "de": "<em>Randnotiz: Dieser Tag wäre ohne das rettende Eingreifen meiner Frau aus Zürich nicht möglich gewesen, die mich um 7 Uhr morgens nach Tagen kosmischer Funkstille buchstäblich wiederbelebt hat. Lang lebe sie!</em>"
+    },
+    "l hub centrale groot drakenstein": {
+      "en": "The Central Hub: Groot Drakenstein",
+      "de": "Das zentrale Drehkreuz: Groot Drakenstein"
+    },
+    "tutte le avventure della giornata partono e finiscono qui il mezzo di trasporto è un affascinante tram a due piani che qui vediamo in una versione epica pronto a portarci ritorno al futuro o al prossimo vigneto": {
+      "en": "All of the day’s adventures start and end right here. Our ride is a charming double-decker tram, pictured here in an epic version, ready to whisk us “Back to the Future” (or at least to the next vineyard).",
+      "de": "Alle Abenteuer des Tages beginnen und enden genau hier. Unser Transportmittel ist eine charmante Doppeldecker-Tram, hier in einer epischen Version zu sehen, bereit, uns „Zurück in die Zukunft“ (oder zumindest zum nächsten Weingut) zu bringen."
+    },
+    "itinerario del giorno un viaggio a tappe treno bus": {
+      "en": "Today’s Itinerary: A Multi-Stop Journey (Train &amp; Bus)",
+      "de": "Tagesroute: Eine Etappenreise (Zug &amp; Bus)"
+    },
+    "la giornata segue un percorso ben preciso a bordo del wine tram navy line partendo dall hub centrale l itinerario è diviso in due parti logistiche le prime tre tappe servite dal treno le successive raggiunte via bus": {
+      "en": "The day follows a set route aboard the Wine Tram (Navy Line), departing from the central hub. Logistically, the itinerary is split into two parts: the first three stops served by <strong>train</strong>, and the following ones reached by <strong>bus</strong>.",
+      "de": "Der Tag folgt einer festen Route an Bord der Wine Tram (Navy Line), ausgehend vom zentralen Hub. Logistisch ist die Strecke zweigeteilt: Die ersten drei Stationen werden mit dem <strong>Zug</strong> angefahren, die darauffolgenden per <strong>Bus</strong>."
+    },
+    "per chi preferisce una visione più magica ecco la mappa incantata della nostra rotta": {
+      "en": "For those who prefer a more magical take, here is the “enchanted” map of our route:",
+      "de": "Für alle, die es etwas magischer mögen, ist hier die „verzauberte“ Karte unserer Route:"
+    },
+    "tappa 1 boschendal the farm with a purpose": {
+      "en": "Stop 1: Boschendal (“The Farm with a Purpose”)",
+      "de": "Stopp 1: Boschendal („The Farm with a Purpose“)"
+    },
+    "la prima fermata della giornata è la storica tenuta di boschendal l esperienza inizia con una degustazione di vini e formaggi all aperto in un atmosfera rilassata e immersa nel verde definita the farm with a purpose colpisce per la sua estensione sterminata si possono percorrere chilometri rimanendo sempre all interno dei suoi confini": {
+      "en": "The first stop of the day is the historic <strong>Boschendal</strong> estate. The experience begins with an outdoor wine and cheese tasting in a relaxed atmosphere surrounded by greenery. Known as “The Farm with a Purpose”, its sheer scale is striking: you can travel for kilometers and still remain inside its borders.",
+      "de": "Der erste Halt des Tages ist das historische Weingut <strong>Boschendal</strong>. Das Erlebnis beginnt mit einer Wein- und Käseverkostung im Freien, in entspannter Atmosphäre mitten im Grünen. Bekannt als „The Farm with a Purpose“, beeindruckt das Gut durch seine schiere Größe: Man kann kilometerweit fahren und befindet sich immer noch auf dem eigenen Gelände."
+    },
+    "ho fatto amicizia con una coppia adorabile di northampton a nord di londra": {
+      "en": "I made friends with a lovely couple from Northampton, just north of London.",
+      "de": "Ich habe mich mit einem reizenden Paar aus Northampton, nördlich von London, angefreundet."
+    },
+    "subito dopo ho conosciuto michael della contea di meath e la sua simpaticissima ragazza lucy di port elizabeth ora vivono a marsiglia": {
+      "en": "Right after that, I met Michael from County Meath and his super friendly girlfriend, Lucy, from Port Elizabeth. They now live in Marseille.",
+      "de": "Gleich danach lernte ich Michael aus der Grafschaft Meath und seine super sympathische Freundin Lucy aus Port Elizabeth kennen. Die beiden leben jetzt in Marseille."
+    },
+    "tornando verso la fermata ho notato una tree house che sarebbe assolutamente perfetta per i bambini un giorno dovremo tornarci e dormire lì con alessandro e sebastian": {
+      "en": "Walking back toward the stop, I spotted a “Tree House” that would be absolutely perfect for the kids. One day we’ll have to come back and sleep there with Alessandro and Sebastian.",
+      "de": "Auf dem Rückweg zur Haltestelle entdeckte ich ein „Tree House“, das absolut perfekt für die Kinder wäre. Eines Tages müssen wir wiederkommen und dort mit Alessandro und Sebastian übernachten."
+    },
+    "sul treno ho anche scambiato due chiacchiere con una ragazza tedesca di nome assia in viaggio da sola è qui per due settimane di smart working seguite da tre di vacanza una tradizione che ripete ogni anno non male": {
+      "en": "On the train I also chatted with a German girl named Assia, traveling solo. She’s here for two weeks of remote work followed by three weeks of vacation—a tradition she repeats every year. Not bad at all!",
+      "de": "Im Zug kam ich außerdem mit einer Deutschen namens Assia ins Gespräch, die allein reist. Sie ist für zwei Wochen zum Remote-Arbeiten hier, gefolgt von drei Wochen Urlaub – eine Tradition, die sie jedes Jahr wiederholt. Nicht schlecht!"
+    },
+    "tappa 2 plaisir": {
+      "en": "Stop 2: Plaisir",
+      "de": "Stopp 2: Plaisir"
+    },
+    "la seconda tappa ci porta alla tenuta plaisir un imponente proprietà in stile francese di quasi 1000 ettari fondata nel 1693 qui il wine tasting è accompagnato da abbinamenti artigianali di nougat due bianchi e un rosso serviti all aperto con una vista magnifica": {
+      "en": "The second stop takes us to the <strong>Plaisir</strong> estate, an imposing French-style property of nearly 1,000 hectares, founded in 1693. Here, the wine tasting is paired with artisanal nougat (two whites and one red), served outdoors with a magnificent view.",
+      "de": "Der zweite Stopp führt uns zum Weingut <strong>Plaisir</strong>, einem imposanten Anwesen im französischen Stil mit fast 1.000 Hektar Fläche, gegründet 1693. Hier wird die Weinverkostung von handgemachtem Nougat begleitet (zwei Weißweine und ein Rotwein), serviert im Freien mit einer herrlichen Aussicht."
+    },
+    "tappa 3 vrede en lust": {
+      "en": "Stop 3: Vrede en Lust",
+      "de": "Stopp 3: Vrede en Lust"
+    },
+    "la terza tappa è la tenuta di vrede en lust circondata da vigneti baciati dal sole la tenuta si presenta con la sua architettura classica e un atmosfera serena un punto fermo dell itinerario che non delude mai": {
+      "en": "The third stop is the <strong>Vrede en Lust</strong> estate. Surrounded by sun-kissed vineyards, the property welcomes us with classic architecture and a serene atmosphere. A staple of the itinerary that never disappoints.",
+      "de": "Der dritte Halt ist das Weingut <strong>Vrede en Lust</strong>. Umgeben von sonnenverwöhnten Weinbergen empfängt uns das Gut mit klassischer Architektur und einer friedlichen Atmosphäre. Ein fester Bestandteil der Route, der nie enttäuscht."
+    },
+    "ritrovo con piacere gli amici lucy e michael": {
+      "en": "I happily run into my new friends Lucy and Michael again.",
+      "de": "Zu meiner Freude treffe ich meine Freunde Lucy und Michael wieder."
+    },
+    "decido di provare un premium tasting per soli 100 rand": {
+      "en": "I decide to try a “Premium tasting” for just 100 Rand.",
+      "de": "Ich beschließe, für nur 100 Rand ein „Premium Tasting“ auszuprobieren."
+    },
+    "il servizio si rivela incredibilmente lento e alle 12 50 ho finalmente completato l assaggio dei cinque vini": {
+      "en": "The service turns out to be incredibly slow, and by 12:50 p.m. I’ve finally finished tasting all five wines.",
+      "de": "Der Service erweist sich als unglaublich langsam, und um 12:50 Uhr habe ich schließlich alle fünf Weine fertig verkostet."
+    },
+    "un selfie tra i vigneti e le magnifiche montagne della tenuta": {
+      "en": "A selfie amidst the vineyards and the estate’s magnificent mountains.",
+      "de": "Ein Selfie inmitten der Weinberge und der prächtigen Bergkulisse des Weinguts."
+    },
+    "tappa 4 allée bleue": {
+      "en": "Stop 4: Allée Bleue",
+      "de": "Stopp 4: Allée Bleue"
+    },
+    "la quarta tappa ci porta ad allée bleue la vista da qui è spettacolare un ombrellone blu incornicia vigneti verdissimi che si estendono fino alle montagne all orizzonte": {
+      "en": "The fourth stop takes us to <strong>Allée Bleue</strong>. The view from here is spectacular: a blue parasol frames lush green vineyards stretching all the way to the mountains on the horizon.",
+      "de": "Der vierte Stopp bringt uns zu <strong>Allée Bleue</strong>. Die Aussicht von hier ist spektakulär: Ein blauer Sonnenschirm rahmt sattgrüne Weinberge ein, die sich bis zu den Bergen am Horizont erstrecken."
+    },
+    "un altra prospettiva mozzafiato sui filari infiniti di allée bleue con le montagne del drakenstein che dominano l orizzonte": {
+      "en": "Another breathtaking perspective over the endless rows of Allée Bleue, with the Drakenstein mountains dominating the horizon.",
+      "de": "Noch eine atemberaubende Perspektive über die endlosen Rebzeilen von Allée Bleue, mit den Drakenstein-Bergen, die den Horizont dominieren."
+    },
+    "in viaggio verso l alta montagna il lato bus": {
+      "en": "Heading Up to the High Mountains: The “Bus Side”",
+      "de": "Hinauf ins Hochgebirge: Die „Bus-Seite“"
+    },
+    "dopo allée bleue il bus si inerpica verso le zone più alte della valle transitiamo davanti a camberley ma per questa volta tiriamo dritto la vista sulle montagne da qui è maestosa una vera atmosfera di alta quota": {
+      "en": "After Allée Bleue, the bus climbs up toward the higher reaches of the valley. We pass right by <strong>Camberley</strong>, though this time we keep rolling straight ahead. The mountain views from up here are majestic—a true high-altitude vibe.",
+      "de": "Nach Allée Bleue klettert der Bus hinauf in die höheren Lagen des Tals. Wir fahren an <strong>Camberley</strong> vorbei, ziehen diesmal aber weiter durch. Die Aussicht auf die Berge von hier oben ist majestätisch – echtes Hochgebirgs-Feeling."
+    },
+    "tappa 5 bartinney": {
+      "en": "Stop 5: Bartinney",
+      "de": "Stopp 5: Bartinney"
+    },
+    "l arrivo a bartinney segna il punto più alto e panoramico della giornata la tenuta offre una vista che lascia letteralmente senza fiato sulla valle e il lago sottostante non a caso è stata la sosta più apprezzata del tour": {
+      "en": "Arriving at <strong>Bartinney</strong> marks the highest and most scenic point of the day. The estate offers a literally breathtaking view over the valley and the lake below. No wonder it was the favorite stop of the tour.",
+      "de": "Die Ankunft bei <strong>Bartinney</strong> markiert den höchsten und aussichtsreichsten Punkt des Tages. Das Weingut bietet einen buchstäblich atemberaubenden Blick über das Tal und den darunterliegenden See. Kein Wunder, dass dies der beliebteste Halt der Tour war."
+    },
+    "qui la degustazione si fa executive con una selection di rossi di alto livello": {
+      "en": "Here the tasting goes “Executive” with a selection of top-tier reds.",
+      "de": "Hier wird die Verkostung „Executive“ – mit einer Auswahl an hochkarätigen Rotweinen."
+    },
+    "incontri speciali networking tra i vigneti": {
+      "en": "Special Encounters: Networking Among the Vineyards",
+      "de": "Besondere Begegnungen: Networking zwischen den Weinbergen"
+    },
+    "questa giornata è stata incredibile non solo per il vino ma per le persone incontrate sul bus": {
+      "en": "Today was incredible not just for the wine, but for the people I met on the bus.",
+      "de": "Dieser Tag war nicht nur wegen des Weins unglaublich, sondern auch wegen der Menschen, die ich im Bus kennengelernt habe."
+    },
+    "ho ritrovato con enorme piacere michael e lucy gli amici conosciuti durante la prima visita del 13 febbraio un incontro inaspettato che ha reso il viaggio molto più allegro": {
+      "en": "I was thrilled to bump into <strong>Michael</strong> and <strong>Lucy</strong> again, the friends we met during our first visit on February 13. An unexpected reunion that made the trip so much more cheerful.",
+      "de": "Zu meiner riesigen Freude habe ich <strong>Michael</strong> und <strong>Lucy</strong> wiedergetroffen, die Freunde, die wir bei unserem ersten Besuch am 13. Februar kennengelernt hatten. Ein unerwartetes Wiedersehen, das die Fahrt gleich viel fröhlicher gemacht hat."
+    },
+    "ma le sorprese non sono finite qui ho conosciuto anche martin e martina una coppia della repubblica ceca martin lavora per klm air france ed è un utente di google cloud gcp abbiamo passato il tempo parlando di tecnologia di openclaw e di come le ai stiano cambiando il mondo": {
+      "en": "But the surprises didn't stop there: I also met <strong>Martin</strong> and <strong>Martina</strong>, a couple from the Czech Republic. Martin works for KLM/Air France and is a Google Cloud (GCP) user! We spent the time talking about tech, OpenClaw, and how AI is changing the world.",
+      "de": "Aber die Überraschungen hörten hier noch nicht auf: Ich habe auch <strong>Martin</strong> und <strong>Martina</strong> kennengelernt, ein Paar aus Tschechien. Martin arbeitet für KLM/Air France und nutzt Google Cloud (GCP)! Wir haben die Zeit damit verbracht, über Technologie, OpenClaw und darüber zu plaudern, wie KI die Welt verändert."
+    },
+    "tappa 6 le pommier e zorgvliet": {
+      "en": "Stop 6: Le Pommier and Zorgvliet",
+      "de": "Stopp 6: Le Pommier und Zorgvliet"
+    },
+    "le ultime fermate prima del rientro ci portano a toccare con mano il fascino storico della zona": {
+      "en": "The last stops before heading back give us a firsthand taste of the area's historic charm.",
+      "de": "Die letzten Haltestellen vor der Rückfahrt lassen uns den historischen Charme der Gegend hautnah erleben."
+    },
+    "il bus fa una breve sosta a le pommier con il suo ingresso rustico incorniciato dalle montagne": {
+      "en": "The bus makes a brief stop at <strong>Le Pommier</strong>, with its rustic entrance framed by the mountains.",
+      "de": "Der Bus legt einen kurzen Halt bei <strong>Le Pommier</strong> ein, mit seiner rustikalen, von Bergen eingerahmten Einfahrt."
+    },
+    "infine chiudiamo il tour a zorgvliet davanti allo storico edificio de herenhuis 1692 l ultima tappa di questa navy line prima che la pioggia ci costringa al rientro": {
+      "en": "Finally, we wrap up the tour at <strong>Zorgvliet</strong>, in front of the historic “De Herenhuis” building (1692). The final stop on this Navy Line before the rain forces us to head back.",
+      "de": "Schließlich beenden wir die Tour bei <strong>Zorgvliet</strong>, vor dem historischen Gebäude „De Herenhuis“ (1692). Der letzte Halt dieser Navy Line, bevor uns der Regen zur Rückkehr zwingt."
+    },
+    "epilogo la fine dell avventura": {
+      "en": "Epilogue: The End of the Adventure",
+      "de": "Epilog: Das Ende des Abenteuers"
+    },
+    "stanco ma profondamente soddisfatto in totale ben 7 tappe in questa giornata in solitaria mi avvio verso la chiusura del tour": {
+      "en": "Tired but deeply satisfied (a whopping <strong>7 stops</strong> in total on this solo day!), I head toward the end of the tour.",
+      "de": "Müde, aber rundum zufrieden (insgesamt ganze <strong>7 Stopps</strong> an diesem Solo-Tag!), mache ich mich auf den Weg zum Abschluss der Tour."
+    },
+    "una giornata perfetta panorami mozzafiato ottimo vino e la serenità di viaggiare al proprio ritmo sette tappe visitate o sfiorate incontri memorabili e una giornata che rimarrà impressa nel diario ora spazio a un meritatissimo pisolino": {
+      "en": "A perfect day: breathtaking views, great wine, and the peace of traveling at your own pace. Seven stops (visited or passed by), memorable encounters, and a day that will stay etched in the journal. Now, time for a well-deserved nap.",
+      "de": "Ein perfekter Tag: atemberaubende Ausblicke, großartiger Wein und die Gelassenheit, im eigenen Tempo zu reisen. Sieben Stationen (besucht oder gestreift), unvergessliche Begegnungen und ein Tag, der im Reisetagebuch unvergessen bleibt. Jetzt ist Zeit für ein wohlverdientes Nickerchen."
+    },
+    "fine del day two franschhoek": {
+      "en": "<em>End of Day Two - Franschhoek.</em>",
+      "de": "<em>Ende von Tag zwei – Franschhoek.</em>"
+    }
+  }
+}

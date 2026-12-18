@@ -1,0 +1,615 @@
+{
+  "day": "2026-02-24",
+  "title": {
+    "it": "🍷 Mar 24Feb: Franschhoek, Day Three (The Grand Finale)",
+    "en": "🍷 Tue 24Feb: Franschhoek, Day Three (The Grand Finale)",
+    "de": "🍷 Di 24. Feb: Franschhoek, Tag drei (Das große Finale)"
+  },
+  "clean_title": {
+    "it": "Franschhoek, Day Three (The Grand Finale)",
+    "en": "Franschhoek, Day Three (The Grand Finale)",
+    "de": "Franschhoek, Tag drei (Das große Finale)"
+  },
+  "blocks": {
+    "jordan vineyards": {
+      "en": "Jordan Vineyards",
+      "de": "Jordan-Weinberge"
+    },
+    "jordan cappuccino": {
+      "en": "Jordan Cappuccino",
+      "de": "Jordan Cappuccino"
+    },
+    "jordan terrace": {
+      "en": "Jordan Terrace",
+      "de": "Jordan-Terrasse"
+    },
+    "jordan olives and vineyards": {
+      "en": "Jordan Olives and Vineyards",
+      "de": "Olivenbäume und Weinberge bei Jordan"
+    },
+    "impantanato tra le vigne": {
+      "en": "Stuck in the mud among the vines",
+      "de": "Im Schlamm zwischen den Weinreben steckengeblieben"
+    },
+    "demorgenzon deliveries only": {
+      "en": "DeMorgenzon: Deliveries Only!",
+      "de": "DeMorgenzon: Nur für Lieferungen!"
+    },
+    "i pilastri bianchi dell ingresso di demorgenzon tra cipressi ulivi e lavanda": {
+      "en": "The white entrance pillars of DeMorgenzon, amid cypresses, olive trees, and lavender",
+      "de": "Die weißen Eingangssäulen von DeMorgenzon, umgeben von Zypressen, Olivenbäumen und Lavendel"
+    },
+    "spier lily pond": {
+      "en": "Spier Lily Pond",
+      "de": "Seerosenteich auf Spier"
+    },
+    "spier arrival": {
+      "en": "Spier Arrival",
+      "de": "Ankunft auf Spier"
+    },
+    "spier bridge": {
+      "en": "Spier Bridge",
+      "de": "Spier-Brücke"
+    },
+    "spier river": {
+      "en": "Spier River",
+      "de": "Fluss auf Spier"
+    },
+    "spier ancient tree": {
+      "en": "Spier Ancient Tree",
+      "de": "Uralter Baum auf Spier"
+    },
+    "spier manor interior": {
+      "en": "Spier Manor Interior",
+      "de": "Im Inneren des Spier Manor"
+    },
+    "spier tasting setup": {
+      "en": "Spier Tasting Setup",
+      "de": "Weinverkostung auf Spier"
+    },
+    "spier red wine tasting": {
+      "en": "Spier Red Wine Tasting",
+      "de": "Rotweinverkostung auf Spier"
+    },
+    "asara entrance": {
+      "en": "Asara Entrance",
+      "de": "Eingang von Asara"
+    },
+    "asara winged sculpture": {
+      "en": "Asara Winged Sculpture",
+      "de": "Geflügelte Skulptur auf Asara"
+    },
+    "asara art gallery": {
+      "en": "Asara Art Gallery",
+      "de": "Kunstgalerie auf Asara"
+    },
+    "asara gourmet lunch": {
+      "en": "Asara Gourmet Lunch",
+      "de": "Gourmet-Mittagessen auf Asara"
+    },
+    "pranzo ad asara con vista": {
+      "en": "Lunch at Asara with a view",
+      "de": "Mittagessen auf Asara mit Aussicht"
+    },
+    "thelema swing view": {
+      "en": "Thelema Swing View",
+      "de": "Schaukel mit Aussicht auf Thelema"
+    },
+    "tokara alto fountain": {
+      "en": "Tokara Alto Fountain",
+      "de": "Brunnen auf Tokara Alto"
+    },
+    "thelema mountain landscape": {
+      "en": "Thelema Mountain Landscape",
+      "de": "Berglandschaft bei Thelema"
+    },
+    "delaire graff water causeway": {
+      "en": "Delaire Graff Water Causeway",
+      "de": "Wassersteg auf Delaire Graff"
+    },
+    "delaire graff vineyard signs": {
+      "en": "Delaire Graff Vineyard Signs",
+      "de": "Weinberg-Wegweiser auf Delaire Graff"
+    },
+    "delaire graff cheetah sculpture": {
+      "en": "Delaire Graff Cheetah Sculpture",
+      "de": "Gepardenskulptur auf Delaire Graff"
+    },
+    "selfie tra le vigne di delaire graff con il botmaskop alle spalle": {
+      "en": "Selfie among the vines at Delaire Graff, with Botmaskop behind me",
+      "de": "Selfie zwischen den Weinreben von Delaire Graff, mit dem Botmaskop im Rücken"
+    },
+    "i re di bacco": {
+      "en": "The Kings of Bacco",
+      "de": "Die Könige von Bacco"
+    },
+    "bacco grand hall": {
+      "en": "Bacco Grand Hall",
+      "de": "Großer Saal von Bacco"
+    },
+    "viale dei cipressi all uscita da bacco lassù in cima il taal monument di paarl": {
+      "en": "Cypress-lined avenue leaving Bacco: up there at the top is the Taal Monument in Paarl",
+      "de": "Zypressenallee bei der Ausfahrt von Bacco: ganz oben thront das Taal Monument in Paarl"
+    },
+    "route to airport pixar style": {
+      "en": "Route to Airport Pixar Style",
+      "de": "Route zum Flughafen im Pixar-Stil"
+    },
+    "l ultima cena allo station pub grill di franschhoek": {
+      "en": "The Last Supper at Station Pub & Grill in Franschhoek",
+      "de": "Das letzte Abendessen im Station Pub & Grill in Franschhoek"
+    },
+    "2026 02 24 franschhoek day three the grand finale": {
+      "en": "2026-02-24: Franschhoek, Day Three (The Grand Finale)",
+      "de": "2026-02-24: Franschhoek, Tag drei (Das große Finale)"
+    },
+    "ultimo giorno in sudafrica dopo una colazione proteica a base di 6 uova e mango la strategia per oggi è scalare le priorità partendo dal punto più lontano": {
+      "en": "Last day in South Africa. After a protein-packed breakfast of 6 eggs and mango, today's strategy is to tackle our priorities starting from the farthest point.",
+      "de": "Letzter Tag in Südafrika. Nach einem proteinreichen Frühstück mit 6 Eiern und Mango lautet die Strategie für heute: die Prioritäten abarbeiten, angefangen beim am weitesten entfernten Punkt."
+    },
+    "obiettivi della giornata the majestic return v2 0": {
+      "en": "Today's Goals: “The Majestic Return” (v2.0)",
+      "de": "Tagesziele: „The Majestic Return“ (v2.0)"
+    },
+    "abbiamo classificato le tappe con criteri da ticketing system p1 p4 per ottimizzare il tempo rimasto prima del rientro la rotta segue una linea retta da ovest verso est per minimizzare la guida a fine giornata": {
+      "en": "We ranked the stops using ticketing-system criteria (P1-P4) to optimize the time left before heading back. The route follows a straight line from West to East to minimize driving at the end of the day.",
+      "de": "Wir haben die Stopps nach Ticket-System-Kriterien (P1–P4) eingestuft, um die verbleibende Zeit vor der Rückkehr optimal zu nutzen. Die Route folgt einer geraden Linie von West nach Ost, um am Ende des Tages möglichst wenig fahren zu müssen."
+    },
+    "priorità": {
+      "en": "Priority",
+      "de": "Priorität"
+    },
+    "tappa": {
+      "en": "Stop",
+      "de": "Stopp"
+    },
+    "perché è speciale": {
+      "en": "Why is it special?",
+      "de": "Warum ist es besonders?"
+    },
+    "p1": {
+      "en": "<strong>P1</strong>",
+      "de": "<strong>P1</strong>"
+    },
+    "jordan wine estate": {
+      "en": "<strong>Jordan Wine Estate</strong>",
+      "de": "<strong>Jordan Wine Estate</strong>"
+    },
+    "lo start lontano lago incantato e vista maestosa un wow assicurato": {
+      "en": "The distant start. Enchanted lake and majestic view. A guaranteed “WOW”.",
+      "de": "Der ferne Startpunkt. Verwunschener See und majestätischer Ausblick. Ein garantiertes „WOW“."
+    },
+    "spier wine farm": {
+      "en": "<strong>Spier Wine Farm</strong>",
+      "de": "<strong>Spier Wine Farm</strong>"
+    },
+    "l immensità arte contemporanea fiumi e spazi enormi da esplorare": {
+      "en": "Pure vastness. Contemporary art, rivers, and huge spaces to explore.",
+      "de": "Die schiere Weite. Zeitgenössische Kunst, Flüsse und riesige Flächen zum Erkunden."
+    },
+    "p2": {
+      "en": "<strong>P2</strong>",
+      "de": "<strong>P2</strong>"
+    },
+    "stark condé": {
+      "en": "<strong>Stark-Condé</strong>",
+      "de": "<strong>Stark-Condé</strong>"
+    },
+    "l impatto visivo della pagoda in mezzo al laghetto montano": {
+      "en": "The visual impact of the pagoda right in the middle of the mountain pond.",
+      "de": "Die beeindruckende Optik der Pagode mitten im kleinen Bergsee."
+    },
+    "thelema vineyards": {
+      "en": "<strong>Thelema Vineyards</strong>",
+      "de": "<strong>Thelema Vineyards</strong>"
+    },
+    "la qualità del vino e la vista dominante dal passo di helshoogte": {
+      "en": "The quality of the wine and the sweeping view from the Helshoogte Pass.",
+      "de": "Die Qualität des Weins und der herrliche Panoramablick vom Helshoogte-Pass."
+    },
+    "p3": {
+      "en": "<strong>P3</strong>",
+      "de": "<strong>P3</strong>"
+    },
+    "anthonij rupert": {
+      "en": "<strong>Anthonij Rupert</strong>",
+      "de": "<strong>Anthonij Rupert</strong>"
+    },
+    "l eleganza italiana e il museo dei motori per chi ha ancora occhi": {
+      "en": "Italian elegance and the motor museum (for anyone who still has eyes left).",
+      "de": "Italienische Eleganz und das Automuseum (für alle, die noch aufnahmefähig sind)."
+    },
+    "bacco": {
+      "en": "<strong>Bacco</strong>",
+      "de": "<strong>Bacco</strong>"
+    },
+    "il tocco italiano finale moderno e vicino a casa": {
+      "en": "The final Italian touch—modern and close to home.",
+      "de": "Der letzte italienische Akzent, modern und ganz in der Nähe unserer Unterkunft."
+    },
+    "p4": {
+      "en": "<strong>P4</strong>",
+      "de": "<strong>P4</strong>"
+    },
+    "mont rochelle": {
+      "en": "<strong>Mont Rochelle</strong>",
+      "de": "<strong>Mont Rochelle</strong>"
+    },
+    "l opzione last minute la vista dall alto su franschhoek prima di chiudere": {
+      "en": "The “Last Minute” option. The bird’s-eye view over Franschhoek before wrapping up.",
+      "de": "Die „Last-Minute“-Option. Der Blick von oben auf Franschhoek zum Abschluss."
+    },
+    "tappa 1 jordan wine estate": {
+      "en": "Stop 1: Jordan Wine Estate",
+      "de": "Stopp 1: Jordan Wine Estate"
+    },
+    "arrivo a destinazione alle 10 13 la tenuta di jordan ci accoglie con un atmosfera maestosa i vigneti si tingono di colori autunnali sotto un cielo carico di nuvole scenografiche": {
+      "en": "Arrived at our destination at <strong>10:13</strong>. The Jordan estate welcomes us with a majestic atmosphere: the vineyards are tinted in autumn hues beneath a sky full of dramatic clouds.",
+      "de": "Ankunft am Ziel um <strong>10:13 Uhr</strong>. Das Weingut Jordan empfängt uns mit einer majestätischen Atmosphäre: Die Weinberge leuchten in Herbstfarben unter einem Himmel voller dramatischer Wolken."
+    },
+    "colazione con vista": {
+      "en": "Breakfast with a View",
+      "de": "Frühstück mit Aussicht"
+    },
+    "sono arrivato e mi sono goduto un momento di relax con un cappuccino sulla terrazza nonostante la bellezza del lago ammetto che jordan non mi ha regalato il wow che mi aspettavo dopo 50 minuti di viaggio": {
+      "en": "I arrived and enjoyed a relaxing moment with a cappuccino on the terrace. Despite the beauty of the lake, I have to admit Jordan didn't quite give me the \"wow\" factor I was expecting after a 50-minute drive.",
+      "de": "Ich kam an und gönnte mir erst einmal einen entspannten Moment mit einem Cappuccino auf der Terrasse. So schön der See auch ist – ich muss zugeben, dass Jordan mir nach 50 Minuten Fahrt nicht ganz den „Wow“-Effekt beschert hat, den ich erwartet hatte."
+    },
+    "natura e dintorni": {
+      "en": "Nature and Surroundings",
+      "de": "Natur und Umgebung"
+    },
+    "poco più avanti mi sono fermato ad ammirare come gli olivi e i vigneti si intrecciano armoniosamente": {
+      "en": "A little further on, I stopped to admire how harmoniously the olive trees and vineyards intertwine.",
+      "de": "Ein Stück weiter hielt ich an, um zu bewundern, wie harmonisch sich hier Olivenbäume und Weinberge ineinanderfügen."
+    },
+    "note per la famiglia": {
+      "en": "Notes for the Family 👶🧒",
+      "de": "Notizen für die Familie 👶🧒"
+    },
+    "nonostante l effetto wow architettonico mancato jordan è incredibilmente child friendly ho visto tantissimi bambini c è un area picnic giochi per i piccoli e persino degli alloggi dove si potrebbe dormire tutti insieme ideale per una giornata con alessandro e sebastian": {
+      "en": "Despite missing the architectural \"wow\" factor, Jordan is incredibly <strong>child-friendly</strong>. I saw tons of kids around; there’s a picnic area, playground equipment for the little ones, and even cottages where we could all stay together. Ideal for a day out with Alessandro and Sebastian.",
+      "de": "Auch wenn der architektonische „Wow“-Effekt ausblieb, ist Jordan unglaublich <strong>kinderfreundlich</strong>. Ich habe jede Menge Kinder gesehen; es gibt einen Picknickbereich, Spielmöglichkeiten für die Kleinen und sogar Unterkünfte, in denen wir alle zusammen übernachten könnten. Ideal für einen Ausflug mit Alessandro und Sebastian."
+    },
+    "una funny story off road": {
+      "en": "An Off-Road \"Funny Story\"",
+      "de": "Eine „Funny Story“ im Gelände"
+    },
+    "tentando di raggiungere de toren finisco impantanato tra i vigneti uno scacco matto del fango che mi costringe a un dietrofront strategico ma mi regala una foto incredibile": {
+      "en": "Trying to reach De Toren, I end up bogged down among the vineyards. Checkmated by the mud, I'm forced into a strategic U-turn—though it does reward me with an incredible photo.",
+      "de": "Beim Versuch, De Toren zu erreichen, bleibe ich mitten in den Weinbergen stecken. Vom Schlamm schachmatt gesetzt, muss ich einen strategischen Rückzug antreten – immerhin beschert mir das Missgeschick ein geniales Foto."
+    },
+    "la perla demorgenzon": {
+      "en": "The Hidden Gem: DeMorgenzon",
+      "de": "Die Perle: DeMorgenzon"
+    },
+    "facendo manovra scopro demorgenzon un binomio vigneto oliveto che è pura magia mediterranea in sudafrica": {
+      "en": "While maneuvering my way out, I stumble upon DeMorgenzon. A vineyard-plus-olive-grove pairing that feels like pure Mediterranean magic in South Africa.",
+      "de": "Beim Rangieren entdecke ich zufällig DeMorgenzon. Eine Kombination aus Weinberg und Olivenhain, die sich anfühlt wie pure mediterrane Magie mitten in Südafrika."
+    },
+    "tappa 2 spier wine farm": {
+      "en": "Stop 2: Spier Wine Farm",
+      "de": "Stopp 2: Spier Wine Farm"
+    },
+    "arrivo a spier alle 10 55 l impatto è notevole la tenuta è vastissima un vero e proprio parco dove l arte e la natura si fondono": {
+      "en": "Arrived at <strong>Spier</strong> at <strong>10:55</strong>. The first impression is striking: the estate is vast, a veritable park where art and nature blend seamlessly.",
+      "de": "Ankunft bei <strong>Spier</strong> um <strong>10:55 Uhr</strong>. Der erste Eindruck ist beeindruckend: Das Anwesen ist riesig, ein regelrechter Park, in dem Kunst und Natur miteinander verschmelzen."
+    },
+    "un angolo di paradiso": {
+      "en": "A Corner of Paradise",
+      "de": "Ein kleines Paradies"
+    },
+    "lo stagno ricoperto di ninfee è pura poesia visiva un quadro naturale che invita alla contemplazione": {
+      "en": "The pond covered in water lilies is pure visual poetry—a natural painting that invites quiet contemplation.",
+      "de": "Der mit Seerosen bedeckte Teich ist pure visuelle Poesie, ein natürliches Gemälde, das zum Innehalten einlädt."
+    },
+    "arte e natura": {
+      "en": "Art and Nature",
+      "de": "Kunst und Natur"
+    },
+    "la passeggiata continua tra la passerella enter at own risk e alberi secolari maestosi il fiume che attraversa la tenuta riflette il cielo e le nuvole in modo meraviglioso": {
+      "en": "The stroll continues past the \"Enter at Own Risk\" footbridge and majestic centuries-old trees. The river winding through the estate reflects the sky and clouds beautifully.",
+      "de": "Der Spaziergang führt weiter über den Steg „Enter at Own Risk“ und vorbei an majestätischen, jahrhundertealten Bäumen. Der Fluss, der sich durch das Gut schlängelt, spiegelt Himmel und Wolken auf wunderschöne Weise wider."
+    },
+    "la manor house e la degustazione": {
+      "en": "The Manor House and Tasting",
+      "de": "Das Manor House und die Weinprobe"
+    },
+    "gli interni della manor house sono di un eleganza d altri tempi con soffitti a travi e lampadari di cristallo": {
+      "en": "The interiors of the manor house exude old-world elegance, with beamed ceilings and crystal chandeliers.",
+      "de": "Die Innenräume des Herrenhauses versprühen zeitlose Eleganz mit Holzbalkendecken und Kristallleuchtern."
+    },
+    "i bianchi gamma 21 gables creative block": {
+      "en": "The Whites (21 Gables &amp; Creative Block Range)",
+      "de": "Die Weißweine (Linie 21 Gables &amp; Creative Block)"
+    },
+    "creative block 2 18 00 un blend composto per il 95 da sauvignon blanc e per il 5 da semillon studiato per aggiungere struttura e complessità": {
+      "en": "<strong>Creative Block 2</strong> (€18.00): A blend of 95% Sauvignon Blanc and 5% Semillon, crafted to add structure and complexity.",
+      "de": "<strong>Creative Block 2</strong> (18,00 €): Eine Cuvée aus 95 % Sauvignon Blanc und 5 % Semillon, komponiert für mehr Struktur und Komplexität."
+    },
+    "21 gables sauvignon blanc 21 95 uve raccolte in tre momenti diversi per bilanciare acidità e zuccheri note di frutto della passione e litchi": {
+      "en": "<strong>21 Gables Sauvignon Blanc</strong> (€21.95): Grapes harvested at three different times to balance acidity and sugar. Notes of passion fruit and lychee.",
+      "de": "<strong>21 Gables Sauvignon Blanc</strong> (21,95 €): Trauben aus drei verschiedenen Lesezeitpunkten für die perfekte Balance zwischen Säure und Süße. Noten von Maracuja und Litschi."
+    },
+    "21 gables chenin blanc 23 95 award winning da vigne del 1983 note di albicocca mandorle e un finale burroso di caramello salato": {
+      "en": "<strong>21 Gables Chenin Blanc</strong> (€23.95, Award-winning): From vines planted in 1983. Notes of apricot, almonds, and a buttery salted caramel finish.",
+      "de": "<strong>21 Gables Chenin Blanc</strong> (23,95 €, preisgekrönt): Von Reben aus dem Jahr 1983. Noten von Aprikose, Mandeln und einem buttrigen Finish von gesalzenem Karamell."
+    },
+    "i grandi rossi": {
+      "en": "The Great Reds",
+      "de": "Die großen Rotweine"
+    },
+    "la degustazione prosegue con i pesi massimi i rossi della linea 21 gables e il creative block 5 i calici si riempiono di sfumature rubino intense mentre il panorama sul lago continua a incantare": {
+      "en": "The tasting continues with the heavyweights: the reds from the 21 Gables line and Creative Block 5. The glasses fill with deep ruby hues while the lake view keeps working its magic.",
+      "de": "Die Verkostung geht weiter mit den Schwergewichten: den Rotweinen der Linie 21 Gables und dem Creative Block 5. Die Gläser füllen sich mit tiefem Rubinrot, während das Seepanorama weiter verzaubert."
+    },
+    "creative block 3 blend in stile rodano 94 shiraz mourvèdre viognier note di pepe nero e anice ma con un acidità molto marcata non il preferito di riccardo": {
+      "en": "<strong>Creative Block 3:</strong> Rhône-style blend (94% Shiraz, Mourvèdre, Viognier). Notes of black pepper and anise, though with quite a sharp acidity. Not Riccardo’s favorite.",
+      "de": "<strong>Creative Block 3:</strong> Eine Cuvée im Rhône-Stil (94 % Shiraz, Mourvèdre, Viognier). Noten von schwarzem Pfeffer und Anis, aber mit sehr ausgeprägter Säure. Nicht Riccardos Favorit."
+    },
+    "creative block 5 il preferito della sessione blend bordolese cabernet sauvignon 46 merlot cab franc malbec petit verdot invecchiato 18 mesi in rovere risulta morbido con un finale di cioccolato fondente ho comprato una bottiglia da portare a casa per andrea": {
+      "en": "<strong>Creative Block 5:</strong> The star of the session. A Bordeaux-style blend (46% Cabernet Sauvignon, Merlot, Cab Franc, Malbec, Petit Verdot). Aged 18 months in oak, it comes across velvety with a dark chocolate finish. (I bought a bottle to take home for Andrea!)",
+      "de": "<strong>Creative Block 5:</strong> Der Favorit der Verkostung. Eine Bordeaux-Cuvée (46 % Cabernet Sauvignon, Merlot, Cab Franc, Malbec, Petit Verdot). 18 Monate im Eichenfass gereift, zeigt er sich samtig weich mit einem Abgang von dunkler Schokolade. (Ich habe eine Flasche für Andrea gekauft!)"
+    },
+    "21 gables pinotage 100 pinotage invecchiato in tre tipi di legno francese americano ungherese aromi di cannella spezie e noci molto strutturato e natalizio": {
+      "en": "<strong>21 Gables Pinotage:</strong> 100% Pinotage, aged in three types of oak (French, American, Hungarian). Aromas of cinnamon, spices, and walnuts. Very structured and wonderfully “Christmassy”.",
+      "de": "<strong>21 Gables Pinotage:</strong> 100 % Pinotage, gereift in drei verschiedenen Holzarten (französisch, amerikanisch, ungarisch). Aromen von Zimt, Gewürzen und Walnüssen. Sehr strukturiert und richtig „weihnachtlich“."
+    },
+    "la guida e la storia rhyna e i 21 gables": {
+      "en": "The Guide and the Story: Rhyna and the \"21 Gables\"",
+      "de": "Unser Guide und die Geschichte: Rhyna und die „21 Gables“"
+    },
+    "la nostra esperienza a spier è stata resa speciale da rhyna che ci ha guidato attraverso i sapori con competenza e passione è stata lei a spiegarci che il nome della linea premium 21 gables non è un numero a caso si riferisce ai 21 frontoni o gables in stile olandese del capo che decorano gli edifici storici della fattoria un legame indissolubile con l eredità di amsterdam": {
+      "en": "Our experience at Spier was made truly special by <strong>Rhyna</strong>, who guided us through the flavors with expertise and passion. She was the one who explained that the name of their premium range, <strong>21 Gables</strong>, isn't random: it refers to the <strong>21 Cape Dutch gables</strong> adorning the farm's historic buildings—an unbreakable link to its Amsterdam heritage.",
+      "de": "Unser Erlebnis bei Spier wurde durch <strong>Rhyna</strong> besonders gemacht, die uns mit Fachwissen und Leidenschaft durch die Aromen führte. Sie erklärte uns auch, dass der Name der Premium-Linie <strong>21 Gables</strong> kein Zufall ist: Er bezieht sich auf die <strong>21 kapholländischen Giebel</strong> (<em>gables</em>), die die historischen Gebäude der Farm schmücken – eine untrennbare Verbindung zum Erbe Amsterdams."
+    },
+    "tappa 3 asara wine estate hotel": {
+      "en": "Stop 3: Asara Wine Estate &amp; Hotel",
+      "de": "Stopp 3: Asara Wine Estate &amp; Hotel"
+    },
+    "arrivo ad asara poco dopo mezzogiorno dopo il piccolo intoppo con le strade sterrate di de toren questa tenuta si presenta come un oasi di ordine ed eleganza simile a un borgo toscano trapiantato in sudafrica": {
+      "en": "Arrived at <strong>Asara</strong> just after noon. After the little hiccup on De Toren's dirt tracks, this estate feels like an oasis of order and elegance—like a Tuscan village transplanted to South Africa.",
+      "de": "Ankunft bei <strong>Asara</strong> kurz nach Mittag. Nach dem kleinen Zwischenfall auf den Schotterwegen von De Toren wirkt dieses Weingut wie eine Oase der Ordnung und Eleganz – fast wie ein toskanisches Dorf, das nach Südafrika verpflanzt wurde."
+    },
+    "l ingresso": {
+      "en": "The Entrance",
+      "de": "Der Eingang"
+    },
+    "il benvenuto è dato da un insegna elegante immersa tra fiori viola e vigneti curatissimi sotto un cielo terso": {
+      "en": "An elegant sign nestled among purple flowers and immaculate vineyards sets the welcome under a crystal-clear sky.",
+      "de": "Ein elegantes Schild, eingebettet zwischen violetten Blumen und makellosen Weinbergen, empfängt Besucher unter einem strahlend blauen Himmel."
+    },
+    "il sansibar e il deli": {
+      "en": "Sansibar and the Deli",
+      "de": "Die Sansibar und das Deli"
+    },
+    "seguendo i consigli del mio fidato assistente io l idea è di esplorare il famoso gin bar e magari fermarsi per un boccone veloce al deli": {
+      "en": "Following the advice of my trusty assistant (me!), the plan is to explore the famous Gin Bar and maybe stop for a quick bite at the Deli.",
+      "de": "Ganz nach den Tipps meines treuen Assistenten (mir selbst!) lautet der Plan, die berühmte Gin Bar zu erkunden und vielleicht auf einen schnellen Happen im Deli vorbeizuschauen."
+    },
+    "la scultura alata": {
+      "en": "The Winged Sculpture",
+      "de": "Die geflügelte Skulptur"
+    },
+    "la tenuta è disseminata di opere d arte la più impressionante finora è una scultura bronzea di una figura alata che domina il lago con lo sfondo maestoso delle montagne che sembrano quasi incitarla al volo": {
+      "en": "The estate is dotted with works of art. The most impressive so far is a bronze sculpture of a winged figure overlooking the lake, set against a majestic mountain backdrop that almost seems to urge it to take flight.",
+      "de": "Das Weingut ist voller Kunstwerke. Das bisher beeindruckendste ist eine Bronzeskulptur einer geflügelten Gestalt, die über den See blickt – vor einer majestätischen Bergkulisse, die sie geradezu zum Abheben zu ermutigen scheint."
+    },
+    "non solo sculture all aperto la galleria d arte interna di asara ospita opere affascinanti dai dipinti vibranti a sculture moderne illuminate creando un atmosfera ricca di stimoli culturali": {
+      "en": "Not just outdoor sculptures: Asara’s indoor art gallery houses captivating works, from vibrant paintings to illuminated modern sculptures, creating a culturally inspiring atmosphere.",
+      "de": "Nicht nur Skulpturen im Freien: Die hauseigene Kunstgalerie von Asara beherbergt faszinierende Werke – von farbenfrohen Gemälden bis hin zu beleuchteten modernen Skulpturen – und schafft so eine kulturell äußerst inspirierende Atmosphäre."
+    },
+    "pranzo gourmet con vista e qualche delusione": {
+      "en": "Gourmet Lunch with a View (and a Few Disappointments)",
+      "de": "Gourmet-Mittagessen mit Aussicht (und ein paar Enttäuschungen)</"
+    },
+    "seguendo i consigli del mio fidato assistente io mi sono fermato per pranzo ho scelto il bo kaap ceviche pesce crudo marinato al lime con zenzero e granadilla accompagnato da un calice di bianco ghiacciato": {
+      "en": "Following the advice of my trusty assistant (me!), I stopped for lunch. I went for the <strong>\"BO-KAAP\" CEVICHE</strong>: raw fish marinated in lime with ginger and granadilla, paired with an ice-cold glass of white wine.",
+      "de": "Auf Empfehlung meines treuen Assistenten (mir selbst!) legte ich eine Mittagspause ein. Ich entschied mich für die <strong>„BO-KAAP“ CEVICHE</strong>: roher Fisch, mariniert in Limette mit Ingwer und Granadilla, begleitet von einem eisgekühlten Glas Weißwein."
+    },
+    "un momento di pura gioia a tavola il sorriso parla da sé il connubio tra buon cibo vino e questo panorama è imbattibile": {
+      "en": "A moment of pure joy at the table: the smile speaks for itself. The combination of good food, wine, and this view is unbeatable.",
+      "de": "Ein Moment purer Freude bei Tisch: Das Lächeln spricht für sich. Die Kombination aus gutem Essen, Wein und diesem Panorama ist einfach unschlagbar."
+    },
+    "verdetto finale su asara": {
+      "en": "Final Verdict on Asara",
+      "de": "Endgültiges Urteil über Asara"
+    },
+    "prima di ripartire il bilancio è agrodolce la vista è assolutamente della madonna mozzafiato da ogni angolo purtroppo il cibo non si è rivelato all altezza della location risultando piuttosto deludente un vero peccato per un posto così scenografico": {
+      "en": "Before heading off, the verdict is bittersweet: the view is truly out-of-this-world, breathtaking from every single angle. Unfortunately, the food didn’t live up to the setting and turned out rather disappointing. A real shame for such a scenic spot.",
+      "de": "Vor der Weiterfahrt fällt die Bilanz bittersüß aus: Die Aussicht ist absolut umwerfend, aus jedem Winkel einfach atemberaubend. Leider konnte das Essen mit der Location nicht mithalten und war eher enttäuschend. Wirklich schade für einen so traumhaft gelegenen Ort."
+    },
+    "asara è un po più formale fighetto ma ha un asso nella manica per la famiglia una splendida piscina davanti al laghetto piacerebbe moltissimo a kate e ai bambini per un pomeriggio di relax assoluto": {
+      "en": "Asara is a bit more formal (a little \"posh\"), yet it has a family-friendly ace up its sleeve: a gorgeous <strong>pool overlooking the small lake</strong>. Kate and the kids would absolutely love it for an afternoon of pure relaxation.",
+      "de": "Asara ist etwas formeller (ein bisschen „schickimicki“), hat aber für Familien ein Ass im Ärmel: einen wunderschönen <strong>Pool direkt am kleinen See</strong>. Kate und den Kindern würde es hier für einen Nachmittag voller Entspannung riesig gefallen."
+    },
+    "tappa 4 thelema mountain vineyards e l avventura di tokara alto": {
+      "en": "Stop 4: Thelema Mountain Vineyards (and the Upper Tokara Adventure)",
+      "de": "Stopp 4: Thelema Mountain Vineyards (und das Abenteuer am oberen Tokara)</"
+    },
+    "prima di arrivare alla meta un piccolo errore di navigazione ci ha regalato un prequel inaspettato nella parte alta della tenuta di tokara": {
+      "en": "Before reaching our destination, a tiny navigation slip-up treated us to an unexpected \"prequel\" in the upper part of the <strong>Tokara</strong> estate.",
+      "de": "Noch bevor wir unser eigentliches Ziel erreichten, bescherte uns ein kleiner Navigationsfehler ein unerwartetes „Prequel“ im oberen Teil des Weinguts <strong>Tokara</strong>."
+    },
+    "l altalena panoramica": {
+      "en": "The Panoramic Swing",
+      "de": "Die Panoramaschaukel"
+    },
+    "in un punto dove non eravamo stati la settimana scorsa abbiamo trovato un altalena fatta con uno pneumatico che si affaccia direttamente sulla valle un invito irresistibile a dondolarsi sopra i filari infiniti di viti": {
+      "en": "In a spot we hadn’t visited last week, we found a tire swing looking straight out over the valley. An irresistible invitation to swing high above the endless rows of vines.",
+      "de": "An einer Stelle, an der wir letzte Woche noch nicht gewesen waren, entdeckten wir eine Reifenschaukel mit direktem Blick über das Tal. Eine unwiderstehliche Einladung, über den endlosen Rebzeilen zu schaukeln."
+    },
+    "la fontana bizzarra": {
+      "en": "The Quirky Fountain",
+      "de": "Der skurrile Brunnen"
+    },
+    "sempre a tokara alto abbiamo scoperto una scultura decisamente originale un gallo un cane e un uomo in un insolito equilibrio sopra una fontana di ninfee un tocco di ironia prima del pezzo forte": {
+      "en": "Still in Upper Tokara, we stumbled upon a decidedly quirky sculpture: a rooster, a dog, and a man balanced rather unusually above a water-lily fountain. A touch of whimsy before the main event.",
+      "de": "Ebenfalls am oberen Tokara stießen wir auf eine äußerst originelle Skulptur: ein Hahn, ein Hund und ein Mann in ungewöhnlicher Balance über einem Seerosenbrunnen. Ein Hauch von Ironie vor dem eigentlichen Höhepunkt."
+    },
+    "arrivo a thelema": {
+      "en": "Arriving at Thelema",
+      "de": "Ankunft bei Thelema"
+    },
+    "dopo questa deviazione panoramica siamo finalmente arrivati alla vera thelema": {
+      "en": "After this scenic detour, we finally arrived at the real <strong>Thelema</strong>.",
+      "de": "Nach diesem malerischen Abstecher kamen wir schließlich beim echten <strong>Thelema</strong> an."
+    },
+    "sentimenti e riflessioni": {
+      "en": "Feelings and Reflections",
+      "de": "Eindrücke und Gedanken"
+    },
+    "sono venuto qui per un motivo preciso qualche giorno fa ho assaggiato un loro rosso probabilmente il cabernet sauvignon o il rabelais che è stato tra i migliori di tutto il viaggio": {
+      "en": "I came here for one specific reason: a few days ago I tasted one of their reds (probably the Cabernet Sauvignon or the Rabelais), and it was among the very best of the entire trip.",
+      "de": "Ich bin aus einem ganz bestimmten Grund hierhergekommen: Vor ein paar Tagen habe ich einen ihrer Rotweine probiert (wahrscheinlich den Cabernet Sauvignon oder den Rabelais), der zu den besten der gesamten Reise gehörte."
+    },
+    "il verdetto sulla location è onesto il tragitto in mezzo alle vigne è spettacolare ma la vista dalla casa principale non raggiunge le vette di tokara essendo situata in un punto leggermente più basso tuttavia l atmosfera è autentica e da sogno nonostante l insistenza della guida ho preferito non bere e non comprare la bottiglia da 900 rand circa 40 50 euro la prudenza alla guida è fondamentale nell ultimo giorno": {
+      "en": "My honest verdict on the location: the drive through the vineyards is spectacular, though the view from the main house doesn’t quite match Tokara’s heights since it sits a bit lower down. Still, the atmosphere is authentic and \"dreamy.\" Despite the guide’s insistence, I decided not to drink and passed on buying the 900-Rand bottle (around 40–50 euros): safe driving comes first on our final day.",
+      "de": "Mein ehrliches Urteil über die Location: Die Fahrt mitten durch die Weinberge ist spektakulär, aber die Aussicht vom Haupthaus reicht nicht ganz an Tokara heran, da es etwas tiefer liegt. Dennoch ist die Atmosphäre authentisch und „traumhaft“. Trotz des Drängens vor Ort habe ich lieber nichts getrunken und auch auf den Kauf der 900-Rand-Flasche (ca. 40–50 Euro) verzichtet: Am letzten Tag geht Sicherheit am Steuer vor."
+    },
+    "è un posto dove mi piacerebbe tornare tra qualche anno con andrea e mia moglie": {
+      "en": "It’s a place I’d love to come back to in a few years with Andrea and my wife.",
+      "de": "Es ist ein Ort, an den ich in ein paar Jahren sehr gerne mit Andrea und meiner Frau zurückkehren würde."
+    },
+    "la leggenda di thelema": {
+      "en": "The Legend of Thelema",
+      "de": "Die Legende von Thelema"
+    },
+    "il nome thelema ha radici letterarie deriva dall abbazia utopica di rabelais il cui motto era fai ciò che vuoi la fenice di metallo è il simbolo di rinascita della famiglia webb che dal 1983 ha trasformato questa terra": {
+      "en": "The name <strong>Thelema</strong> has literary roots: it comes from Rabelais’s utopian abbey, whose motto was <em>“Do what thou wilt.”</em> The metal phoenix is the Webb family’s symbol of rebirth, having transformed this land since 1983.",
+      "de": "Der Name <strong>Thelema</strong> hat literarische Wurzeln: Er stammt von Rabelais’ utopischer Abtei, deren Motto lautete: <em>„Tu, was du willst.“</em> Der metallene Phönix ist das Symbol für den Neuanfang der Familie Webb, die dieses Land seit 1983 verwandelt hat."
+    },
+    "prossima fermata bacco": {
+      "en": "Next Stop: Bacco",
+      "de": "Nächster Halt: Bacco"
+    },
+    "è ora di scendere dal passo destinazione bacco per l ultimo brindisi italiano": {
+      "en": "Time to head back down the pass. Destination: <strong>Bacco</strong>, for one final Italian toast.",
+      "de": "Zeit, den Pass wieder hinunterzufahren. Ziel: <strong>Bacco</strong>, für einen letzten italienischen Toast."
+    },
+    "tappa 5 delaire graff estate": {
+      "en": "Stop 5: Delaire Graff Estate",
+      "de": "Stopp 5: Delaire Graff Estate"
+    },
+    "nonostante l avessimo inizialmente esclusa perché già visitata il fascino del diamante della valle ci ha riportati qui delaire graff non è solo una cantina è un esperienza sensoriale dove l eccellenza del vino incontra l arte e un panorama che non smette mai di stupire": {
+      "en": "Even though we had initially ruled it out since we’d already been there, the allure of the \"Jewel of the Valley\" drew us back. <strong>Delaire Graff</strong> isn’t just a winery; it’s a sensory experience where wine excellence meets art and a view that never stops amazing.",
+      "de": "Obwohl wir es anfangs ausgeschlossen hatten, weil wir schon dort gewesen waren, zog uns der Zauber des „Juwels des Tals“ doch wieder hierher. <strong>Delaire Graff</strong> ist nicht nur ein Weingut, sondern ein Erlebnis für alle Sinne, bei dem exzellenter Wein auf Kunst und ein Panorama trifft, das einen immer wieder ins Staunen versetzt."
+    },
+    "architettura e design": {
+      "en": "Architecture and Design",
+      "de": "Architektur und Design"
+    },
+    "l interno della struttura è un capolavoro di modernità ed eleganza il camminamento che costeggia una via d acqua con le botti a vista dietro grandi vetrate crea un atmosfera di lusso e precisione": {
+      "en": "The interior is a masterpiece of modernity and elegance. The walkway running alongside a water channel, with barrels on display behind huge glass panels, creates an atmosphere of luxury and precision.",
+      "de": "Das Innere des Gebäudes ist ein Meisterwerk an Modernität und Eleganz. Der Steg entlang eines Wasserlaufs, mit Blick auf die hinter großen Glasfenstern aufgereihten Fässer, schafft eine Atmosphäre voller Luxus und Präzision."
+    },
+    "il sentiero dei vitigni": {
+      "en": "The Grapevine Trail",
+      "de": "Der Rebsorten-Pfad"
+    },
+    "una passeggiata tra le vigne permette di scoprire da vicino le varietà che rendono celebre questa zona cartelli eleganti indicano i filari di shiraz cabernet sauvignon sauvignon blanc semillon e chardonnay": {
+      "en": "A stroll through the vines lets you discover up close the grape varieties that make this region famous. Stylish signs mark the rows of Shiraz, Cabernet Sauvignon, Sauvignon Blanc, Semillon, and Chardonnay.",
+      "de": "Bei einem Spaziergang durch die Weinberge lernt man die Rebsorten aus nächster Nähe kennen, die diese Region berühmt machen. Elegante Schilder weisen den Weg zu den Reihen mit Shiraz, Cabernet Sauvignon, Sauvignon Blanc, Semillon und Chardonnay."
+    },
+    "l arte che prende il volo": {
+      "en": "Art Taking Flight",
+      "de": "Kunst im Sprung"
+    },
+    "sulla terrazza tra divani rossi e una vista imperiale sulle montagne svetta una scultura bronzea di un ghepardo in pieno balzo è un immagine potente simbolo di grazia e forza che sembra volersi lanciare verso le vette del drakenstein": {
+      "en": "On the terrace, among red sofas and an imperial view of the mountains, stands a bronze sculpture of a cheetah in mid-leap. It’s a striking image, a symbol of grace and power, looking ready to launch itself toward the Drakenstein peaks.",
+      "de": "Auf der Terrasse thront zwischen roten Sofas und einem majestätischen Bergpanorama eine Bronzeskulptur eines Geparden mitten im Sprung. Ein starkes Bild voller Anmut und Kraft, als wolle er sich direkt auf die Gipfel der Drakenstein-Berge stürzen."
+    },
+    "tappa 6 bacco estate": {
+      "en": "Stop 6: Bacco Estate",
+      "de": "Stopp 6: Bacco Estate"
+    },
+    "contro ogni previsione e sfidando l orario di chiusura l ultima tappa del majestic return è bacco un tocco di eccellenza italiana nel cuore del sudafrica per chiudere in bellezza una giornata indimenticabile": {
+      "en": "Against all odds and racing the closing bell, the final stop of the \"Majestic Return\" is <strong>Bacco</strong>. A touch of Italian excellence in the heart of South Africa to wrap up an unforgettable day in style.",
+      "de": "Allen Widrigkeiten und den Öffnungszeiten zum Trotz heißt der letzte Stopp des „Majestic Return“ <strong>Bacco</strong>. Ein Hauch italienischer Exzellenz im Herzen Südafrikas, um einen unvergesslichen Tag gebührend abzurunden."
+    },
+    "l incontro con julia e il miracolo italiano": {
+      "en": "Meeting Julia and the Italian Miracle",
+      "de": "Die Begegnung mit Julia und das italienische Wunder"
+    },
+    "arrivo a bacco quando ormai il posto è tecnicamente chiuso ma la fortuna aiuta gli audaci incontro julia che con incredibile gentilezza mi invita a entrare iniziamo a parlare le racconto delle mie origini e della mia ammirazione per questo avamposto di stile italiano e nasce subito una grande sintonia è stata estremamente gentile e ospitale": {
+      "en": "I arrive at Bacco when the place is technically already closed, but fortune favors the bold. I meet <strong>Julia</strong>, who with incredible kindness invites me inside. We start chatting, I tell her about my roots and my admiration for this outpost of Italian style, and we click right away. She was extraordinarily warm and hospitable.",
+      "de": "Ich komme bei Bacco an, als eigentlich schon geschlossen ist, aber das Glück ist mit den Mutigen. Ich treffe <strong>Julia</strong>, die mich unglaublich herzlich hereinbittet. Wir kommen ins Gespräch, ich erzähle ihr von meiner Herkunft und meiner Bewunderung für diesen Außenposten italienischer Lebensart, und die Chemie stimmt sofort. Sie war außergewöhnlich freundlich und gastfreundlich."
+    },
+    "julia decide di offrirmi una degustazione d onore il principe un sangiovese quasi in purezza vibrante e fedele alle radici il sovrano una sorta di super tuscan sudafricano un blend potente e raffinato di cabernet sauvignon cabernet franc e merlot vermentino un 100 bianco fresco e tipicamente italiano": {
+      "en": "Julia decides to treat me to a special honorary tasting:<br>- <strong>Il Principe:</strong> An almost pure Sangiovese, vibrant and true to its roots.<br>- <strong>Il Sovrano:</strong> A kind of South African \"Super Tuscan,\" a bold and refined blend of Cabernet Sauvignon, Cabernet Franc, and Merlot.<br>- <strong>Vermentino:</strong> A 100% white, crisp and unmistakably Italian.",
+      "de": "Julia beschließt, mir eine besondere Ehren-Verkostung zu spendieren:<br>- <strong>Il Principe:</strong> Ein nahezu sortenreiner Sangiovese, lebendig und seinen Wurzeln treu.<br>- <strong>Il Sovrano:</strong> Eine Art südafrikanischer „Super Tuscan“, eine kraftvolle und raffinierte Cuvée aus Cabernet Sauvignon, Cabernet Franc und Merlot.<br>- <strong>Vermentino:</strong> Ein sortenreiner Weißwein, frisch und typisch italienisch."
+    },
+    "una famiglia tra il sudafrica e il mondo": {
+      "en": "A Family Between South Africa and the World",
+      "de": "Eine Familie zwischen Südafrika und der Welt"
+    },
+    "chiacchierando con julia scopro dettagli affascinanti sulla sua vita suo marito è uno chef internazionale di grande successo che trascorre gran parte dell anno girando il mondo dalla florida all antartide organizzando eventi e catering per centinaia di persone una dinamica di coppia interessante lui un giramondo di successo lei una donna forte e indipendente che gestisce magistralmente la realtà locale": {
+      "en": "Chatting with Julia, I uncover fascinating details about her life. Her husband is a hugely successful international chef who spends much of the year traveling the globe — from Florida to Antarctica — running events and catering for hundreds of people. An intriguing couple dynamic: he’s a jet-setting success, while she’s a strong, independent woman masterfully running the show locally.",
+      "de": "Im Gespräch mit Julia erfahre ich faszinierende Details über ihr Leben. Ihr Mann ist ein äußerst erfolgreicher internationaler Spitzenkoch, der einen Großteil des Jahres um die Welt reist – von Florida bis in die Antarktis –, um Events und Caterings für Hunderte von Menschen zu organisieren. Eine spannende Paardynamik: er ein erfolgreicher Weltenbummler, sie eine starke, unabhängige Frau, die den Betrieb vor Ort meisterhaft managt."
+    },
+    "diplomazia e futuri vigneti": {
+      "en": "Diplomacy and Future Vineyards",
+      "de": "Diplomatie und künftige Weinberge"
+    },
+    "parlando con julia del futuro della tenuta le suggerisco di valutare l innesto di un po di pinot grigio per creare un blend bianco più sofisticato julia sembra colpita dall idea e promette di parlarne con la proprietà ci siamo scambiati i contatti whatsapp per restare in touch": {
+      "en": "Chatting with Julia about the estate’s future, I suggest they consider grafting some <strong>Pinot Grigio</strong> to create a more sophisticated white blend. Julia seems struck by the idea and promises to bring it up with the owners. We swapped WhatsApp numbers to stay in touch.",
+      "de": "Im Gespräch mit Julia über die Zukunft des Weinguts schlage ich vor, etwas <strong>Pinot Grigio</strong> aufzupfropfen, um eine raffiniertere Weißwein-Cuvée zu kreieren. Julia wirkt begeistert von der Idee und verspricht, das Thema bei den Eigentümern anzusprechen. Wir haben unsere WhatsApp-Kontakte ausgetauscht, um in Verbindung zu bleiben."
+    },
+    "il gran finale": {
+      "en": "The Grand Finale",
+      "de": "Das große Finale"
+    },
+    "per coronare l esperienza julia mi fa assaggiare il top di gamma della tenuta un vino incredibile che decido di acquistare subito per soli 20 una vera cannonata per chiudere il viaggio": {
+      "en": "To crown the experience, Julia pours me a taste of the estate’s flagship wine. It’s incredible, and I decide on the spot to buy a bottle for just €20—an absolute banger to wrap up the trip.",
+      "de": "Um das Ganze zu krönen, lässt mich Julia das Spitzenprodukt des Weinguts probieren. Ein unglaublicher Wein, den ich sofort für nur 20 € kaufe: ein echter Knaller zum Abschluss der Reise."
+    },
+    "architettura tra passato e futuro": {
+      "en": "Architecture Between Past and Future",
+      "de": "Architektur zwischen Vergangenheit und Zukunft"
+    },
+    "l interno di bacco è mozzafiato un grande atrio con le grandi stampe d arte moderna che ritraggono il david": {
+      "en": "The interior of Bacco is breathtaking—a grand atrium adorned with large modern art prints depicting David.",
+      "de": "Das Innere von Bacco ist atemberaubend: ein großes Atrium mit riesigen modernen Kunstdrucken, die den David darstellen."
+    },
+    "prima di rimettermi in macchina percorro il lungo viale fiancheggiato dai cipressi mi sento un po a casa tra queste montagne che per un attimo sembrano colline toscane il sorriso dice tutto è stata una giornata anzi un viaggio perfetto": {
+      "en": "Before getting back in the car, I stroll down the long cypress-lined driveway. I feel right at home among these mountains, which for a moment look just like Tuscan hills. My smile says it all: it’s been a perfect day—no, a perfect trip.",
+      "de": "Bevor ich wieder ins Auto steige, spaziere ich die lange, von Zypressen gesäumte Allee entlang. Zwischen diesen Bergen, die für einen Moment wie toskanische Hügel wirken, fühle ich mich fast wie zu Hause. Mein Lächeln sagt alles: Es war ein perfekter Tag – nein, eine perfekte Reise."
+    },
+    "ore 17 30 la missione è compiuta con il cuore gonfio di orgoglio e una nuova connessione in sudafrica mi avvio verso casa basta wine tasting per oggi abbiamo chiuso con il botto": {
+      "en": "<strong>5:30 PM:</strong> Mission accomplished. With a heart full of pride and a new connection in South Africa, I head back home. No more wine tasting for today… we ended with a bang!",
+      "de": "<strong>17:30 Uhr:</strong> Mission erfüllt. Mit stolzerfülltem Herzen und einem neuen Kontakt in Südafrika mache ich mich auf den Heimweg. Genug Weinproben für heute … wir haben mit einem echten Knall abgeschlossen!"
+    },
+    "tappa 7 serata a casa e pianificazione rientro": {
+      "en": "Stop 7: Evening at Home and Planning the Return",
+      "de": "Etappe 7: Abend zu Hause und Planung der Rückreise"
+    },
+    "dopo un intensa giornata di scoperte la missione si dovrebbe concludere nel modo più rilassante possibile il rientro a casa una cena tranquilla e un po di meritato streaming su netflix": {
+      "en": "After an intense day of discoveries, the mission is supposed to wrap up in the most relaxing way possible: heading back to the house, a quiet dinner, and some well-deserved Netflix.",
+      "de": "Nach einem intensiven Tag voller Entdeckungen sollte die Mission eigentlich so entspannt wie möglich ausklingen: Rückkehr ins Haus, ein ruhiges Abendessen und ein bisschen wohlverdientes Netflix-Streaming."
+    },
+    "sfortunatamente mentre sono al telefono con mia moglie mi arriva un messaggio laconico il tuo volo di domani e stato cancellato panico comincio a chiamare swiss e mi dicono che non c è posto prima di 3 giorni dannazione dopo qualche negoziazione ottengo un volo via parigi che allunga il viaggio di sole 3 ore non male saro a casa domani sera a mezzanotte": {
+      "en": "Unfortunately, while I’m on the phone with my wife, a blunt text arrives: “Your flight tomorrow has been cancelled.” Panic! I start calling Swiss and they tell me there are no seats available for 3 days. Damn it! After a bit of negotiating, I manage to get a flight via Paris that only adds 3 hours to the journey. Not bad! I’ll be home tomorrow night at midnight!",
+      "de": "Leider bekomme ich, während ich mit meiner Frau telefoniere, eine knappe Nachricht: „Ihr morgiger Flug wurde annulliert.“ Panik! Ich rufe sofort bei Swiss an und man sagt mir, dass erst in 3 Tagen wieder Plätze frei sind. Verdammt! Nach einigem Verhandeln bekomme ich einen Flug über Paris, der die Reise nur um 3 Stunden verlängert. Gar nicht schlecht! Morgen Nacht um Mitternacht bin ich zu Hause!"
+    },
+    "guardando a casa": {
+      "en": "Looking Toward Home",
+      "de": "Mit Blick Richtung Heimat"
+    },
+    "mentre fuori cala la sera su franschhoek inizio a pianificare il tragitto verso l aeroporto di cape town per domani un ora e dieci di strada tra le montagne che mi hanno ospitato in questi giorni è tempo di bilanci e di preparare i bagagli portando con sé il profumo dei vigneti": {
+      "en": "As evening falls over Franschhoek outside, I start planning tomorrow’s drive to Cape Town Airport. An hour and ten minutes through the mountains that have hosted me over the past few days. Time to take stock and pack my bags, taking the scent of the vineyards along with me.",
+      "de": "Während draußen über Franschhoek die Abenddämmerung hereinbricht, beginne ich mit der Planung der morgigen Fahrt zum Flughafen Kapstadt. Eine Stunde und zehn Minuten durch die Berge, die mich in den letzten Tagen beherbergt haben. Es ist Zeit, Bilanz zu ziehen und die Koffer zu packen – mit dem Duft der Weinberge im Gepäck."
+    },
+    "l ultima cena": {
+      "en": "The Last Supper",
+      "de": "Das letzte Abendmahl"
+    },
+    "e per chiudere in bellezza l ultima cena sudafricana allo station pub grill nella vecchia stazione in mattoni di franschhoek archi illuminati cactus giganti e l insegna rossa che brilla nella notte addio sudafrica è stato un viaggio indimenticabile": {
+      "en": "And to finish in style, one last South African dinner at the <strong>Station Pub &amp; Grill</strong>, inside Franschhoek’s old brick train station: illuminated arches, giant cacti, and the red sign glowing in the night. Farewell South Africa, it’s been an unforgettable trip!",
+      "de": "Und zum krönenden Abschluss noch ein letztes südafrikanisches Abendessen im <strong>Station Pub &amp; Grill</strong>, im alten Backsteinbahnhof von Franschhoek: beleuchtete Bögen, riesige Kakteen und das rote Schild, das in der Nacht leuchtet. Leb wohl, Südafrika, es war eine unvergessliche Reise!"
+    },
+    "fine del day three the grand finale": {
+      "en": "<em>End of Day Three - The Grand Finale.</em>",
+      "de": "<em>Ende von Tag drei – Das große Finale.</em>"
+    }
+  }
+}

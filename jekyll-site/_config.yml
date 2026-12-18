@@ -35,6 +35,9 @@ navbar-links:
   📖 Diario: "diario"
   About: "about"
 
+navbar-extra:
+  - "lang_switcher.html"
+
 # Footer Image (cut-off)
 footer-img: "/assets/images/pixar/20260209/2026-02-09-1953-family-dinner-pixar.png"
 

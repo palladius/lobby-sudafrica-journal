@@ -1,0 +1,187 @@
+{
+  "day": "2026-02-14",
+  "title": {
+    "it": "🐧 Sab 14Feb: Boulders Beach, Cape Point e lo Scivolo nella Roccia",
+    "en": "🐧 Sat 14Feb: Boulders Beach, Cape Point and the Rock Slide",
+    "de": "🐧 Sa 14. Feb: Boulders Beach, Cape Point und die Felsrutsche"
+  },
+  "clean_title": {
+    "it": "Boulders Beach, Cape Point e lo Scivolo nella Roccia",
+    "en": "Boulders Beach, Cape Point and the Rock Slide",
+    "de": "Boulders Beach, Cape Point und die Felsrutsche"
+  },
+  "blocks": {
+    "colazione sulla veranda della nostra bellissima casa vicino a boulders beach con vista sulla baia": {
+      "en": "Breakfast on the veranda of our gorgeous house near Boulders Beach, overlooking the bay",
+      "de": "Frühstück auf der Veranda unseres wunderschönen Hauses nahe Boulders Beach, mit Blick auf die Bucht"
+    },
+    "selfie di papino ale e seby sulle passerelle di boulders beach con centinaia di pinguini alle spalle": {
+      "en": "Selfie of Papino, Ale, and Seby on the boardwalks of Boulders Beach with hundreds of penguins behind them!",
+      "de": "Selfie von Papino, Ale und Seby auf den Holzstegen von Boulders Beach mit Hunderten von Pinguinen im Rücken!"
+    },
+    "una coppia di pinguini africani in versione san valentino tra la sabbia e i cespugli di boulders beach": {
+      "en": "A pair of African penguins in Valentine's Day mode amidst the sand and bushes of Boulders Beach",
+      "de": "Ein Pärchen Brillenpinguine im Valentinstag-Modus zwischen Sand und Büschen am Boulders Beach"
+    },
+    "ale e seby abbracciati davanti alla colonia di pinguini africani": {
+      "en": "Ale and Seby hugging in front of the African penguin colony!",
+      "de": "Ale und Seby eng umschlungen vor der Brillenpinguin-Kolonie!"
+    },
+    "ale e seby guancia a guancia con centinaia di pinguini alle spalle": {
+      "en": "Ale and Seby cheek to cheek, with hundreds of penguins behind them",
+      "de": "Ale und Seby Wange an Wange, mit Hunderten von Pinguinen im Hintergrund"
+    },
+    "ale tra i massi di granito con i pinguini e l oceano alle spalle": {
+      "en": "Ale among the granite boulders, with the penguins and the ocean behind him",
+      "de": "Ale zwischen den Granitfelsen, mit den Pinguinen und dem Ozean im Rücken"
+    },
+    "seby urla di gioia davanti alla colonia di pinguini": {
+      "en": "Seby shouting with joy in front of the penguin colony!",
+      "de": "Seby jubelt vor Freude vor der Pinguin-Kolonie!"
+    },
+    "papino abbraccia ale e seby sulla passerella con la spiaggia dei pinguini alle spalle": {
+      "en": "Papino hugging Ale and Seby on the boardwalk, with the penguin beach behind them",
+      "de": "Papino umarmt Ale und Seby auf dem Holzsteg, mit dem Pinguinstrand im Hintergrund"
+    },
+    "guest star tra i cespugli un dassie irace delle rocce sbuca dai rami a boulders beach": {
+      "en": "Guest star in the bushes: a dassie (rock hyrax) peeks out from the branches at Boulders Beach",
+      "de": "Gaststar im Gebüsch: Ein Dassie (Klippschliefer) lugt am Boulders Beach zwischen den Ästen hervor"
+    },
+    "kate ale e seby fanno il bagno eroico a 17 c tra i massi di granito papino rigorosamente all asciutto a documentare": {
+      "en": "Kate, Ale, and Seby taking a heroic 17°C swim among the granite boulders (Papino strictly dry on shore documenting!)",
+      "de": "Kate, Ale und Seby beim heldenhaften Bad im 17°C kalten Wasser zwischen den Granitfelsen (Papino bleibt streng trocken und dokumentiert!)"
+    },
+    "ale e seby negli asciugamani sotto il tunnel di alberi di boulders beach": {
+      "en": "Ale and Seby wrapped in towels under the tree tunnel at Boulders Beach",
+      "de": "Ale und Seby in Handtüchern unter dem Baumtunnel von Boulders Beach"
+    },
+    "ale e seby affacciati sul panorama mozzafiato di smitswinkel bay lungo la strada verso il capo": {
+      "en": "Ale and Seby taking in the breathtaking view of Smitswinkel Bay along the road toward the Cape",
+      "de": "Ale und Seby vor dem atemberaubenden Panorama der Smitswinkel Bay auf dem Weg zum Kap"
+    },
+    "selfie al belvedere di smitswinkel bay papino ale e seby sospesi sopra l oceano": {
+      "en": "⭐ Selfie at the Smitswinkel Bay viewpoint: Papino, Ale, and Seby suspended above the ocean!",
+      "de": "⭐ Selfie am Aussichtspunkt Smitswinkel Bay: Papino, Ale und Seby schwebend über dem Ozean!"
+    },
+    "ale e seby sui gradini di legno della scenic walk la passeggiata alla fine del mondo": {
+      "en": "Ale and Seby on the wooden steps of the Scenic Walk, the trail at the end of the world",
+      "de": "Ale und Seby auf den Holzstufen des Scenic Walk, dem Spaziergang am Ende der Welt"
+    },
+    "ale e seby abbracciati in cima alle scogliere del capo di buona speranza davanti all oceano atlantico": {
+      "en": "Ale and Seby hugging atop the cliffs of the Cape of Good Hope facing the Atlantic Ocean!",
+      "de": "Ale und Seby umarmen sich oben auf den Klippen des Kaps der Guten Hoffnung mit Blick auf den Atlantik!"
+    },
+    "ale e seby seduti sulle rocce sopra le scogliere a picco sull oceano": {
+      "en": "Ale and Seby sitting on the rocks high above the cliffs dropping straight into the ocean",
+      "de": "Ale und Seby sitzen auf den Felsen hoch über den steilen Klippen am Ozean"
+    },
+    "ale e seby in cima al sentiero del capo di buona speranza": {
+      "en": "Ale and Seby at the top of the Cape of Good Hope trail",
+      "de": "Ale und Seby ganz oben auf dem Pfad am Kap der Guten Hoffnung"
+    },
+    "un agama delle rocce si scalda al sole lungo la scenic walk": {
+      "en": "A rock agama soaking up the sun along the Scenic Walk",
+      "de": "Eine Felsenagame sonnt sich entlang des Scenic Walk"
+    },
+    "kate ale e seby al celebre cartello di cape point con il faro sulla collina alle spalle": {
+      "en": "Kate, Ale, and Seby at the famous Cape Point sign with the lighthouse on the hill behind them",
+      "de": "Kate, Ale und Seby am berühmten Schild von Cape Point mit dem Leuchtturm auf dem Hügel im Hintergrund"
+    },
+    "papino col cappellino sudafricano ale e seby al belvedere vertiginoso del faro di cape point": {
+      "en": "Papino in his South African hat, Ale, and Seby at the dizzying viewpoint of the Cape Point lighthouse!",
+      "de": "Papino mit südafrikanischem Hut, Ale und Seby am schwindelerregenden Aussichtspunkt des Leuchtturms von Cape Point!"
+    },
+    "un babbuino del capo passeggia tranquillo lungo la strada nella riserva di cape point": {
+      "en": "A Cape baboon strolling calmly along the road in the Cape Point reserve",
+      "de": "Ein Bärenpavian spaziert seelenruhig die Straße im Naturschutzgebiet von Cape Point entlang"
+    },
+    "ale e seby in cima al mitico scivolo scolpito tra i massi di granito a miller s point tidal pool": {
+      "en": "Ale and Seby at the top of the legendary slide carved into the granite boulders at Miller's Point Tidal Pool!",
+      "de": "Ale und Seby oben auf der legendären Rutsche, die zwischen die Granitfelsen im Miller's Point Tidal Pool eingelassen ist!"
+    },
+    "ale e seby camminano sul bordo della piscina naturale con le rocce e l oceano alle spalle": {
+      "en": "Ale and Seby walking along the edge of the natural pool, with the rocks and ocean behind them",
+      "de": "Ale und Seby spazieren am Rand des Naturbeckens entlang, mit den Felsen und dem Ozean im Rücken"
+    },
+    "la miller s point tidal pool con lo scivolo nella roccia le montagne della penisola e vento da uragano": {
+      "en": "Miller's Point Tidal Pool with its rock slide, the peninsula mountains, and hurricane-force winds",
+      "de": "Der Miller's Point Tidal Pool mit der Felsrutsche, den Bergen der Halbinsel und Orkanböen"
+    },
+    "ale e seby versione involtini verdi al tramonto dopo due ore in acqua a miller s point": {
+      "en": "Ale and Seby in 'green spring roll' mode at sunset after two hours in the water at Miller's Point",
+      "de": "Ale und Seby als 'grüne Frühlingsrollen' bei Sonnenuntergang nach zwei Stunden im Wasser am Miller's Point"
+    },
+    "14 febbraio 2026 boulders beach cape point e lo scivolo nella roccia": {
+      "en": "February 14, 2026: Boulders Beach, Cape Point and the Rock Slide",
+      "de": "14. Februar 2026: Boulders Beach, Cape Point und die Felsrutsche"
+    },
+    "se esiste una giornata che riassume il sudafrica in formato all inclusive colazione lenta vista oceano centinaia di pinguini africani a distanza di carezza il punto più a sud ovest del continente babbuini che ti tagliano la strada e una piscina oceanica con scivolo scolpito direttamente dentro un masso di granito è proprio questo sabato di san valentino a simon s town boom": {
+      "en": "If there is one day that sums up South Africa in <em>all-inclusive</em> format — a slow ocean-view breakfast, hundreds of African penguins within petting distance, the southwesternmost tip of the continent, baboons cutting across the road, and an ocean pool with a slide carved straight into a granite boulder — it is right here on this Valentine's Day Saturday in <strong>Simon’s Town</strong>. <em>Boom!</em> 🇿🇦🐧",
+      "de": "Wenn es einen Tag gibt, der Südafrika im <em>All-inclusive</em>-Format zusammenfasst — ein gemütliches Frühstück mit Meerblick, Hunderte von Brillenpinguinen zum Greifen nah, der südwestlichste Punkt des Kontinents, Paviane, die einem vor dem Auto herlaufen, und ein Meerespool mit einer direkt in einen Granitfelsen gehauenen Rutsche — dann ist es genau dieser Valentinstags-Samstag in <strong>Simon’s Town</strong>. <em>Boom!</em> 🇿🇦🐧"
+    },
+    "capitolo 1 colazione vista baia e l esercito dei pinguini a boulders beach 07 30 09 20": {
+      "en": "Chapter 1: Bay-View Breakfast and the Penguin Army at Boulders Beach (<code>07:30 – 09:20</code>)",
+      "de": "Kapitel 1: Frühstück mit Buchtblick und die Pinguin-Armee am Boulders Beach (<code>07:30 – 09:20</code>)"
+    },
+    "la giornata parte con le giuste priorità colazione tutti insieme sulla veranda del nostro bellissimo cottage vicino a boulders beach tovaglia fiorata vista sulla baia e kate che spara un bel pollice in su per dare il via alle danze": {
+      "en": "The day starts with the right priorities: breakfast all together on the veranda of our lovely cottage near Boulders Beach, floral tablecloth, bay view, and Kate firing off a big thumbs-up 👍 to get the party started.",
+      "de": "Der Tag beginnt mit den richtigen Prioritäten: gemeinsames Frühstück auf der Veranda unseres wunderschönen Cottages nahe Boulders Beach, geblümte Tischdecke, Blick auf die Bucht und Kate, die mit einem dicken Daumen hoch 👍 den Startschuss gibt."
+    },
+    "ullalla alle 8 in punto siamo già sulle passerelle in legno di boulders beach foxy beach circondati da centinaia di pinguini africani che prendono il sole sulla sabbia bianca tra i massi di granito come se fossero i veri proprietari del quartiere e in effetti lo sono tra i cespugli scoviamo perfino i nidi con le uova coppie in perfetta modalità san valentino e qualche buffo dassie irace delle rocce appollaiato sui rami": {
+      "en": "<em>Ooh la la!</em> At 8 sharp we’re already out on the wooden boardwalks of <strong>Boulders Beach (Foxy Beach)</strong>, surrounded by hundreds of <strong>African penguins</strong> sunbathing on the white sand among the granite boulders as if they own the neighborhood (and honestly, they do). Among the bushes we even spot nests with eggs, couples in full Valentine’s Day mode, and a cheeky <strong>dassie</strong> (rock hyrax) perched up in the branches!",
+      "de": "<em>Oha!</em> Punkt 8 Uhr stehen wir schon auf den Holzstegen von <strong>Boulders Beach (Foxy Beach)</strong>, umringt von Hunderten von <strong>Brillenpinguinen</strong>, die sich auf dem weißen Sand zwischen den Granitfelsen sonnen, als wären sie die wahren Besitzer des Viertels (was sie im Grunde auch sind). Im Gebüsch entdecken wir sogar Nester mit Eiern, Pärchen im perfekten Valentinstags-Modus und einen putzigen <strong>Dassie</strong> (Klippschliefer), der auf den Ästen hockt!"
+    },
+    "ale e seby sono letteralmente ipnotizzati e allora ognuno si porta a casa la sua foto da cartolina ale sorridente tra i massi con i pinguini sulla spiaggia seby che urla di gioia per quanti ce ne sono e un abbraccione di squadra con papino": {
+      "en": "Ale and Seby are literally mesmerized — so everyone takes home their own postcard shot: Ale smiling among the boulders with the penguins on the beach, Seby screaming with joy at just how many there are, and a big team hug with Papino!",
+      "de": "Ale und Seby sind buchstäblich hypnotisiert — und so nimmt jeder sein eigenes Postkartenfoto mit nach Hause: Ale strahlend zwischen den Felsen mit den Pinguinen am Strand, Seby, der vor Begeisterung über die schiere Menge aufschreit, und eine dicke Gruppenumarmung mit Papino!"
+    },
+    "subito dopo la passeggiata alle 09 00 in punto scendiamo nella caletta protetta tra gli enormi massi arrotondati di granito di boulders beach piccolo dettaglio termico l acqua dell oceano è gelida roba da 17 c scarsi ideale per i pinguini ma decisamente meno per un bolognese mentre kate ale e seby si concedono eroicamente un bagno spettacolare nell acqua trasparente della baia io applico la migliore strategia sre di sopravvivenza faccio finta di entrare e mi offro volontario come fotografo ufficiale dalla riva": {
+      "en": "Right after the walk, at <strong>09:00</strong> sharp, we climb down into the sheltered cove between the huge rounded granite boulders of <strong>Boulders Beach</strong>. Tiny thermal detail: the ocean water is <strong>FREEZING</strong> — something like <strong>barely 17°C</strong>, ideal for penguins but decidedly less so for a guy from Bologna! While Kate, Ale, and Seby heroically treat themselves to a spectacular swim in the crystal-clear water of the bay, I apply the ultimate SRE survival strategy: <em>I pretend to go in… and volunteer as official shore photographer!</em> 📸🥶",
+      "de": "Direkt nach dem Spaziergang steigen wir um Punkt <strong>09:00</strong> Uhr hinab in die geschützte Bucht zwischen den riesigen, abgerundeten Granitfelsen von <strong>Boulders Beach</strong>. Kleines thermisches Detail: Das Meerwasser ist <strong>EISIG</strong> — irgendwas um die <strong>knapp 17°C</strong>, ideal für Pinguine, aber deutlich weniger für einen Bologneser! Während Kate, Ale und Seby sich heldenhaft ein spektakuläres Bad im glasklaren Wasser der Bucht gönnen, wende ich die beste SRE-Überlebensstrategie an: <em>Ich tue so, als würde ich reingehen… und melde mich freiwillig als offizieller Fotograf am Ufer!</em> 📸🥶"
+    },
+    "dopo il bagno avvolti negli asciugamani torniamo verso la macchina passando sotto un incredibile tunnel naturale di alberi sulle passerelle di legno sembra di entrare in un film dello studio ghibli": {
+      "en": "After the swim, wrapped in towels, we head back toward the car passing under an incredible natural tunnel of trees along the wooden boardwalks — it feels like stepping straight into a Studio Ghibli film.",
+      "de": "Nach dem Bad machen wir uns, in Handtücher gewickelt, auf den Rückweg zum Auto und laufen dabei auf den Holzstegen unter einem unglaublichen natürlichen Baumtunnel hindurch — man fühlt sich wie mitten in einem Studio-Ghibli-Film."
+    },
+    "capitolo 2 verso il capo di buona speranza cape point e i babbuini 10 40 14 00": {
+      "en": "Chapter 2: Toward the Cape of Good Hope, Cape Point, and the Baboons (<code>10:40 – 14:00</code>)",
+      "de": "Kapitel 2: Zum Kap der Guten Hoffnung, Cape Point und den Pavianen (<code>10:40 – 14:00</code>)"
+    },
+    "lasciata simon s town guidiamo verso sud lungo la costa spettacolare della penisola del capo fermandoci prima a un belvedere panoramico sopra smitswinkel bay 10 40 per ammirare le onde turchesi che si infrangono sulle scogliere dove scatta uno dei selfie più belli dell intero viaggio": {
+      "en": "Leaving Simon’s Town behind, we drive south along the spectacular coast of the Cape Peninsula, stopping first at a panoramic viewpoint above <strong>Smitswinkel Bay</strong> (<code>10:40</code>) to admire the turquoise waves crashing against the cliffs — where one of the best selfies of the entire trip happens!",
+      "de": "Wir lassen Simon’s Town hinter uns und fahren südwärts entlang der spektakulären Küste der Kap-Halbinsel, mit einem ersten Halt an einem Panoramablick über die <strong>Smitswinkel Bay</strong> (<code>10:40</code>), um die türkisfarbenen Wellen zu bestaunen, die gegen die Klippen schlagen — und genau dort entsteht eines der schönsten Selfies der gesamten Reise!"
+    },
+    "entrati nella riserva naturale del capo di buona speranza cape of good hope percorriamo la scenic walk arrampicandoci tra i gradini di legno e le rocce bianche avvistando anche nere lucertole delle rocce agama al sole fino alle scogliere a picco sull oceano atlantico con il faro di cape point che svetta in lontananza ale e seby sembrano due stambecchi": {
+      "en": "Once inside the <strong>Cape of Good Hope Nature Reserve</strong>, we hike the <strong>Scenic Walk</strong>, scrambling up wooden steps and white rocks — spotting black rock lizards (<em>agama</em>) basking in the sun along the way — all the way to the sheer cliffs overlooking the Atlantic Ocean, with the Cape Point lighthouse towering in the distance. Ale and Seby climb like two mountain goats!",
+      "de": "Im <strong>Naturschutzgebiet Kap der Guten Hoffnung (Cape of Good Hope)</strong> angekommen, wandern wir den <strong>Scenic Walk</strong> entlang, klettern über Holzstufen und weiße Felsen — unterwegs sichten wir auch schwarze Felseneidechsen (<em>Agamen</em>) in der Sonne — bis hinauf zu den Steilklippen über dem Atlantik, mit dem Leuchtturm von Cape Point in der Ferne. Ale und Seby klettern wie zwei Steinböcke!"
+    },
+    "in cima il panorama è da fine del mondo scogliere a picco onde bianche e l oceano a perdita d occhio": {
+      "en": "At the top, the view is pure end-of-the-world magic: sheer cliffs, white-crested waves, and ocean as far as the eye can see.",
+      "de": "Oben angekommen ist das Panorama wie am Ende der Welt: steile Klippen, weiße Schaumkronen und der Ozean, soweit das Auge reicht."
+    },
+    "dopo la foto di rito al celebre cartello del capo di buona speranza proseguiamo verso cape point 12 19 posa d obbligo davanti al cartello con le coordinate 34 21 24 s 18 29 51 e e poi su fino al vecchio faro per un selfie vertiginoso con papino col cappellino sudafricano e i bimbi coi loro cappellini gialli": {
+      "en": "After the obligatory photo at the famous <strong>Cape of Good Hope</strong> sign, we continue on to <strong>Cape Point</strong> (<code>12:19</code>): must-have pose in front of the sign reading <code>34° 21' 24\" S, 18° 29' 51\" E</code> and then all the way up to the old lighthouse for a dizzying selfie featuring Papino in his South African hat and the kids in their yellow caps!",
+      "de": "Nach dem obligatorischen Foto am berühmten Schild des <strong>Kaps der Guten Hoffnung</strong> fahren wir weiter zum <strong>Cape Point</strong> (<code>12:19</code>): Pflichtpose vor dem Koordinatenschild <code>34° 21' 24\" S, 18° 29' 51\" E</code> und dann ganz hinauf zum alten Leuchtturm für ein schwindelerregendes Selfie mit Papino samt südafrikanischem Hut und den Jungs mit ihren gelben Kappen!"
+    },
+    "sulla via del ritorno attraverso la riserva 13 55 ta dah comitato d accoglienza direttamente sull asfalto un gruppo di babbuini del capo chacma baboons che passeggiano indisturbati lungo la carreggiata proprio davanti alla macchina come se fosse la bahnhofstrasse di zurigo": {
+      "en": "On the way back through the reserve (<code>13:55</code>), <em>TA-DAH!</em> A welcoming committee right on the asphalt: a troop of <strong>Cape baboons (Chacma baboons)</strong> strolling undisturbed down the middle of the road right in front of our car as if it were Zurich’s Bahnhofstrasse!",
+      "de": "Auf dem Rückweg durch das Reservat (<code>13:55</code>), <em>TADA!</em> Ein Empfangskomitee direkt auf dem Asphalt: Eine Gruppe von <strong>Bärenpavianen (Chacma-Paviane)</strong> schlendert völlig ungerührt genau vor unserem Auto über die Fahrbahn, als wäre es die Zürcher Bahnhofstrasse!"
+    },
+    "capitolo 3 gran finale a miller s point tidal pool lavatrici vento enorme e lo scivolo nella roccia 14 30 17 44": {
+      "en": "Chapter 3: Grand Finale at Miller’s Point Tidal Pool — Laundry, Massive Wind, and the Rock Slide! (<code>14:30 – 17:44</code>)",
+      "de": "Kapitel 3: Großes Finale am Miller’s Point Tidal Pool — Waschmaschinen, Sturmwind und die Felsrutsche! (<code>14:30 – 17:44</code>)"
+    },
+    "al ritorno da cape point riportiamo a casa kate che non ne ha voglia mezza e resta ai box a smaltire le lavatrici arretrate in modalità batch processing e a rilassarsi io ale e seby invece ripartiamo in missione solitaria verso una vera chicca suggerita dalla nostra landlady lungo la costa di simon s town la miller s point tidal pool una piscina naturale oceanica resa leggendaria da uno scivolo di cemento incastonato direttamente tra gli enormi massi di granito": {
+      "en": "Back from Cape Point, we drop off Kate at home — she’s not having any of it and stays in the pit lane to clear out the backlog of laundry in <em>batch processing</em> mode 🧺 and relax. Ale, Seby, and I head back out on a solo mission to a true hidden gem recommended by our landlady along the Simon’s Town coast: <strong>Miller’s Point Tidal Pool</strong>, a natural ocean pool made legendary by a <strong>concrete slide built straight between the massive granite boulders</strong>!",
+      "de": "Zurück von Cape Point setzen wir Kate zu Hause ab — sie hat darauf überhaupt keine Lust und bleibt an der Box, um die aufgelaufene Wäsche im <em>Batch-Processing</em>-Modus 🧺 abzuarbeiten und zu entspannen. Ale, Seby und ich brechen hingegen zu einer Solo-Mission auf zu einem echten Geheimtipp unserer Vermieterin entlang der Küste von Simon’s Town: dem <strong>Miller’s Point Tidal Pool</strong>, einem natürlichen Meeresbecken, das durch eine <strong>direkt zwischen den riesigen Granitfelsen eingelassene Betonrutsche</strong> legendär geworden ist!"
+    },
+    "trovare il posto e arrivarci non è stato uno scherzo abbiamo camminato un sacco sotto un vento enorme che non ci si sta con mille pensieri per la sicurezza della macchina chiudi la macchina ma le chiavi dove le metti mentre sei in acqua e facendo fatica persino a trovare un posto riparato dove nascondere i vestiti alla fine ce l abbiamo fatta telefono lasciato rigorosamente all asciutto per ovvi motivi gopro in mano e via a nuotare un paio d ore nell acqua gelida siamo stati bravi e forti ale e seby su e giù dallo scivolo senza sosta e ci siamo divertiti un mondo": {
+      "en": "Finding the spot and getting down to it was no joke: we walked a ton in a <strong>MASSIVE, brutal wind</strong> 💨🌬️, stressing over car security (<em>lock the car, sure, but where do you put the keys while you’re in the water?</em>) and struggling just to find a sheltered nook to stash our clothes. In the end we pulled it off: phone left strictly dry for obvious reasons, <strong>GoPro in hand</strong>, and off we went for a couple of hours swimming in the <strong>freezing</strong> water! We were tough and brave: Ale and Seby zoomed up and down that slide nonstop, and we had the time of our lives.",
+      "de": "Den Ort zu finden und dorthin zu gelangen war kein Zuckerschlecken: Wir sind ewig bei einem <strong>HEFTIGEN Sturmwind, bei dem man kaum stehen konnte</strong> 💨🌬️, gelaufen, hatten tausend Gedanken wegen der Sicherheit des Autos (<em>schließ das Auto ab, aber wohin mit den Schlüsseln, während du im Wasser bist?</em>) und hatten sogar Mühe, ein windgeschütztes Versteck für unsere Klamotten zu finden. Am Ende haben wir es geschafft: Das Handy blieb aus offensichtlichen Gründen streng im Trockenen, <strong>GoPro in der Hand</strong> und ab für ein paar Stunden ins <strong>eiskalte</strong> Wasser! Wir waren tapfer und stark: Ale und Seby sind unermüdlich die Rutsche rauf und runter gesaust, und wir hatten einen Riesenspaß."
+    },
+    "quando finalmente usciamo verso le 17 44 riprendo il pixel giusto in tempo per immortalare i miei due esploratori infreddoliti ma felicissimi avvolti stretti contro il vento come due involtini verdi negli asciugamani al tramonto che san valentino mic drop": {
+      "en": "When we finally climb out around <code>17:44</code>, I grab the Pixel just in time to capture my two shivering yet overjoyed explorers, wrapped up tight against the wind like two <strong>green spring rolls</strong> in their towels at sunset. What a Valentine’s Day! <em>Mic drop!</em> 🌅🏊‍♂️",
+      "de": "Als wir gegen <code>17:44</code> Uhr endlich aus dem Wasser steigen, schnappe ich mir das Pixel gerade noch rechtzeitig, um meine beiden durchgefrorenen, aber überglücklichen Entdecker festzuhalten, die sich bei Sonnenuntergang gegen den Wind ganz eng wie zwei <strong>grüne Frühlingsrollen</strong> in ihre Handtücher gewickelt haben. Was für ein Valentinstag! <em>Mic drop!</em> 🌅🏊‍♂️"
+    }
+  }
+}

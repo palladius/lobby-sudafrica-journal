@@ -1,0 +1,247 @@
+{
+  "day": "2026-02-09",
+  "title": {
+    "it": "🌊 Lun 9Feb: Sun City, Valley of Waves e Safari Serale",
+    "en": "🌊 Mon 9Feb: Sun City, Valley of Waves & Evening Safari",
+    "de": "🌊 Mo 9. Feb: Sun City, Valley of Waves & Abendsafari"
+  },
+  "clean_title": {
+    "it": "Sun City, Valley of Waves e Safari Serale",
+    "en": "Sun City, Valley of Waves & Evening Safari",
+    "de": "Sun City, Valley of Waves & Abendsafari"
+  },
+  "blocks": {
+    "mamma babbuino con il suo cucciolo fuori dall hotel": {
+      "en": "Baboon mum with her baby outside the hotel",
+      "de": "Pavianmutter mit ihrem Jungen vor dem Hotel"
+    },
+    "selfie di famiglia a colazione al kwa maritane": {
+      "en": "Family selfie at breakfast at Kwa Maritane",
+      "de": "Familien-Selfie beim Frühstück im Kwa Maritane"
+    },
+    "ale inaugura la colazione dei waffle brothers": {
+      "en": "Ale kicks off the Waffle Brothers' breakfast!",
+      "de": "Ale eröffnet das Frühstück der Waffle Brothers!"
+    },
+    "seby addenta felice il suo waffle con panna e cioccolato": {
+      "en": "Seby happily bites into his waffle with cream and chocolate",
+      "de": "Seby beißt glücklich in seine Waffel mit Sahne und Schokolade"
+    },
+    "seby di corsa nei vialetti del resort per raggiungere papino": {
+      "en": "Seby running along the resort paths to catch up with Papino",
+      "de": "Seby rennt über die Wege des Resorts, um Papino einzuholen"
+    },
+    "seby esplora il paradiso verde del kwa maritane": {
+      "en": "Seby explores the green paradise of Kwa Maritane",
+      "de": "Seby erkundet das grüne Paradies von Kwa Maritane"
+    },
+    "incontro ravvicinato con uno gnu blu lungo il sentiero": {
+      "en": "Close encounter with a blue wildebeest along the path",
+      "de": "Nahe Begegnung mit einem Streifengnu entlang des Weges"
+    },
+    "in attesa della navetta per sun city carichi a molla": {
+      "en": "Waiting for the shuttle to Sun City: wound up and ready to go!",
+      "de": "Warten auf den Shuttle nach Sun City: voller Tatendrang!"
+    },
+    "sulle scale mobili all ingresso di valley of waves": {
+      "en": "On the escalators at the entrance to Valley of Waves",
+      "de": "Auf den Rolltreppen am Eingang der Valley of Waves"
+    },
+    "colpo d occhio sulla laguna artificiale di valley of waves": {
+      "en": "First glimpse of the artificial lagoon at Valley of Waves",
+      "de": "Blick auf die künstliche Lagune der Valley of Waves"
+    },
+    "gli imponenti portali in legno e pietra della città perduta": {
+      "en": "The imposing wooden and stone gates of the Lost City",
+      "de": "Die imposanten Holz- und Steinportale der Lost City"
+    },
+    "finalmente in acqua selfie di famiglia a valley of waves": {
+      "en": "Finally in the water! Family selfie at Valley of Waves",
+      "de": "Endlich im Wasser! Familien-Selfie in der Valley of Waves"
+    },
+    "in posa sul grandioso ponte degli elefanti del palace of the lost city": {
+      "en": "Posing on the grand Elephant Bridge at the Palace of the Lost City",
+      "de": "Posieren auf der grandiosen Elefantenbrücke des Palace of the Lost City"
+    },
+    "ale e seby affacciati sulla prospettiva monumentale del ponte degli elefanti": {
+      "en": "Ale and Seby looking out over the monumental perspective of the Elephant Bridge",
+      "de": "Ale und Seby mit Blick auf die monumentale Perspektive der Elefantenbrücke"
+    },
+    "pausa pranzo sotto il soffitto stile giungla di sun city": {
+      "en": "Lunch break under the jungle-style ceiling at Sun City",
+      "de": "Mittagspause unter der Dschungel-Decke von Sun City"
+    },
+    "ale e seby attraversano il lungo ponte sospeso di bambù e corde verso il labirinto": {
+      "en": "Ale and Seby crossing the long bamboo and rope suspension bridge toward the maze!",
+      "de": "Ale und Seby überqueren die lange Hängebrücke aus Bambus und Seilen in Richtung Labyrinth!"
+    },
+    "il cartello ufficiale all ingresso di the maze at sun city": {
+      "en": "The official sign at the entrance of The Maze at Sun City",
+      "de": "Das offizielle Schild am Eingang von The Maze at Sun City"
+    },
+    "alla conquista dei corridoi di pietra del maze of the lost city": {
+      "en": "Conquering the stone corridors of the Maze of the Lost City",
+      "de": "Auf Eroberungstour durch die Steingänge des Maze of the Lost City"
+    },
+    "gelato cadbury meritatissimo dopo aver risolto il labirinto": {
+      "en": "Well-deserved Cadbury ice cream after solving the maze!",
+      "de": "Wohlverdientes Cadbury-Eis nach dem Lösen des Labyrinths!"
+    },
+    "relax pomeridiano alla monkey fountain prima di salutare sun city": {
+      "en": "Afternoon relaxation at the Monkey Fountain before saying goodbye to Sun City",
+      "de": "Nachmittagsentspannung am Monkey Fountain vor dem Abschied von Sun City"
+    },
+    "mappa alla mano l ingresso dal bakubung gate verso lengau dam e kubu dam": {
+      "en": "Map in hand: entering through Bakubung Gate toward Lengau Dam and Kubu Dam",
+      "de": "Mit der Karte in der Hand: Einfahrt durch das Bakubung Gate in Richtung Lengau Dam und Kubu Dam"
+    },
+    "il cartello del bakubung gate al pilanesberg national park": {
+      "en": "The Bakubung Gate sign at Pilanesberg National Park",
+      "de": "Das Schild des Bakubung Gate im Pilanesberg-Nationalpark"
+    },
+    "sbadiglio spettacolare di un ippopotamo alla kubu dam": {
+      "en": "Spectacular yawn from a hippo at Kubu Dam!",
+      "de": "Spektakuläres Gähnen eines Flusspferds am Kubu Dam!"
+    },
+    "gli ippopotami immersi nelle acque tranquille della diga": {
+      "en": "Hippos submerged in the calm waters of the dam",
+      "de": "Flusspferde im ruhigen Wasser des Stausees"
+    },
+    "un maestoso elefante cammina placido vicino all acqua al tramonto": {
+      "en": "A majestic elephant walks calmly near the water at sunset",
+      "de": "Ein majestätischer Elefant spaziert bei Sonnenuntergang gemütlich am Wasser entlang"
+    },
+    "una delle due giraffe scovate da ale nell erba dorata della sera": {
+      "en": "One of the two giraffes spotted by Ale in the golden evening grass",
+      "de": "Eine der beiden Giraffen, die Ale im goldenen Abendgras entdeckt hat"
+    },
+    "primo piano della giraffa intenta a brucare le foglie al tramonto": {
+      "en": "Close-up of the giraffe browsing on leaves at sunset",
+      "de": "Nahaufnahme der Giraffe beim Blätterfressen im Sonnenuntergang"
+    },
+    "ricostruzione pixar due manguste snelle sfrecciano sulla discesa di noga al tramonto": {
+      "en": "Pixar recreation: two slender mongooses darting down the Noga slope at sunset!",
+      "de": "Pixar-Rekonstruktion: Zwei Schlankmangusten flitzen bei Sonnenuntergang den Noga-Hang hinunter!"
+    },
+    "ultima splendida cena di famiglia al kwa maritane": {
+      "en": "Last wonderful family dinner at Kwa Maritane",
+      "de": "Letztes wunderbares Familienabendessen im Kwa Maritane"
+    },
+    "dieci minuti di meritato relax davanti al tablet prima della sveglia alle 5 00": {
+      "en": "Ten minutes of well-earned relaxation in front of the tablet before the 5:00 AM alarm!",
+      "de": "Zehn Minuten wohlverdiente Entspannung vor dem Tablet vor dem Wecker um 5:00 Uhr!"
+    },
+    "babbuini mamma e piccolo": {
+      "en": "Baboons (mum and baby)",
+      "de": "Paviane (Mutter und Junges)"
+    },
+    "molti": {
+      "en": "many",
+      "de": "viele"
+    },
+    "gnu blu wildebeest": {
+      "en": "Blue wildebeest",
+      "de": "Streifengnu (Wildebeest)"
+    },
+    "ippopotami": {
+      "en": "Hippos",
+      "de": "Flusspferde"
+    },
+    "elefante": {
+      "en": "Elephant",
+      "de": "Elefant"
+    },
+    "giraffe": {
+      "en": "Giraffes",
+      "de": "Giraffen"
+    },
+    "mangusta snella": {
+      "en": "Slender mongoose",
+      "de": "Schlankmanguste"
+    },
+    "pixar": {
+      "en": "Pixar",
+      "de": "Pixar"
+    },
+    "rinoceronte bianco": {
+      "en": "White rhino",
+      "de": "Breitmaulnashorn"
+    },
+    "pilanesberg": {
+      "en": "Pilanesberg",
+      "de": "Pilanesberg"
+    },
+    "faraone": {
+      "en": "Guineafowl",
+      "de": "Perlhühner"
+    },
+    "riepilogo avvistamenti di oggi": {
+      "en": "🔭 Today's Sightings Summary",
+      "de": "🔭 Heutige Sichtungsübersicht"
+    },
+    "dopo una notte un po agitata per l insonnia verso le due del mattino il risveglio al kwa maritane bush lodge regala subito sorrisi alle 07 33 appena fuori dall hotel facciamo un incontro tenerissimo una mamma babbuino con il suo piccolo aggrappato": {
+      "en": "After a slightly restless night with some insomnia around 2 AM, waking up at <strong>Kwa Maritane Bush Lodge</strong> immediately brings smiles. At <strong>07:33</strong>, right outside the hotel, we have the sweetest encounter: a <strong>baboon mum</strong> with her baby clinging on!",
+      "de": "Nach einer wegen Schlaflosigkeit gegen zwei Uhr morgens etwas unruhigen Nacht sorgt das Aufwachen in der <strong>Kwa Maritane Bush Lodge</strong> sofort für strahlende Gesichter. Um <strong>07:33</strong> Uhr haben wir direkt vor dem Hotel eine zuckersüße Begegnung: eine <strong>Pavianmutter</strong> mit ihrem fest angeklammerten Jungen!"
+    },
+    "colazione fratelli del waffle e gnu nei giardini": {
+      "en": "🧇 Breakfast, “Waffle Brothers” & Wildebeest in the Gardens",
+      "de": "🧇 Frühstück, „Waffle Brothers“ & Gnus in den Gärten"
+    },
+    "alle 07 45 siamo tutti a tavola per un allegro selfie di famiglia a colazione pronti a fare il pieno di energie per una giornata diversa dal solito i veri protagonisti del buffet sono ale e seby che alle 08 21 vengono ufficialmente ribattezzati i waffle brothers davanti ai loro waffle caldi guarniti con panna montata e cioccolato": {
+      "en": "At <strong>07:45</strong> we are all at the table for a cheerful family breakfast selfie, ready to fuel up for a day out of the ordinary. The real stars of the buffet are <strong>Ale and Seby</strong>, who at <strong>08:21</strong> are officially nicknamed the <strong>“Waffle Brothers”</strong> in front of their warm waffles topped with whipped cream and chocolate!",
+      "de": "Um <strong>07:45</strong> Uhr sitzen wir alle am Tisch für ein fröhliches Familien-Frühstücksselfie, bereit, Energie für einen ganz besonderen Tag zu tanken. Die wahren Stars am Buffet sind <strong>Ale und Seby</strong>, die um <strong>08:21</strong> Uhr vor ihren warmen Waffeln mit Schlagsahne und Schokolade offiziell zu den <strong>„Waffle Brothers“</strong> ernannt werden!"
+    },
+    "tornando in camera verso le 08 30 seby corre a perdifiato lungo i vialetti per raggiungere papino e si ferma a esplorare i giardini rigogliosi del resort con la piscina sullo sfondo poco dopo 09 15 mentre ci prepariamo a uscire un imponente gnu blu blue wildebeest ci attraversa tranquillamente il sentiero a pochi passi": {
+      "en": "Heading back to our room around <strong>08:30</strong>, Seby sprints along the paths to catch up with Papino and stops to explore the resort's lush gardens with the pool in the background. Shortly after (<strong>09:15</strong>), just as we're getting ready to head out, a majestic <strong>blue wildebeest</strong> (<em>Blue Wildebeest</em>) calmly crosses our path just a few steps away!",
+      "de": "Auf dem Rückweg zum Zimmer gegen <strong>08:30</strong> Uhr flitzt Seby die Wege entlang, um Papino einzuholen, und bleibt stehen, um die üppigen Gärten des Resorts mit dem Pool im Hintergrund zu erkunden. Kurz darauf (<strong>09:15</strong>), gerade als wir uns fertigmachen aufzubrechen, überquert ein stattliches <strong>Streifengnu</strong> (<em>Blue Wildebeest</em>) nur wenige Schritte vor uns seelenruhig unseren Weg!"
+    },
+    "sun city valley of waves 09 35 13 30": {
+      "en": "🌊 Sun City &amp; Valley of Waves (09:35 - 13:30)",
+      "de": "🌊 Sun City &amp; Valley of Waves (09:35 - 13:30)"
+    },
+    "alle 09 36 l emozione sale alle stelle alla fermata della navetta diretta a sun city attraversiamo l enorme galleria commerciale e alle 09 49 sulle scale mobili all ingresso di valley of waves l entusiasmo dei bambini è incontenibile": {
+      "en": "At <strong>09:36</strong>, excitement skyrockets at the shuttle stop bound for <strong>Sun City</strong>. We walk through the massive shopping arcade, and by <strong>09:49</strong>, riding the escalators at the entrance of <strong>Valley of Waves</strong>, the kids' enthusiasm is off the charts!",
+      "de": "Um <strong>09:36</strong> steigt die Vorfreude an der Haltestelle des Shuttles nach <strong>Sun City</strong> ins Unermessliche. Wir schlendern durch die riesige Einkaufspassage, und um <strong>09:49</strong> auf den Rolltreppen am Eingang von <strong>Valley of Waves</strong> kennen die Kinder vor Begeisterung kein Halten mehr!"
+    },
+    "dall alto 09 57 si apre il colpo d occhio spettacolare sulla grande laguna delle onde turchesi incorniciata dalle montagne e dagli imponenti portali scenografici della lost city alle 10 35 siamo finalmente tutti in acqua per un memorabile selfie di famiglia tra le onde": {
+      "en": "From above (<strong>09:57</strong>), a breathtaking view opens up over the vast turquoise wave lagoon, framed by mountains and the towering, theatrical gates of the <em>Lost City</em>. At <strong>10:35</strong>, we're finally all in the water for an unforgettable family selfie among the waves!",
+      "de": "Von oben (<strong>09:57</strong>) eröffnet sich ein spektakulärer Blick auf die große türkisfarbene Wellenlagune, eingerahmt von Bergen und den imposanten, kulissenhaften Portalen der <em>Lost City</em>. Um <strong>10:35</strong> sind wir endlich alle im Wasser für ein unvergessliches Familienselfie mitten in den Wellen!"
+    },
+    "verso le 12 30 risaliamo per scattare una foto sull iconico elephant bridge il ponte degli elefanti l ingresso monumentale fiancheggiato da statue d elefante che conduce al palace of the lost city alle 13 02 ci ritroviamo per pranzo nella grande food court coperta sotto uno scenografico soffitto tropicale stile giungla dove seby aspetta mamma kate e ale": {
+      "en": "Around <strong>12:30</strong>, we head back up to snap a photo on the iconic <strong>Elephant Bridge</strong>, the monumental entrance lined with elephant statues leading to the <em>Palace of the Lost City</em>. At <strong>13:02</strong>, we meet up for lunch in the large indoor food court beneath a dramatic jungle-style tropical ceiling, where Seby waits for Mum Kate and Ale.",
+      "de": "Gegen <strong>12:30</strong> gehen wir wieder hinauf, um ein Foto auf der berühmten <strong>Elephant Bridge</strong> (der Elefantenbrücke) zu schießen, dem monumentalen, von Elefantenstatuen gesäumten Eingang zum <em>Palace of the Lost City</em>. Um <strong>13:02</strong> treffen wir uns zum Mittagessen im großen überdachten Food Court unter einer beeindruckenden tropischen Dschungeldecke, wo Seby auf Mama Kate und Ale wartet."
+    },
+    "il ponte sospeso il labirinto gelato premio 14 15 17 10": {
+      "en": "🧩 The Suspension Bridge, the Maze &amp; Reward Ice Cream (14:15 - 17:10)",
+      "de": "🧩 Die Hängebrücke, das Labyrinth &amp; Eis zur Belohnung (14:15 - 17:10)"
+    },
+    "dopo pranzo attraversiamo lo spettacolare ponte sospeso in bambù e corde sospeso sopra il verde per raggiungere la sfida del maze of the lost city 14 17 uno dei più grandi labirinti permanenti dell emisfero australe costruito in pietra e legno come un antica rovina una volta conquistata l uscita alle 14 35 scatta la ricompensa più dolce un freschissimo gelato cadbury per tutti prima di lasciare sun city 17 07 ci godiamo ancora qualche minuto di relax davanti alla monkey fountain con le rovine scenografiche sullo sfondo": {
+      "en": "After lunch, we cross the spectacular bamboo-and-rope <strong>suspension bridge</strong> swaying high above the greenery to take on the challenge of the <strong>Maze of the Lost City</strong> (<strong>14:17</strong>)—one of the largest permanent mazes in the Southern Hemisphere, built out of stone and wood to look like an ancient ruin. Once we conquer the exit, at <strong>14:35</strong> it's time for the sweetest reward: a refreshingly cold <strong>Cadbury ice cream</strong> for everyone! Before leaving Sun City (<strong>17:07</strong>), we soak up a few more relaxing minutes in front of the <strong>Monkey Fountain</strong> with the theatrical ruins in the background.",
+      "de": "Nach dem Mittagessen überqueren wir die spektakuläre <strong>Hängebrücke</strong> aus Bambus und Seilen hoch über dem Grün, um uns der Herausforderung des <strong>Maze of the Lost City</strong> (<strong>14:17</strong>) zu stellen – einem der größten dauerhaften Labyrinthe der Südhalbkugel, das aus Stein und Holz wie eine antike Ruine erbaut wurde. Als wir endlich den Ausgang erobert haben, folgt um <strong>14:35</strong> die süßeste Belohnung: ein herrlich erfrischendes <strong>Cadbury-Eis</strong> für alle! Bevor wir Sun City verlassen (<strong>17:07</strong>), genießen wir noch ein paar entspannte Minuten vor der <strong>Monkey Fountain</strong> mit den eindrucksvollen Ruinen im Hintergrund."
+    },
+    "safari serale in auto dal bakubung gate a noga 17 45 19 00": {
+      "en": "🦛 Evening Self-Drive Safari from Bakubung Gate to Noga (17:45 - 19:00)",
+      "de": "🦛 Abendsafari im Auto vom Bakubung Gate nach Noga (17:45 - 19:00)"
+    },
+    "usciti da sun city alle 17 08 decidiamo di rientrare attraversando il pilanesberg national park dal bakubung gate per regalarci un ora di safari self drive nella luce calda del tramonto studiando l itinerario tra lengau dam kubu dam e la collina di noga direttamente sulla mappa cartacea": {
+      "en": "Leaving Sun City at <strong>17:08</strong>, we decide to head back through <strong>Pilanesberg National Park</strong> via <strong>Bakubung Gate</strong> to treat ourselves to an hour of self-drive safari in the warm sunset light, plotting our route between <em>Lengau Dam</em>, <em>Kubu Dam</em>, and <em>Noga</em> hill straight on the paper map!",
+      "de": "Als wir Sun City um <strong>17:08</strong> verlassen, beschließen wir, durch den <strong>Pilanesberg National Park</strong> über das <strong>Bakubung Gate</strong> zurückzufahren, um uns im warmen Licht des Sonnenuntergangs noch eine Stunde Self-Drive-Safari zu gönnen – die Route zwischen <em>Lengau Dam</em>, <em>Kubu Dam</em> und dem Hügel <em>Noga</em> studieren wir dabei direkt auf der Papierkarte!"
+    },
+    "la scelta ci ripaga all istante alle 17 49 presso la kubu dam immortaliamo lo sbadiglio colossale di un ippopotamo a bocca spalancata a cui al ritorno si aggiungono altri tre ippopotami immersi nello stesso specchio d acqua un minuto dopo 17 50 proprio oltre la diga spunta un maestoso elefante solitario che passeggia placido lungo la riva": {
+      "en": "Our decision pays off instantly! At <strong>17:49</strong>, by <strong>Kubu Dam</strong>, we capture the colossal, wide-open yawn of a <strong>hippo</strong>, joined on our way back by three more hippos submerged in the same stretch of water. Just a minute later (<strong>17:50</strong>), right past the dam, a majestic lone <strong>elephant</strong> appears, strolling peacefully along the shore!",
+      "de": "Diese Entscheidung zahlt sich sofort aus! Um <strong>17:49</strong> halten wir am <strong>Kubu Dam</strong> das gewaltige Gähnen eines <strong>Flusspferds</strong> mit weit aufgerissenem Maul fest, zu dem sich auf dem Rückweg noch drei weitere Flusspferde im selben Gewässer gesellen. Nur eine Minute später (<strong>17:50</strong>) taucht direkt hinter dem Damm ein majestätischer einsamer <strong>Elefant</strong> auf, der gemächlich am Ufer entlangspaziert!"
+    },
+    "ma il campione di avvistamenti del pomeriggio è alessandro col suo occhio di falco individua un rinoceronte e ben due giraffe nascoste dietro un albero oltre a tanti babbuini e una dozzina di faraone regalandoci una luce dorata meravigliosa mentre brucano le cime d acacia e scendendo dalla collina di noga proprio al calar del sole due agili manguste snelle slender mongooses galerella sanguinea sfrecciano attraverso la pista sterrata davanti al cofano troppo veloci per la fotocamera ma immortalate da lobby in versione pixar": {
+      "en": "But the spotting champion of the afternoon is <strong>Alessandro</strong>: with his eagle eyes, he spots a <strong>rhino</strong> and no fewer than <strong>two giraffes</strong> tucked behind a tree (alongside plenty of baboons and a dozen guineafowl), treating us to gorgeous golden light as they browse the acacia treetops! And driving down <strong>Noga</strong> hill right at sundown, two nimble <strong>slender mongooses</strong> (<em>Slender Mongooses</em>, <em>Galerella sanguinea</em>) dart across the dirt track right in front of our hood—too fast for the camera, yet immortalized by Lobby in Pixar style!",
+      "de": "Doch der unangefochtene Spotting-Champion des Nachmittags ist <strong>Alessandro</strong>: Mit seinen Adleraugen erspäht er ein <strong>Nashorn</strong> und gleich <strong>zwei Giraffen</strong>, die sich hinter einem Baum verstecken (sowie jede Menge Paviane und ein Dutzend Perlhühner) – und schenkt uns so ein traumhaftes goldenes Licht, während sie an den Akazienwipfeln knabbern! Und als wir bei Sonnenuntergang den Hügel <strong>Noga</strong> hinunterfahren, flitzen zwei wendige <strong>Schlankmangusten</strong> (<em>Slender Mongooses</em>, <em>Galerella sanguinea</em>) direkt vor unserer Motorhaube über die Schotterpiste: zu schnell für die Kamera, aber von Lobby im Pixar-Stil verewigt!"
+    },
+    "ultima cena al kwa maritane buonanotte 19 50 21 00": {
+      "en": "🍽️ Final Dinner at Kwa Maritane &amp; Goodnight (19:50 - 21:00)",
+      "de": "🍽️ Letztes Abendessen im Kwa Maritane &amp; Gute Nacht (19:50 - 21:00)"
+    },
+    "alle 19 53 ci sediamo a tavola per la nostra ultima cena di famiglia al kwa maritane festeggiando una giornata pienissima con degli ottimi calamari alla griglia prima di spegnere la luce 20 54 ale e seby si godono 10 minuti di meritato film dei pirati sul tablet stesi sul letto domani la sveglia suonerà alle 05 00 per l ultimo grande safari": {
+      "en": "At <strong>19:53</strong>, we sit down for our <strong>final family dinner at Kwa Maritane</strong>, celebrating a jam-packed day with delicious grilled calamari. Before lights out (<strong>20:54</strong>), Ale and Seby enjoy <strong>10 well-earned minutes of a pirate movie on the tablet</strong> stretched out on the bed—tomorrow the alarm goes off at <strong>05:00</strong> for our last big safari!",
+      "de": "Um <strong>19:53</strong> setzen wir uns zu unserem <strong>letzten Familienabendessen im Kwa Maritane</strong> an den Tisch und feiern einen randvollen Tag mit köstlichen gegrillten Calamari. Bevor das Licht ausgeht (<strong>20:54</strong>), genießen Ale und Seby im Bett noch <strong>10 verdiente Minuten eines Piratenfilms auf dem Tablet</strong> – morgen klingelt der Wecker um <strong>05:00</strong> Uhr für die letzte große Safari!"
+    }
+  }
+}

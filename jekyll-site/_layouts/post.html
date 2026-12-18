@@ -42,8 +42,8 @@ layout: base
           <a href="{{ page.previous.url | relative_url }}" class="nav-card-link">
             <div class="nav-card-overlay"></div>
             <div class="nav-card-content">
-              <div class="nav-icon">&larr; Giorno Precedente</div>
-              <h2>{{ page.previous.title | strip_html | truncatewords: 12 }}</h2>
+              <div class="nav-icon" data-i18n="prev_day">&larr; Giorno Precedente</div>
+              <h2 data-post-title="{{ page.previous.date | date: '%Y-%m-%d' }}">{{ page.previous.title | strip_html | truncatewords: 12 }}</h2>
             </div>
           </a>
         </div>
@@ -58,8 +58,8 @@ layout: base
           <a href="{{ page.next.url | relative_url }}" class="nav-card-link">
             <div class="nav-card-overlay"></div>
             <div class="nav-card-content">
-              <div class="nav-icon">Giorno Successivo &rarr;</div>
-              <h2>{{ page.next.title | strip_html | truncatewords: 12 }}</h2>
+              <div class="nav-icon" data-i18n="next_day">Giorno Successivo &rarr;</div>
+              <h2 data-post-title="{{ page.next.date | date: '%Y-%m-%d' }}">{{ page.next.title | strip_html | truncatewords: 12 }}</h2>
             </div>
           </a>
         </div>
@@ -77,7 +77,7 @@ layout: base
           Home
         </a>
         <span class="breadcrumb-separator">›</span>
-        <a href="{{ '/diario/' | relative_url }}" class="breadcrumb-link">📖 Diario di Viaggio</a>
+        <a href="{{ '/diario/' | relative_url }}" class="breadcrumb-link" data-i18n="breadcrumb_diary">📖 Diario di Viaggio</a>
         <span class="breadcrumb-separator">›</span>
         <span class="breadcrumb-current">{{ page.date | date: "%-d %B %Y" }}</span>
       </nav>
@@ -113,7 +113,7 @@ layout: base
         </div>
       {% endif %}
 
-      <article role="main" class="blog-post">
+      <article role="main" class="blog-post" data-current-post-day="{{ page.date | date: '%Y-%m-%d' }}">
         {{ content }}
       </article>
 
@@ -146,8 +146,8 @@ layout: base
           <a href="{{ page.previous.url | relative_url }}" class="nav-card-link">
             <div class="nav-card-overlay"></div>
             <div class="nav-card-content">
-              <div class="nav-icon">&larr; Giorno Precedente</div>
-              <h2>{{ page.previous.title | strip_html | truncatewords: 12 }}</h2>
+              <div class="nav-icon" data-i18n="prev_day">&larr; Giorno Precedente</div>
+              <h2 data-post-title="{{ page.previous.date | date: '%Y-%m-%d' }}">{{ page.previous.title | strip_html | truncatewords: 12 }}</h2>
             </div>
           </a>
         </div>
@@ -161,8 +161,8 @@ layout: base
           <a href="{{ page.next.url | relative_url }}" class="nav-card-link">
             <div class="nav-card-overlay"></div>
             <div class="nav-card-content">
-              <div class="nav-icon">Giorno Successivo &rarr;</div>
-              <h2>{{ page.next.title | strip_html | truncatewords: 12 }}</h2>
+              <div class="nav-icon" data-i18n="next_day">Giorno Successivo &rarr;</div>
+              <h2 data-post-title="{{ page.next.date | date: '%Y-%m-%d' }}">{{ page.next.title | strip_html | truncatewords: 12 }}</h2>
             </div>
           </a>
         </div>
@@ -173,7 +173,7 @@ layout: base
 
       <!-- 🏠 Back to Diary (bottom navigation) -->
       <div class="diary-back-bottom">
-        <a href="{{ '/diario/' | relative_url }}" class="btn-back-diary">
+        <a href="{{ '/diario/' | relative_url }}" class="btn-back-diary" data-i18n="back_diary">
           ← 📖 Torna al Diario
         </a>
       </div>
